@@ -11,7 +11,6 @@
       "ocd-person/9b4883f0-d68f-48df-b4f1-de6d401e420e",
       "ocd-person/02b6c314-f7d8-4573-9747-b5d97d5b3960",
       "ocd-person/e9b6d4cf-9585-4cc4-8802-598065431e0e",
-      "ocd-person/d5507f4a-a8ab-4249-a9ae-3ea728a6728b",
       "ocd-person/8641b3dd-3687-4665-a96c-2e406740affc",
       "ocd-person/9da66594-712c-4dee-9ed9-7cff10abc43a",
       "ocd-person/7f228ad4-2fec-4ec3-8ae9-18cef8e8969a",
@@ -31,7 +30,6 @@
     "members": [
       "ocd-person/4e6ad74d-1e72-4d2b-ac0d-557f429b3e9a",
       "ocd-person/92191849-ad4d-479b-9168-582773a9f6bb",
-      "ocd-person/0bb87197-276c-4ea7-9e93-cf782879e010",
       "ocd-person/8cf123ff-85f6-4652-922a-87c0cb474573",
       "ocd-person/a7c31f94-f7bd-4d2c-b149-f26928cc934e",
       "ocd-person/0fd1ad64-349c-42d9-ae46-4ff7d3eb9495",
@@ -48,15 +46,12 @@
     "name": "Appropriations",
     "chamber": "house",
     "members": [
-      "ocd-person/ed3e498d-5160-4f6a-8580-ee2a4d877b5d",
-      "ocd-person/8583c5f0-fc55-4f5b-9664-19d44f7f25b3",
       "ocd-person/c2eda1fb-6dc5-4326-a4b5-a295f26ee399",
       "ocd-person/06fef2c8-9695-47b2-9015-999a5dd3bded",
       "ocd-person/e46e64b0-2c6e-4581-b281-bc4c0993fa5b",
       "ocd-person/d640b7b9-98c0-48f4-820d-24440c180667",
       "ocd-person/cf8ab221-3027-4ab8-81bc-66bc28e342fb",
       "ocd-person/228fbd51-8789-433e-a790-52e395da0dd0",
-      "ocd-person/3d8ef86d-689a-40ed-a09d-2f612a7ecf6a",
       "ocd-person/1cc82ae1-087a-497e-9f01-6a96201815e3",
       "ocd-person/e47950ef-92f1-41d1-8f1c-5b579fb80e57",
       "ocd-person/60009e1c-4fef-4511-b59b-02b39b406a1d",
@@ -67,7 +62,6 @@
       "ocd-person/ef77e3ee-eec4-4274-ae22-7b1074227740",
       "ocd-person/f04a0d34-6c7b-4d78-8215-d430eeff5fee",
       "ocd-person/4d9cab5d-56c1-4262-9063-052b13b7d0c2",
-      "ocd-person/0ddba0a3-ab07-4d9a-ab04-5883d59a42f1",
       "ocd-person/be2c0041-9ca1-48d1-8244-023a31458b5e",
       "ocd-person/6b9930b6-a74b-420a-af6d-22675ad569dd"
     ],
@@ -109,7 +103,6 @@
       "ocd-person/b51a470c-840d-404c-aebe-a7cb47c3edff",
       "ocd-person/d6a3a052-3fb3-4dce-9ce0-074852fb2612",
       "ocd-person/cf7f704c-87ac-4bcd-821a-9377bbbee43f",
-      "ocd-person/0bb87197-276c-4ea7-9e93-cf782879e010",
       "ocd-person/afffd4a2-fd6b-4cc5-8eff-8aa1f696db3a",
       "ocd-person/06134a1a-df5e-43c6-9622-ca7f946faa88",
       "ocd-person/45a7ac2a-90f6-4923-95e4-ebf6309e4a39"
@@ -125,7 +118,6 @@
       "ocd-person/9f2826d8-7d78-45bd-b5a8-2bbc9f7eff2d",
       "ocd-person/a7c31f94-f7bd-4d2c-b149-f26928cc934e",
       "ocd-person/0fd1ad64-349c-42d9-ae46-4ff7d3eb9495",
-      "ocd-person/0602a63c-7e36-4bb5-9a8a-21b7f684ff75",
       "ocd-person/a936c9c8-0a8d-4bcf-8da0-1a9b9ac80ab2",
       "ocd-person/0d5c67d4-7a66-40f3-8dbd-0136155955d2",
       "ocd-person/7bfc5a9c-40aa-4698-907c-578c772aef43",
@@ -140,7 +132,6 @@
     "members": [
       "ocd-person/cf7f704c-87ac-4bcd-821a-9377bbbee43f",
       "ocd-person/733ea07d-29e9-4259-b489-6ae30bc76bce",
-      "ocd-person/b6bacabc-6ff6-4bc6-9631-fbbf067f9f0e",
       "ocd-person/947a4007-eb7a-43c7-9519-8e77fb3a6919",
       "ocd-person/3e82bb94-a815-40d2-b125-b9884517b1c3",
       "ocd-person/7bfc5a9c-40aa-4698-907c-578c772aef43",
@@ -169,7 +160,6 @@
     "chamber": "legislature",
     "members": [
       "ocd-person/69cfa3aa-7091-4752-a99c-b6a42c70b17b",
-      "ocd-person/817877aa-a3ac-40a7-9f32-f40204840abf",
       "ocd-person/51492780-1440-4625-b487-63640ee2b11d",
       "ocd-person/9f2826d8-7d78-45bd-b5a8-2bbc9f7eff2d"
     ],
@@ -260,13 +250,11 @@
     "name": "Education Interim Budget",
     "chamber": "legislature",
     "members": [
-      "ocd-person/8583c5f0-fc55-4f5b-9664-19d44f7f25b3",
       "ocd-person/54fe073e-e061-43aa-9299-42fe869102d0",
       "ocd-person/e46e64b0-2c6e-4581-b281-bc4c0993fa5b",
       "ocd-person/d640b7b9-98c0-48f4-820d-24440c180667",
       "ocd-person/1cc82ae1-087a-497e-9f01-6a96201815e3",
       "ocd-person/51492780-1440-4625-b487-63640ee2b11d",
-      "ocd-person/ed3e498d-5160-4f6a-8580-ee2a4d877b5d",
       "ocd-person/109f7bbf-905d-418c-b8e2-11705af0a5fb"
     ],
     "officialUrl": "https://leg.mt.gov/lfd/interim-budget-committee-section-e"
@@ -294,8 +282,6 @@
     "chamber": "house",
     "members": [
       "ocd-person/5492c1bb-9eb1-4cf9-a689-0de78812382f",
-      "ocd-person/d5507f4a-a8ab-4249-a9ae-3ea728a6728b",
-      "ocd-person/ef4c6827-f405-491c-a349-d1ede87549c1",
       "ocd-person/1f3a2599-a310-46f5-9b72-ea57f7b59c9b",
       "ocd-person/ad9a1852-425f-4f4b-9b6e-270f2c282024",
       "ocd-person/8664c246-dc7e-48aa-9db1-9e33055dcb67",
@@ -322,7 +308,6 @@
       "ocd-person/482e35af-a664-4010-a5db-33f21d902045",
       "ocd-person/86031b2b-034f-4791-8c0e-b0dd4d776eb6",
       "ocd-person/419a79a5-8153-4a77-9533-0833b8b57fad",
-      "ocd-person/2062cc82-e160-435d-ab16-c57305a13db4",
       "ocd-person/ea9c7cc2-da2d-430e-a997-824818295244",
       "ocd-person/109f7bbf-905d-418c-b8e2-11705af0a5fb",
       "ocd-person/54c93c1b-968f-4b39-a17f-26ebcb266f69",
@@ -395,7 +380,6 @@
     "chamber": "senate",
     "members": [
       "ocd-person/8cf123ff-85f6-4652-922a-87c0cb474573",
-      "ocd-person/2062cc82-e160-435d-ab16-c57305a13db4",
       "ocd-person/a936c9c8-0a8d-4bcf-8da0-1a9b9ac80ab2",
       "ocd-person/ab04d84a-c320-4d82-b211-d36206213195",
       "ocd-person/0fd1ad64-349c-42d9-ae46-4ff7d3eb9495",
@@ -446,7 +430,6 @@
       "ocd-person/4877fdac-4a93-4654-ad03-1b3038145c69",
       "ocd-person/307202d9-6626-46a3-9697-0cc5f80356e4",
       "ocd-person/cf7f704c-87ac-4bcd-821a-9377bbbee43f",
-      "ocd-person/b6bacabc-6ff6-4bc6-9631-fbbf067f9f0e",
       "ocd-person/83bac865-b5d7-4797-ae5a-2cb5d29e9626",
       "ocd-person/370cab6e-1802-49f1-938f-1b0d1c036cd8",
       "ocd-person/5492c1bb-9eb1-4cf9-a689-0de78812382f",
@@ -468,7 +451,6 @@
       "ocd-person/3a84733c-95e7-4927-af5f-63f82cb8a884",
       "ocd-person/53b80943-16fb-4e9a-a2ff-dc5d476af9de",
       "ocd-person/d4d8f309-a7ec-4ec4-9362-a25193c0e6a8",
-      "ocd-person/637f0db7-9c93-478e-904b-a36d0a2a67b1",
       "ocd-person/a86b7e4c-c7f9-46fa-89d5-3cce2317ae11"
     ],
     "officialUrl": "https://committees.legmt.gov/#/standingCommittees/45"
@@ -479,7 +461,6 @@
     "chamber": "house",
     "members": [
       "ocd-person/8274985f-2a84-4d59-a4e4-d1ba9555e64b",
-      "ocd-person/b6bacabc-6ff6-4bc6-9631-fbbf067f9f0e",
       "ocd-person/51c3b0b8-ee51-48bb-8b83-b50ea6f670ec",
       "ocd-person/83bac865-b5d7-4797-ae5a-2cb5d29e9626",
       "ocd-person/370cab6e-1802-49f1-938f-1b0d1c036cd8",
@@ -496,8 +477,7 @@
       "ocd-person/998f9864-2081-4b53-b15e-aee33ceeacb9",
       "ocd-person/d7ca6eb8-615f-4b3c-8651-3a5f86577f0a",
       "ocd-person/53b80943-16fb-4e9a-a2ff-dc5d476af9de",
-      "ocd-person/d4d8f309-a7ec-4ec4-9362-a25193c0e6a8",
-      "ocd-person/637f0db7-9c93-478e-904b-a36d0a2a67b1"
+      "ocd-person/d4d8f309-a7ec-4ec4-9362-a25193c0e6a8"
     ],
     "officialUrl": "https://laws.leg.mt.gov/legprd/LAW0240W$CMTE.ActionQuery?P_SESS=20231&P_COM_NM=%28H%29+Fish%2C+Wildlife+and+Parks&P_ACTN_DTM=&U_ACTN_DTM=&Z_ACTION2=Find"
   },
@@ -557,12 +537,10 @@
     "members": [
       "ocd-person/b0d78104-aa08-4d01-9b7e-25d9aa422806",
       "ocd-person/9f2826d8-7d78-45bd-b5a8-2bbc9f7eff2d",
-      "ocd-person/817877aa-a3ac-40a7-9f32-f40204840abf",
       "ocd-person/578dada9-9f18-470a-ae8f-e8516a5e9635",
       "ocd-person/733ea07d-29e9-4259-b489-6ae30bc76bce",
       "ocd-person/72eca5f2-a7b5-463d-b49d-681eaf30ffea",
       "ocd-person/29b81d32-dc72-49d8-8bef-ca4b60fe9c87",
-      "ocd-person/0602a63c-7e36-4bb5-9a8a-21b7f684ff75",
       "ocd-person/098c3584-23ff-4de0-a002-94955787083b",
       "ocd-person/6fa7b921-7111-45a9-a5f9-1be6cc8ba2ea",
       "ocd-person/19740d5e-e86e-4099-9121-9e70e6277775",
@@ -594,7 +572,6 @@
     "chamber": "house",
     "members": [
       "ocd-person/3f7c50cf-76f5-4948-9777-c4801fd63fdf",
-      "ocd-person/817877aa-a3ac-40a7-9f32-f40204840abf",
       "ocd-person/c76a4d75-0213-4a09-8426-315007fe7290"
     ],
     "officialUrl": "https://committees.legmt.gov/#/standingCommittees/46"
@@ -604,14 +581,11 @@
     "name": "Judiciary",
     "chamber": "house",
     "members": [
-      "ocd-person/817877aa-a3ac-40a7-9f32-f40204840abf",
       "ocd-person/06d3f385-e129-46a1-b8a3-88d1b5efa2c8",
       "ocd-person/d7ca6eb8-615f-4b3c-8651-3a5f86577f0a",
       "ocd-person/1f3a2599-a310-46f5-9b72-ea57f7b59c9b",
       "ocd-person/8664c246-dc7e-48aa-9db1-9e33055dcb67",
-      "ocd-person/b6bacabc-6ff6-4bc6-9631-fbbf067f9f0e",
       "ocd-person/9b4883f0-d68f-48df-b4f1-de6d401e420e",
-      "ocd-person/d5507f4a-a8ab-4249-a9ae-3ea728a6728b",
       "ocd-person/947a4007-eb7a-43c7-9519-8e77fb3a6919",
       "ocd-person/8274985f-2a84-4d59-a4e4-d1ba9555e64b",
       "ocd-person/b0d78104-aa08-4d01-9b7e-25d9aa422806",
@@ -647,7 +621,6 @@
     "name": "Law and Justice Interim",
     "chamber": "legislature",
     "members": [
-      "ocd-person/817877aa-a3ac-40a7-9f32-f40204840abf",
       "ocd-person/ba9f3268-99c4-4f05-ac5b-c552e8c3aedc",
       "ocd-person/69cfa3aa-7091-4752-a99c-b6a42c70b17b",
       "ocd-person/8664c246-dc7e-48aa-9db1-9e33055dcb67",
@@ -664,13 +637,10 @@
     "name": "Legislative Administration",
     "chamber": "house",
     "members": [
-      "ocd-person/0602a63c-7e36-4bb5-9a8a-21b7f684ff75",
       "ocd-person/89cfc24f-851d-46c8-ad39-9cc888a437a5",
       "ocd-person/4d9cab5d-56c1-4262-9063-052b13b7d0c2",
-      "ocd-person/817877aa-a3ac-40a7-9f32-f40204840abf",
       "ocd-person/94db4829-5bc5-433b-9617-f1e9740ad694",
       "ocd-person/5492c1bb-9eb1-4cf9-a689-0de78812382f",
-      "ocd-person/d5507f4a-a8ab-4249-a9ae-3ea728a6728b",
       "ocd-person/5692ad8b-7258-409d-bbf3-63d6748e8b68",
       "ocd-person/06d3f385-e129-46a1-b8a3-88d1b5efa2c8",
       "ocd-person/14a4fd05-5a3c-444e-82dc-5216deb9cd62",
@@ -756,7 +726,6 @@
     "members": [
       "ocd-person/92191849-ad4d-479b-9168-582773a9f6bb",
       "ocd-person/4d9cab5d-56c1-4262-9063-052b13b7d0c2",
-      "ocd-person/8583c5f0-fc55-4f5b-9664-19d44f7f25b3",
       "ocd-person/e47950ef-92f1-41d1-8f1c-5b579fb80e57",
       "ocd-person/60009e1c-4fef-4511-b59b-02b39b406a1d",
       "ocd-person/d6bca004-d3ef-4015-9c88-b4d536110436",
@@ -766,9 +735,6 @@
       "ocd-person/8cf123ff-85f6-4652-922a-87c0cb474573",
       "ocd-person/d640b7b9-98c0-48f4-820d-24440c180667",
       "ocd-person/86031b2b-034f-4791-8c0e-b0dd4d776eb6",
-      "ocd-person/3d8ef86d-689a-40ed-a09d-2f612a7ecf6a",
-      "ocd-person/2062cc82-e160-435d-ab16-c57305a13db4",
-      "ocd-person/ed3e498d-5160-4f6a-8580-ee2a4d877b5d",
       "ocd-person/b86dc3b3-7ea1-4fee-a11c-151130205f55",
       "ocd-person/83f50436-e02e-41b0-b6bb-dd44973665c8",
       "ocd-person/3808001c-481b-413d-bf39-0f6dce17912a"
@@ -785,7 +751,6 @@
       "ocd-person/81d4b739-eb62-4dae-85db-9e053fb0d886",
       "ocd-person/d0749550-4529-4d4b-8278-41e6a1a8da42",
       "ocd-person/947a4007-eb7a-43c7-9519-8e77fb3a6919",
-      "ocd-person/ef4c6827-f405-491c-a349-d1ede87549c1",
       "ocd-person/3f7c50cf-76f5-4948-9777-c4801fd63fdf",
       "ocd-person/7e2b7b5b-0e72-4dac-ab5d-cc44450aeb95",
       "ocd-person/929408f9-eade-45b3-bb06-06da68b8e36d",
@@ -843,8 +808,7 @@
       "ocd-person/4e6ad74d-1e72-4d2b-ac0d-557f429b3e9a",
       "ocd-person/92191849-ad4d-479b-9168-582773a9f6bb",
       "ocd-person/f04a0d34-6c7b-4d78-8215-d430eeff5fee",
-      "ocd-person/4d9cab5d-56c1-4262-9063-052b13b7d0c2",
-      "ocd-person/0ddba0a3-ab07-4d9a-ab04-5883d59a42f1"
+      "ocd-person/4d9cab5d-56c1-4262-9063-052b13b7d0c2"
     ],
     "officialUrl": "https://leg.mt.gov/lfd/interim-budget-committee-section-f"
   },
@@ -854,9 +818,7 @@
     "chamber": "legislature",
     "members": [
       "ocd-person/e46e64b0-2c6e-4581-b281-bc4c0993fa5b",
-      "ocd-person/2062cc82-e160-435d-ab16-c57305a13db4",
       "ocd-person/92191849-ad4d-479b-9168-582773a9f6bb",
-      "ocd-person/ed3e498d-5160-4f6a-8580-ee2a4d877b5d",
       "ocd-person/4d9cab5d-56c1-4262-9063-052b13b7d0c2",
       "ocd-person/83f50436-e02e-41b0-b6bb-dd44973665c8"
     ],
@@ -869,8 +831,6 @@
     "members": [
       "ocd-person/4b0e74d3-19ae-449e-b712-ac96d2c1a165",
       "ocd-person/69cfa3aa-7091-4752-a99c-b6a42c70b17b",
-      "ocd-person/0bb87197-276c-4ea7-9e93-cf782879e010",
-      "ocd-person/b6bacabc-6ff6-4bc6-9631-fbbf067f9f0e",
       "ocd-person/afffd4a2-fd6b-4cc5-8eff-8aa1f696db3a",
       "ocd-person/ec4cdcd7-d8b8-4c37-84ce-a99749b22ca3",
       "ocd-person/370cab6e-1802-49f1-938f-1b0d1c036cd8",
@@ -926,7 +886,6 @@
       "ocd-person/54c93c1b-968f-4b39-a17f-26ebcb266f69",
       "ocd-person/83f50436-e02e-41b0-b6bb-dd44973665c8",
       "ocd-person/69cfa3aa-7091-4752-a99c-b6a42c70b17b",
-      "ocd-person/0bb87197-276c-4ea7-9e93-cf782879e010",
       "ocd-person/afffd4a2-fd6b-4cc5-8eff-8aa1f696db3a",
       "ocd-person/ec4cdcd7-d8b8-4c37-84ce-a99749b22ca3",
       "ocd-person/9fe046dc-4a09-4f3a-8054-97718b4dc017",
@@ -944,8 +903,6 @@
       "ocd-person/d6bca004-d3ef-4015-9c88-b4d536110436",
       "ocd-person/54c93c1b-968f-4b39-a17f-26ebcb266f69",
       "ocd-person/cf8ab221-3027-4ab8-81bc-66bc28e342fb",
-      "ocd-person/3d8ef86d-689a-40ed-a09d-2f612a7ecf6a",
-      "ocd-person/2062cc82-e160-435d-ab16-c57305a13db4",
       "ocd-person/ea9c7cc2-da2d-430e-a997-824818295244"
     ],
     "officialUrl": "https://leg.mt.gov/lfd/interim-budget-committee-section-c"
@@ -1008,14 +965,12 @@
       "ocd-person/3a84733c-95e7-4927-af5f-63f82cb8a884",
       "ocd-person/afcd51eb-e3cf-4bc4-8093-80f884de54e2",
       "ocd-person/1f3a2599-a310-46f5-9b72-ea57f7b59c9b",
-      "ocd-person/817877aa-a3ac-40a7-9f32-f40204840abf",
       "ocd-person/69cfa3aa-7091-4752-a99c-b6a42c70b17b",
       "ocd-person/e46e64b0-2c6e-4581-b281-bc4c0993fa5b",
       "ocd-person/8664c246-dc7e-48aa-9db1-9e33055dcb67",
       "ocd-person/8cf123ff-85f6-4652-922a-87c0cb474573",
       "ocd-person/db529569-d550-4ed9-b371-b5a1cae9e007",
       "ocd-person/ab3accc3-6794-45c1-9f78-27d524aecc00",
-      "ocd-person/8583c5f0-fc55-4f5b-9664-19d44f7f25b3",
       "ocd-person/0fd1ad64-349c-42d9-ae46-4ff7d3eb9495",
       "ocd-person/ec4cdcd7-d8b8-4c37-84ce-a99749b22ca3",
       "ocd-person/228fbd51-8789-433e-a790-52e395da0dd0",
@@ -1038,7 +993,6 @@
       "ocd-person/9f2826d8-7d78-45bd-b5a8-2bbc9f7eff2d",
       "ocd-person/83f50436-e02e-41b0-b6bb-dd44973665c8",
       "ocd-person/53b80943-16fb-4e9a-a2ff-dc5d476af9de",
-      "ocd-person/637f0db7-9c93-478e-904b-a36d0a2a67b1",
       "ocd-person/8f827a3b-16fe-4e09-bad0-c3e29c73d9c8",
       "ocd-person/4b0e74d3-19ae-449e-b712-ac96d2c1a165"
     ],
@@ -1053,11 +1007,9 @@
       "ocd-person/d6bca004-d3ef-4015-9c88-b4d536110436",
       "ocd-person/5692ad8b-7258-409d-bbf3-63d6748e8b68",
       "ocd-person/1f3a2599-a310-46f5-9b72-ea57f7b59c9b",
-      "ocd-person/817877aa-a3ac-40a7-9f32-f40204840abf",
       "ocd-person/e46e64b0-2c6e-4581-b281-bc4c0993fa5b",
       "ocd-person/8664c246-dc7e-48aa-9db1-9e33055dcb67",
       "ocd-person/db529569-d550-4ed9-b371-b5a1cae9e007",
-      "ocd-person/8583c5f0-fc55-4f5b-9664-19d44f7f25b3",
       "ocd-person/228fbd51-8789-433e-a790-52e395da0dd0",
       "ocd-person/29b81d32-dc72-49d8-8bef-ca4b60fe9c87",
       "ocd-person/1cc82ae1-087a-497e-9f01-6a96201815e3",
@@ -1068,8 +1020,7 @@
       "ocd-person/64bf2cec-e248-4708-9462-1c3a971ad653",
       "ocd-person/a379258c-d227-4861-998b-15bb543886e2",
       "ocd-person/9f2826d8-7d78-45bd-b5a8-2bbc9f7eff2d",
-      "ocd-person/53b80943-16fb-4e9a-a2ff-dc5d476af9de",
-      "ocd-person/637f0db7-9c93-478e-904b-a36d0a2a67b1"
+      "ocd-person/53b80943-16fb-4e9a-a2ff-dc5d476af9de"
     ],
     "officialUrl": "https://laws.leg.mt.gov/legprd/LAW0240W$CMTE.ActionQuery?P_SESS=20231&P_COM_NM=%28H%29+Rules&P_ACTN_DTM=&U_ACTN_DTM=&Z_ACTION2=Find"
   },
@@ -1087,7 +1038,6 @@
       "ocd-person/ec4cdcd7-d8b8-4c37-84ce-a99749b22ca3",
       "ocd-person/4e6ad74d-1e72-4d2b-ac0d-557f429b3e9a",
       "ocd-person/e085c6ea-bb53-4daf-8a02-5268818158bd",
-      "ocd-person/2062cc82-e160-435d-ab16-c57305a13db4",
       "ocd-person/a936c9c8-0a8d-4bcf-8da0-1a9b9ac80ab2",
       "ocd-person/9fe046dc-4a09-4f3a-8054-97718b4dc017",
       "ocd-person/4877fdac-4a93-4654-ad03-1b3038145c69",
@@ -1102,7 +1052,6 @@
     "name": "School Funding Interim Commission",
     "chamber": "legislature",
     "members": [
-      "ocd-person/8583c5f0-fc55-4f5b-9664-19d44f7f25b3",
       "ocd-person/1cc82ae1-087a-497e-9f01-6a96201815e3",
       "ocd-person/f87d7b76-3065-48f4-bc3b-50bf00926180",
       "ocd-person/e46e64b0-2c6e-4581-b281-bc4c0993fa5b",
@@ -1123,7 +1072,6 @@
     "chamber": "house",
     "members": [
       "ocd-person/7f228ad4-2fec-4ec3-8ae9-18cef8e8969a",
-      "ocd-person/ef4c6827-f405-491c-a349-d1ede87549c1",
       "ocd-person/94db4829-5bc5-433b-9617-f1e9740ad694",
       "ocd-person/81d4b739-eb62-4dae-85db-9e053fb0d886",
       "ocd-person/370cab6e-1802-49f1-938f-1b0d1c036cd8",
@@ -1138,7 +1086,6 @@
       "ocd-person/929408f9-eade-45b3-bb06-06da68b8e36d",
       "ocd-person/15741bd0-a194-4a29-9339-d088add2e6b8",
       "ocd-person/20bdbec3-719d-4b1c-b0ec-63ebb7a48dae",
-      "ocd-person/637f0db7-9c93-478e-904b-a36d0a2a67b1",
       "ocd-person/01b5e40e-16c0-48df-8e7b-28877a05fe28"
     ],
     "officialUrl": "https://laws.leg.mt.gov/legprd/LAW0240W$CMTE.ActionQuery?P_SESS=20231&P_COM_NM=%28H%29+State+Administration&P_ACTN_DTM=&U_ACTN_DTM=&Z_ACTION2=Find"
@@ -1153,7 +1100,6 @@
       "ocd-person/8f827a3b-16fe-4e09-bad0-c3e29c73d9c8",
       "ocd-person/cf7f704c-87ac-4bcd-821a-9377bbbee43f",
       "ocd-person/06134a1a-df5e-43c6-9622-ca7f946faa88",
-      "ocd-person/2062cc82-e160-435d-ab16-c57305a13db4",
       "ocd-person/109f7bbf-905d-418c-b8e2-11705af0a5fb",
       "ocd-person/307202d9-6626-46a3-9697-0cc5f80356e4",
       "ocd-person/3808001c-481b-413d-bf39-0f6dce17912a"
@@ -1168,7 +1114,6 @@
       "ocd-person/02b6c314-f7d8-4573-9747-b5d97d5b3960",
       "ocd-person/06134a1a-df5e-43c6-9622-ca7f946faa88",
       "ocd-person/66924fc4-cbd4-42c5-bdda-2348131b4518",
-      "ocd-person/ef4c6827-f405-491c-a349-d1ede87549c1",
       "ocd-person/14a4fd05-5a3c-444e-82dc-5216deb9cd62",
       "ocd-person/929408f9-eade-45b3-bb06-06da68b8e36d",
       "ocd-person/d8ff9a89-7988-4c31-9548-cc968eea3b35",
@@ -1184,7 +1129,6 @@
     "name": "State-Tribal Relations",
     "chamber": "legislature",
     "members": [
-      "ocd-person/637f0db7-9c93-478e-904b-a36d0a2a67b1",
       "ocd-person/29925f97-152a-473e-951e-27d55dba532e",
       "ocd-person/72eca5f2-a7b5-463d-b49d-681eaf30ffea",
       "ocd-person/06134a1a-df5e-43c6-9622-ca7f946faa88",
@@ -1207,7 +1151,6 @@
       "ocd-person/a010acb1-3638-4369-ac44-23ce1661b36f",
       "ocd-person/578dada9-9f18-470a-ae8f-e8516a5e9635",
       "ocd-person/733ea07d-29e9-4259-b489-6ae30bc76bce",
-      "ocd-person/0602a63c-7e36-4bb5-9a8a-21b7f684ff75",
       "ocd-person/6fa7b921-7111-45a9-a5f9-1be6cc8ba2ea",
       "ocd-person/19740d5e-e86e-4099-9121-9e70e6277775",
       "ocd-person/51c3b0b8-ee51-48bb-8b83-b50ea6f670ec",
@@ -1261,7 +1204,6 @@
       "ocd-person/51f462fa-2f25-40cf-a73f-3d9d60ea8936",
       "ocd-person/9b4883f0-d68f-48df-b4f1-de6d401e420e",
       "ocd-person/01b5e40e-16c0-48df-8e7b-28877a05fe28",
-      "ocd-person/b6bacabc-6ff6-4bc6-9631-fbbf067f9f0e",
       "ocd-person/83bac865-b5d7-4797-ae5a-2cb5d29e9626",
       "ocd-person/db529569-d550-4ed9-b371-b5a1cae9e007",
       "ocd-person/81d4b739-eb62-4dae-85db-9e053fb0d886",
@@ -1285,7 +1227,6 @@
       "ocd-person/81d4b739-eb62-4dae-85db-9e053fb0d886",
       "ocd-person/9b4883f0-d68f-48df-b4f1-de6d401e420e",
       "ocd-person/e5cf63ad-879c-435f-819e-a3326862b1b8",
-      "ocd-person/d5507f4a-a8ab-4249-a9ae-3ea728a6728b",
       "ocd-person/419a79a5-8153-4a77-9533-0833b8b57fad",
       "ocd-person/01b5e40e-16c0-48df-8e7b-28877a05fe28"
     ],
@@ -1299,7 +1240,6 @@
       "ocd-person/4b0e74d3-19ae-449e-b712-ac96d2c1a165",
       "ocd-person/51c3b0b8-ee51-48bb-8b83-b50ea6f670ec",
       "ocd-person/cf7f704c-87ac-4bcd-821a-9377bbbee43f",
-      "ocd-person/0bb87197-276c-4ea7-9e93-cf782879e010",
       "ocd-person/f04b91d7-0281-486a-abce-e96b5b1e5659",
       "ocd-person/2c714bfa-23c8-496d-a0ad-718b806db836",
       "ocd-person/53b80943-16fb-4e9a-a2ff-dc5d476af9de",

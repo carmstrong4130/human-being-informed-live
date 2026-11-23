@@ -47,8 +47,6 @@
       "ocd-person/9026e10a-e925-4bcb-ba28-85852dc4b2a4",
       "ocd-person/e57fb9b8-7870-4bd2-8f46-df05edf038ac",
       "ocd-person/ba6cafdb-f65b-4397-bc36-3d4c0a248cca",
-      "ocd-person/8ae09510-12a7-41f7-ae83-82b48e3b9af4",
-      "ocd-person/5393ab25-fbd9-455b-8da2-76c53e955823",
       "ocd-person/d09ea440-65a0-4e4f-81dd-201202f1ff3c",
       "ocd-person/253942ff-e83a-46ca-a05a-2e8e8644b4c2",
       "ocd-person/8d581a25-a2ea-46ee-be26-3c6698559b78",
@@ -175,7 +173,6 @@
       "ocd-person/0867a6dd-db6b-4c2f-8748-f9b4782d9a19",
       "ocd-person/38379d8c-a63d-4e2b-88ee-ee6dcd646c95",
       "ocd-person/0b93e4f5-9d81-4c35-a9d3-04ad1375bae9",
-      "ocd-person/36e6313f-b85b-4c14-9ff4-e23fc015d904",
       "ocd-person/177ee919-8310-4485-9b07-041cd83b2947",
       "ocd-person/9fbc0383-4845-42ae-a2db-06b16c6f6728",
       "ocd-person/2271e390-772d-440c-9601-f72ed997092b"
@@ -266,9 +263,7 @@
       "ocd-person/0418164e-2e86-4186-9f2d-327cb86b7eda",
       "ocd-person/7c2a7a4b-f847-4efa-baea-2e5633acdcd5",
       "ocd-person/232b5c5d-87e8-4ce9-921c-8c05af96afd4",
-      "ocd-person/5393ab25-fbd9-455b-8da2-76c53e955823",
       "ocd-person/92f41e40-4782-4c52-81a1-de8f78e05ab1",
-      "ocd-person/36e6313f-b85b-4c14-9ff4-e23fc015d904",
       "ocd-person/9ec0fe7d-36ae-437b-9bcf-754da8e4e247",
       "ocd-person/2271e390-772d-440c-9601-f72ed997092b"
     ],
@@ -440,7 +435,6 @@
       "ocd-person/86f0d40f-05f4-46a2-9c24-21ff52fdc6fe",
       "ocd-person/0e4cb257-11b9-4772-b323-624ef28fb8b6",
       "ocd-person/c3ce882c-89d3-453c-a70f-b0ef9046fcf3",
-      "ocd-person/ab6c2e37-3818-467c-ad60-997274e897d0",
       "ocd-person/be00c352-4825-4b80-97cd-954097e3a482",
       "ocd-person/0418164e-2e86-4186-9f2d-327cb86b7eda",
       "ocd-person/0692b705-a577-4edb-9da0-8c828e2473ab",
@@ -491,7 +485,6 @@
       "ocd-person/38379d8c-a63d-4e2b-88ee-ee6dcd646c95",
       "ocd-person/515dbb17-6f5d-482a-8799-a2490be688fb",
       "ocd-person/395603e6-0fdf-4cf6-bacb-18d98c848990",
-      "ocd-person/ab6c2e37-3818-467c-ad60-997274e897d0",
       "ocd-person/6bfe5c90-c168-41e5-a36d-6dcab4c0f5be",
       "ocd-person/0f51a760-22e6-4a05-8be0-983dffe30e42",
       "ocd-person/b722dd05-587d-4b70-90b2-37f1e75be01f",
@@ -514,8 +507,7 @@
     "name": "Governor's Redistricting Advisory Commission",
     "chamber": "legislature",
     "members": [
-      "ocd-person/86f0d40f-05f4-46a2-9c24-21ff52fdc6fe",
-      "ocd-person/ab6c2e37-3818-467c-ad60-997274e897d0"
+      "ocd-person/86f0d40f-05f4-46a2-9c24-21ff52fdc6fe"
     ],
     "officialUrl": "https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=grc"
   },
@@ -534,14 +526,12 @@
       "ocd-person/fa2b66d8-b93a-434b-9588-9b5cf3fd2e4b",
       "ocd-person/3972ae32-865b-4f83-961f-d8a7ca703ad5",
       "ocd-person/d7346fb4-948a-4e86-8b06-5e43345e4b4a",
-      "ocd-person/36e6313f-b85b-4c14-9ff4-e23fc015d904",
       "ocd-person/ba217836-74e4-49ec-8eac-58d21e792e63",
       "ocd-person/9ec0fe7d-36ae-437b-9bcf-754da8e4e247",
       "ocd-person/8733ef57-5d09-47f2-9a16-d96cdc43485b",
       "ocd-person/ad9925ab-ab4a-46e9-a316-4d3a964736a3",
       "ocd-person/3347216b-1b03-4426-b469-1f69a709de40",
       "ocd-person/9b63f31e-5bc0-47bf-a901-0a8dcc2a67b7",
-      "ocd-person/bede8bef-3c7b-469d-809d-98ee3be92630",
       "ocd-person/d8ab28c1-cdd0-4bef-80a6-9712887594b0"
     ],
     "officialUrl": "https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=hlt"
@@ -696,7 +686,6 @@
       "ocd-person/88aa2d42-9bca-4df7-b961-1516d5c1f73a",
       "ocd-person/0e4cb257-11b9-4772-b323-624ef28fb8b6",
       "ocd-person/de3cab57-1771-4805-b984-618ad887e38e",
-      "ocd-person/ab6c2e37-3818-467c-ad60-997274e897d0",
       "ocd-person/0692b705-a577-4edb-9da0-8c828e2473ab",
       "ocd-person/64b23008-9889-4fd1-9353-42888d9bc4bb",
       "ocd-person/ea24b6b8-ecff-4a51-badf-001c8889c5df",
@@ -714,7 +703,6 @@
       "ocd-person/b86e252c-2904-4d28-9d2f-b13d854efa66",
       "ocd-person/55cb04cb-cd28-44ed-a4a4-dcb2b064ede9",
       "ocd-person/b120ed9c-3669-44e7-a5ef-710b716071e7",
-      "ocd-person/36e6313f-b85b-4c14-9ff4-e23fc015d904",
       "ocd-person/9fbc0383-4845-42ae-a2db-06b16c6f6728",
       "ocd-person/ad9925ab-ab4a-46e9-a316-4d3a964736a3"
     ],
@@ -743,7 +731,6 @@
       "ocd-person/0867a6dd-db6b-4c2f-8748-f9b4782d9a19",
       "ocd-person/a5a952f8-f001-4619-9056-103a1f4e4d8e",
       "ocd-person/6c4c1b4d-7c32-4d2b-83ab-d207f92e1818",
-      "ocd-person/5393ab25-fbd9-455b-8da2-76c53e955823",
       "ocd-person/253942ff-e83a-46ca-a05a-2e8e8644b4c2"
     ],
     "officialUrl": "https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=pjc"
@@ -754,7 +741,6 @@
     "chamber": "legislature",
     "members": [
       "ocd-person/0867a6dd-db6b-4c2f-8748-f9b4782d9a19",
-      "ocd-person/5393ab25-fbd9-455b-8da2-76c53e955823",
       "ocd-person/0e4cb257-11b9-4772-b323-624ef28fb8b6",
       "ocd-person/86f0d40f-05f4-46a2-9c24-21ff52fdc6fe",
       "ocd-person/be00c352-4825-4b80-97cd-954097e3a482",

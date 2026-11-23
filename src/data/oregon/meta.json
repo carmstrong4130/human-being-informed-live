@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-10-12T17:59:27.850Z",
+  "lastUpdated": "2026-11-23T20:17:30.047Z",
   "session": {
     "id": null,
     "label": "",
@@ -9,7 +9,7 @@
   },
   "counts": {
     "legislators": 90,
-    "committees": 51,
+    "committees": 52,
     "bills": 0,
     "voteEvents": 0
   },
@@ -17,5 +17,5 @@
     "name": "Oregon Legislative Assembly",
     "url": "https://www.oregonlegislature.gov"
   },
-  "lastUpdatedRoster": "2026-10-12T17:59:27.850Z"
+  "lastUpdatedRoster": "2026-11-23T20:17:30.047Z"
 }

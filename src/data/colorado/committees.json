@@ -41,7 +41,6 @@
     "chamber": "house",
     "members": [
       "ocd-person/f376a75e-e0b0-4bf7-95b1-0931ade3bdb8",
-      "ocd-person/c8c1a9c5-c7c2-4894-8829-fc83251bcaf2",
       "ocd-person/278f042b-4fe3-4325-ad59-bc240e4fda0c",
       "ocd-person/fa9b604d-5981-4de1-97bc-9400e03909c9",
       "ocd-person/bd50bf12-cf63-4a3d-a887-93008333e694",
@@ -98,11 +97,10 @@
     "name": "Budget",
     "chamber": "legislature",
     "members": [
-      "ocd-person/c8c1a9c5-c7c2-4894-8829-fc83251bcaf2",
-      "ocd-person/c2cade07-9c95-4439-938c-77ac4ed44fab",
-      "ocd-person/6d1fcaf0-ed3d-4772-876f-09dc5e931556",
       "ocd-person/829879ea-a9a3-42b6-8f5f-d209b1cc961d",
       "ocd-person/f376a75e-e0b0-4bf7-95b1-0931ade3bdb8",
+      "ocd-person/6d1fcaf0-ed3d-4772-876f-09dc5e931556",
+      "ocd-person/d7569723-ddde-4706-a857-422804198fa8",
       "ocd-person/5dae0c7f-430e-42a2-906d-9e177782f91b"
     ],
     "officialUrl": "https://leg.colorado.gov/agencies/joint-budget-committee"
@@ -123,7 +121,6 @@
       "ocd-person/04df7ed2-3683-4e00-ae08-9660cd6d878b",
       "ocd-person/d5be5146-f7a9-46eb-86f9-b0d1cebc4e9c",
       "ocd-person/e7b1210b-3400-4ad4-a461-a55023e54042",
-      "ocd-person/b44045eb-e2fb-4723-9e91-d68fb55c0bf7",
       "ocd-person/851b5f31-0694-4674-a3b8-468b6eb1f0a8"
     ],
     "officialUrl": "https://leg.colorado.gov/committees/2026A/house/BusinessAffairsLabor"
@@ -172,7 +169,6 @@
       "ocd-person/829879ea-a9a3-42b6-8f5f-d209b1cc961d",
       "ocd-person/f376a75e-e0b0-4bf7-95b1-0931ade3bdb8",
       "ocd-person/6d1fcaf0-ed3d-4772-876f-09dc5e931556",
-      "ocd-person/c8c1a9c5-c7c2-4894-8829-fc83251bcaf2",
       "ocd-person/c2cade07-9c95-4439-938c-77ac4ed44fab",
       "ocd-person/ebf0c3de-2f58-436f-af67-12863f9cb552",
       "ocd-person/d5ec869e-db7a-480f-b270-428805b90cee",
@@ -256,9 +252,8 @@
     "members": [
       "ocd-person/53facaaf-5673-4c76-b15a-6b5061965ae1",
       "ocd-person/e4e1f1a9-7134-4d90-9fed-2aa7a0e3a307",
-      "ocd-person/715df6f2-cef6-4b88-b745-0207c8ffb4ff",
       "ocd-person/544a4247-320e-456a-b5dd-f0373bdad788",
-      "ocd-person/d8b6809c-61d9-4ea3-b21b-c846051468c2",
+      "ocd-person/fce5c955-f43d-4f80-bad5-8369223bc0ea",
       "ocd-person/ab377224-ab70-4c20-a535-baa429520e7c"
     ],
     "officialUrl": "https://leg.colorado.gov/committees/2026A/year-round/ExecutiveCommitteeoftheLegislativeCouncil"
@@ -305,7 +300,6 @@
     "chamber": "house",
     "members": [
       "ocd-person/d5ec869e-db7a-480f-b270-428805b90cee",
-      "ocd-person/b44045eb-e2fb-4723-9e91-d68fb55c0bf7",
       "ocd-person/5a396024-8dcf-438c-beca-a730e972d9d8",
       "ocd-person/5f8d1bd0-329b-4a87-8d2f-cb62b8f2e921",
       "ocd-person/df050043-0b4f-4b51-8df0-ffd6cd6cd5b2",
@@ -429,7 +423,6 @@
       "ocd-person/278f042b-4fe3-4325-ad59-bc240e4fda0c",
       "ocd-person/2d0d060c-6d5f-45da-a069-fe2be14547eb",
       "ocd-person/5f8d1bd0-329b-4a87-8d2f-cb62b8f2e921",
-      "ocd-person/715df6f2-cef6-4b88-b745-0207c8ffb4ff",
       "ocd-person/4be512fb-5ebc-422c-a858-d250cb5568ad",
       "ocd-person/2718c918-a38c-49c2-a120-5503164f959f",
       "ocd-person/2372415a-2aea-4423-8a3a-bed2d40493a6",
@@ -438,7 +431,6 @@
       "ocd-person/fce5c955-f43d-4f80-bad5-8369223bc0ea",
       "ocd-person/27716b46-14de-4097-a29c-1a882ae3cd3a",
       "ocd-person/c1a18202-08ad-487f-99bb-b1a606c15a22",
-      "ocd-person/d8b6809c-61d9-4ea3-b21b-c846051468c2",
       "ocd-person/ab377224-ab70-4c20-a535-baa429520e7c",
       "ocd-person/09af4a19-c07e-49b2-b320-104f3784705b",
       "ocd-person/561892b1-c618-43cb-9767-9237514f0a92"

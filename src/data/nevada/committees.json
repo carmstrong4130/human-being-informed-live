@@ -5,18 +5,11 @@
     "chamber": "house",
     "members": [
       "ocd-person/a76836f8-24c9-4f90-8e13-29f417a7ad9f",
-      "ocd-person/25e09131-39e3-4c58-96b0-6c1ac9e74b19",
       "ocd-person/287d0078-78f3-4717-8493-9f77d0eb57d6",
-      "ocd-person/b266a1bc-d8f5-472c-ba8d-e98e0d904ee3",
       "ocd-person/1555ff9d-7b4a-46d9-be19-6a4be444f574",
-      "ocd-person/61389b89-1169-49b3-a17b-c904f2111b4e",
-      "ocd-person/1707682b-c409-4d5e-9a2d-9505180de66c",
       "ocd-person/bd27bab3-8a47-439f-8ae5-8ce3ba534f90",
-      "ocd-person/5cafbfaf-3066-4080-9754-b53f337ba4ba",
       "ocd-person/d4a1125a-69d2-4de1-a4b4-af2aae20de09",
-      "ocd-person/a964be66-bd32-48ab-b6c4-9ede22177328",
-      "ocd-person/59a3b5f2-a135-48e5-9baa-98585f8ff35e",
-      "ocd-person/4caae060-1c91-4d9d-a8f9-83d74c7d0f58"
+      "ocd-person/59a3b5f2-a135-48e5-9baa-98585f8ff35e"
     ],
     "officialUrl": "https://www.leg.state.nv.us/App/NELIS/REL/82nd2023/Committee/398/Overview"
   },
@@ -47,12 +40,9 @@
       "ocd-person/7d16a086-5877-48e9-9e76-13c5159f89ce",
       "ocd-person/39e0ca55-992e-4558-aec5-279adb467de7",
       "ocd-person/1c4f97a9-c965-4d0d-b5b6-39b91aee4f49",
-      "ocd-person/282757f9-1693-4ac5-bd98-4315543cd61a",
       "ocd-person/9a681fc4-e005-4c1f-a16b-6fa2b02106e3",
-      "ocd-person/5cafbfaf-3066-4080-9754-b53f337ba4ba",
       "ocd-person/204b492e-4b29-4e8e-9c3e-d2d0f0a8ceea",
-      "ocd-person/99f4f903-1c4f-49f0-835f-c0b9b1aa0317",
-      "ocd-person/1af6f404-0dfc-424a-b6df-227f45782504"
+      "ocd-person/99f4f903-1c4f-49f0-835f-c0b9b1aa0317"
     ],
     "officialUrl": "https://www.leg.state.nv.us/App/NELIS/REL/82nd2023/Committee/399/Overview"
   },
@@ -79,8 +69,7 @@
       "ocd-person/7d16a086-5877-48e9-9e76-13c5159f89ce",
       "ocd-person/67f22a3d-05c3-4256-8260-dac682607fc7",
       "ocd-person/0828d1f5-5772-4e62-88d8-1650abb8b749",
-      "ocd-person/bf8b61a8-585a-4357-82f8-bd8de898262b",
-      "ocd-person/0460d67c-f5e3-4ff8-82c3-27caabeff9a2"
+      "ocd-person/bf8b61a8-585a-4357-82f8-bd8de898262b"
     ],
     "officialUrl": "https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/454/Overview"
   },
@@ -94,7 +83,6 @@
       "ocd-person/d95b3a70-9bb4-43b8-a376-9d3151f9c44d",
       "ocd-person/189d270a-96e5-45af-a2b8-bbcc2ad225c1",
       "ocd-person/6da4be55-c493-4b72-b436-5257259247d2",
-      "ocd-person/00ad1837-b472-4ce8-872d-e1eac1c1c6db",
       "ocd-person/d2ca0a59-3bf1-4e1c-b4d7-9da33a4c5152",
       "ocd-person/6aa57859-c195-4a44-9404-b6e2bbe4ac04"
     ],
@@ -110,14 +98,11 @@
       "ocd-person/11f44d71-88c1-4022-a2f5-f8ca9b8795f2",
       "ocd-person/bf8b61a8-585a-4357-82f8-bd8de898262b",
       "ocd-person/bedabc75-c6b4-4949-9e0e-76b9432e740f",
-      "ocd-person/61389b89-1169-49b3-a17b-c904f2111b4e",
       "ocd-person/b6a16a74-3cb4-43c1-83cd-1b6f211993a0",
       "ocd-person/9a681fc4-e005-4c1f-a16b-6fa2b02106e3",
       "ocd-person/bd27bab3-8a47-439f-8ae5-8ce3ba534f90",
-      "ocd-person/0460d67c-f5e3-4ff8-82c3-27caabeff9a2",
       "ocd-person/eae59702-f6de-431e-98f0-9c4bc5b6e059",
       "ocd-person/204b492e-4b29-4e8e-9c3e-d2d0f0a8ceea",
-      "ocd-person/1af6f404-0dfc-424a-b6df-227f45782504",
       "ocd-person/c1af6bc9-bae5-4174-a2f1-6b4d3c5fc496"
     ],
     "officialUrl": "https://www.leg.state.nv.us/App/NELIS/REL/82nd2023/Committee/396/Overview"
@@ -142,7 +127,6 @@
     "name": "Growth and Infrastructure",
     "chamber": "house",
     "members": [
-      "ocd-person/b88fd854-c97b-4908-a554-583b93bca5c4",
       "ocd-person/bd27bab3-8a47-439f-8ae5-8ce3ba534f90",
       "ocd-person/11f44d71-88c1-4022-a2f5-f8ca9b8795f2",
       "ocd-person/0828d1f5-5772-4e62-88d8-1650abb8b749",
@@ -175,17 +159,14 @@
     "members": [
       "ocd-person/fc07db44-bc3c-412b-a15e-dd013220411a",
       "ocd-person/fb919fa4-e37e-4268-9f5d-e4c3e9490475",
-      "ocd-person/20c9828b-8026-440a-9328-0c2cbcbad016",
       "ocd-person/67f22a3d-05c3-4256-8260-dac682607fc7",
       "ocd-person/7d16a086-5877-48e9-9e76-13c5159f89ce",
       "ocd-person/33330e1e-b22d-49d7-bce8-6964b289683a",
       "ocd-person/1c4f97a9-c965-4d0d-b5b6-39b91aee4f49",
       "ocd-person/684e4e66-da40-4914-943a-40ef578fa231",
       "ocd-person/bedabc75-c6b4-4949-9e0e-76b9432e740f",
-      "ocd-person/282757f9-1693-4ac5-bd98-4315543cd61a",
       "ocd-person/b6a16a74-3cb4-43c1-83cd-1b6f211993a0",
-      "ocd-person/9a681fc4-e005-4c1f-a16b-6fa2b02106e3",
-      "ocd-person/0460d67c-f5e3-4ff8-82c3-27caabeff9a2"
+      "ocd-person/9a681fc4-e005-4c1f-a16b-6fa2b02106e3"
     ],
     "officialUrl": "https://www.leg.state.nv.us/App/NELIS/REL/82nd2023/Committee/412/Overview"
   },
@@ -196,7 +177,6 @@
     "members": [
       "ocd-person/bcad4dc1-c812-409b-9cc9-e1d8c91fdafa",
       "ocd-person/d95b3a70-9bb4-43b8-a376-9d3151f9c44d",
-      "ocd-person/00ad1837-b472-4ce8-872d-e1eac1c1c6db",
       "ocd-person/05dee0b4-bfea-4473-b253-739895818b0d",
       "ocd-person/6aa57859-c195-4a44-9404-b6e2bbe4ac04"
     ],
@@ -216,11 +196,9 @@
       "ocd-person/70e15282-2812-4486-9d7e-06862aa45cc3",
       "ocd-person/b6a16a74-3cb4-43c1-83cd-1b6f211993a0",
       "ocd-person/9a681fc4-e005-4c1f-a16b-6fa2b02106e3",
-      "ocd-person/0460d67c-f5e3-4ff8-82c3-27caabeff9a2",
       "ocd-person/eae59702-f6de-431e-98f0-9c4bc5b6e059",
       "ocd-person/204b492e-4b29-4e8e-9c3e-d2d0f0a8ceea",
-      "ocd-person/99f4f903-1c4f-49f0-835f-c0b9b1aa0317",
-      "ocd-person/1af6f404-0dfc-424a-b6df-227f45782504"
+      "ocd-person/99f4f903-1c4f-49f0-835f-c0b9b1aa0317"
     ],
     "officialUrl": "https://www.leg.state.nv.us/App/NELIS/REL/36th2025Special/Committee/460/Overview"
   },
@@ -233,7 +211,6 @@
       "ocd-person/05dee0b4-bfea-4473-b253-739895818b0d",
       "ocd-person/d95b3a70-9bb4-43b8-a376-9d3151f9c44d",
       "ocd-person/189d270a-96e5-45af-a2b8-bbcc2ad225c1",
-      "ocd-person/00ad1837-b472-4ce8-872d-e1eac1c1c6db",
       "ocd-person/4acffaa7-5568-47e3-b476-bdf23867605e"
     ],
     "officialUrl": "https://www.leg.state.nv.us/App/NELIS/REL/36th2025Special/Committee/457/Overview"
@@ -243,20 +220,13 @@
     "name": "Jobs and Economy Special",
     "chamber": "house",
     "members": [
-      "ocd-person/b266a1bc-d8f5-472c-ba8d-e98e0d904ee3",
       "ocd-person/1fa69460-c910-4cf1-acfb-1d44c342e658",
-      "ocd-person/20c9828b-8026-440a-9328-0c2cbcbad016",
       "ocd-person/39e0ca55-992e-4558-aec5-279adb467de7",
       "ocd-person/33330e1e-b22d-49d7-bce8-6964b289683a",
       "ocd-person/1c4f97a9-c965-4d0d-b5b6-39b91aee4f49",
-      "ocd-person/61389b89-1169-49b3-a17b-c904f2111b4e",
-      "ocd-person/b88fd854-c97b-4908-a554-583b93bca5c4",
       "ocd-person/bd27bab3-8a47-439f-8ae5-8ce3ba534f90",
       "ocd-person/d4a1125a-69d2-4de1-a4b4-af2aae20de09",
-      "ocd-person/a964be66-bd32-48ab-b6c4-9ede22177328",
-      "ocd-person/25e09131-39e3-4c58-96b0-6c1ac9e74b19",
-      "ocd-person/59a3b5f2-a135-48e5-9baa-98585f8ff35e",
-      "ocd-person/4caae060-1c91-4d9d-a8f9-83d74c7d0f58"
+      "ocd-person/59a3b5f2-a135-48e5-9baa-98585f8ff35e"
     ],
     "officialUrl": "https://www.leg.state.nv.us/App/NELIS/REL/36th2025Special/Committee/458/Overview"
   },
@@ -289,9 +259,6 @@
       "ocd-person/7d16a086-5877-48e9-9e76-13c5159f89ce",
       "ocd-person/1555ff9d-7b4a-46d9-be19-6a4be444f574",
       "ocd-person/684e4e66-da40-4914-943a-40ef578fa231",
-      "ocd-person/282757f9-1693-4ac5-bd98-4315543cd61a",
-      "ocd-person/1707682b-c409-4d5e-9a2d-9505180de66c",
-      "ocd-person/5cafbfaf-3066-4080-9754-b53f337ba4ba",
       "ocd-person/99f4f903-1c4f-49f0-835f-c0b9b1aa0317"
     ],
     "officialUrl": "https://www.leg.state.nv.us/App/NELIS/REL/82nd2023/Committee/392/Overview"
@@ -319,15 +286,10 @@
     "members": [
       "ocd-person/39e0ca55-992e-4558-aec5-279adb467de7",
       "ocd-person/67f22a3d-05c3-4256-8260-dac682607fc7",
-      "ocd-person/20c9828b-8026-440a-9328-0c2cbcbad016",
       "ocd-person/287d0078-78f3-4717-8493-9f77d0eb57d6",
       "ocd-person/0828d1f5-5772-4e62-88d8-1650abb8b749",
-      "ocd-person/b266a1bc-d8f5-472c-ba8d-e98e0d904ee3",
       "ocd-person/684e4e66-da40-4914-943a-40ef578fa231",
-      "ocd-person/70e15282-2812-4486-9d7e-06862aa45cc3",
-      "ocd-person/1707682b-c409-4d5e-9a2d-9505180de66c",
-      "ocd-person/0460d67c-f5e3-4ff8-82c3-27caabeff9a2",
-      "ocd-person/25e09131-39e3-4c58-96b0-6c1ac9e74b19"
+      "ocd-person/70e15282-2812-4486-9d7e-06862aa45cc3"
     ],
     "officialUrl": "https://www.leg.state.nv.us/App/NELIS/REL/82nd2023/Committee/394/Overview"
   },
@@ -354,8 +316,6 @@
       "ocd-person/6fee4c5a-f125-46bc-b11a-d254e40428e4",
       "ocd-person/11f44d71-88c1-4022-a2f5-f8ca9b8795f2",
       "ocd-person/a76836f8-24c9-4f90-8e13-29f417a7ad9f",
-      "ocd-person/61389b89-1169-49b3-a17b-c904f2111b4e",
-      "ocd-person/b88fd854-c97b-4908-a554-583b93bca5c4",
       "ocd-person/b6a16a74-3cb4-43c1-83cd-1b6f211993a0",
       "ocd-person/204b492e-4b29-4e8e-9c3e-d2d0f0a8ceea",
       "ocd-person/00175071-948a-4814-b66e-b07b2ec7785d",
@@ -390,9 +350,6 @@
       "ocd-person/7d16a086-5877-48e9-9e76-13c5159f89ce",
       "ocd-person/1555ff9d-7b4a-46d9-be19-6a4be444f574",
       "ocd-person/4e25af9f-4cb3-4812-8a12-2f1012aa6cb7",
-      "ocd-person/282757f9-1693-4ac5-bd98-4315543cd61a",
-      "ocd-person/1707682b-c409-4d5e-9a2d-9505180de66c",
-      "ocd-person/5cafbfaf-3066-4080-9754-b53f337ba4ba",
       "ocd-person/00175071-948a-4814-b66e-b07b2ec7785d",
       "ocd-person/c1af6bc9-bae5-4174-a2f1-6b4d3c5fc496"
     ],
@@ -425,9 +382,7 @@
       "ocd-person/1555ff9d-7b4a-46d9-be19-6a4be444f574",
       "ocd-person/33330e1e-b22d-49d7-bce8-6964b289683a",
       "ocd-person/bedabc75-c6b4-4949-9e0e-76b9432e740f",
-      "ocd-person/a964be66-bd32-48ab-b6c4-9ede22177328",
-      "ocd-person/eae59702-f6de-431e-98f0-9c4bc5b6e059",
-      "ocd-person/1af6f404-0dfc-424a-b6df-227f45782504"
+      "ocd-person/eae59702-f6de-431e-98f0-9c4bc5b6e059"
     ],
     "officialUrl": "https://www.leg.state.nv.us/App/NELIS/REL/82nd2023/Committee/400/Overview"
   },
@@ -438,7 +393,6 @@
     "members": [
       "ocd-person/6da4be55-c493-4b72-b436-5257259247d2",
       "ocd-person/bcad4dc1-c812-409b-9cc9-e1d8c91fdafa",
-      "ocd-person/00ad1837-b472-4ce8-872d-e1eac1c1c6db",
       "ocd-person/deb46b96-7bab-40be-a145-8d397b436d87",
       "ocd-person/4acffaa7-5568-47e3-b476-bdf23867605e"
     ],
@@ -449,19 +403,13 @@
     "name": "Ways and Means",
     "chamber": "house",
     "members": [
-      "ocd-person/b266a1bc-d8f5-472c-ba8d-e98e0d904ee3",
       "ocd-person/1fa69460-c910-4cf1-acfb-1d44c342e658",
-      "ocd-person/20c9828b-8026-440a-9328-0c2cbcbad016",
       "ocd-person/39e0ca55-992e-4558-aec5-279adb467de7",
       "ocd-person/33330e1e-b22d-49d7-bce8-6964b289683a",
       "ocd-person/1c4f97a9-c965-4d0d-b5b6-39b91aee4f49",
-      "ocd-person/b88fd854-c97b-4908-a554-583b93bca5c4",
       "ocd-person/70e15282-2812-4486-9d7e-06862aa45cc3",
       "ocd-person/d4a1125a-69d2-4de1-a4b4-af2aae20de09",
-      "ocd-person/a964be66-bd32-48ab-b6c4-9ede22177328",
-      "ocd-person/25e09131-39e3-4c58-96b0-6c1ac9e74b19",
       "ocd-person/59a3b5f2-a135-48e5-9baa-98585f8ff35e",
-      "ocd-person/4caae060-1c91-4d9d-a8f9-83d74c7d0f58",
       "ocd-person/fc07db44-bc3c-412b-a15e-dd013220411a"
     ],
     "officialUrl": "https://www.leg.state.nv.us/App/NELIS/REL/82nd2023/Committee/395/Overview"

@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-10-26T15:14:33.972Z",
+  "lastUpdated": "2026-11-23T20:17:30.047Z",
   "session": {
     "id": null,
     "label": "",
@@ -9,7 +9,7 @@
   },
   "counts": {
     "legislators": 150,
-    "committees": 71,
+    "committees": 73,
     "bills": 0,
     "voteEvents": 0
   },
@@ -17,5 +17,5 @@
     "name": "Indiana General Assembly",
     "url": "https://www.in.gov"
   },
-  "lastUpdatedRoster": "2026-10-26T15:14:33.972Z"
+  "lastUpdatedRoster": "2026-11-23T20:17:30.047Z"
 }
