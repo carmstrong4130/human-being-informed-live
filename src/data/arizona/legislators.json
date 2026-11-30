@@ -20,7 +20,7 @@
   {
     "id": "ocd-person/6dba6afa-b274-4273-b8c6-270d27214eee",
     "name": "Alma Hern\\xE1ndez",
-    "chamber": "house",
+    "chamber": "senate",
     "party": "D",
     "district": "20",
     "bioUrl": "https://www.azleg.gov/house-member/?legislature=55&legislator=2033",
@@ -155,7 +155,7 @@
   {
     "id": "ocd-person/51520de4-0e87-475b-91d2-99aa18addf72",
     "name": "David Gowan",
-    "chamber": "senate",
+    "chamber": "house",
     "party": "R",
     "district": "19",
     "bioUrl": "https://www.azleg.gov/senate-member/?legislature=55&legislator=1968",
@@ -209,7 +209,7 @@
   {
     "id": "ocd-person/1e39adcf-868d-4722-a07b-09fcd36ad9ed",
     "name": "Gail Griffin",
-    "chamber": "house",
+    "chamber": "senate",
     "party": "R",
     "district": "19",
     "bioUrl": "https://www.azleg.gov/house-member/?legislature=55&legislator=2053",
@@ -398,7 +398,7 @@
   {
     "id": "ocd-person/433aab5d-35be-48cc-80a9-f468d5279022",
     "name": "Leo Biasiucci",
-    "chamber": "house",
+    "chamber": "senate",
     "party": "R",
     "district": "30",
     "bioUrl": "https://www.azleg.gov/house-member/?legislature=55&legislator=2034",
@@ -578,7 +578,7 @@
   {
     "id": "ocd-person/61dc96d8-140a-4042-b832-ac51bf0796f3",
     "name": "Patty Contreras",
-    "chamber": "house",
+    "chamber": "senate",
     "party": "D",
     "district": "12",
     "bioUrl": "https://www.azleg.gov/house-member/?legislature=56&session=127&legislator=2157",
@@ -641,7 +641,7 @@
   {
     "id": "ocd-person/3c965e03-1e51-4f10-a037-4fb2f35292c5",
     "name": "Sally Gonzales",
-    "chamber": "senate",
+    "chamber": "house",
     "party": "D",
     "district": "20",
     "bioUrl": "https://www.azleg.gov/senate-member/?legislature=55&legislator=1957",
