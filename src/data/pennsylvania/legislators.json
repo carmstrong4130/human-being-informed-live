@@ -63,15 +63,6 @@
     "imageUrl": "https://www.palegis.us/resources/images/members/300/1919.jpg"
   },
   {
-    "id": "ocd-person/19dca465-48d8-4b4a-84e2-79ef9797c986",
-    "name": "Ana Tiburcio",
-    "chamber": "house",
-    "party": "D",
-    "district": "22",
-    "bioUrl": "https://www.palegis.us/house/members/bio/2062/rep-tiburcio",
-    "imageUrl": "https://www.palegis.us/resources/images/members/300/2062.jpg"
-  },
-  {
     "id": "ocd-person/628312bf-7920-44b7-b226-90c92f92a123",
     "name": "Andre Carroll",
     "chamber": "house",
@@ -97,15 +88,6 @@
     "district": "39",
     "bioUrl": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1946",
     "imageUrl": "https://www.palegis.us/resources/images/members/300/1946.jpg"
-  },
-  {
-    "id": "ocd-person/999d1ffd-b893-4aac-9fbb-ae43b3039038",
-    "name": "Anita Kulik",
-    "chamber": "house",
-    "party": "D",
-    "district": "45",
-    "bioUrl": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1744",
-    "imageUrl": "https://www.palegis.us/resources/images/members/300/1744.jpg"
   },
   {
     "id": "ocd-person/e00e0f63-7058-46a4-8b63-f31dc804c614",
@@ -153,6 +135,15 @@
     "imageUrl": "https://www.palegis.us/resources/images/members/300/1864.jpg"
   },
   {
+    "id": "ocd-person/4e3f8814-ae6e-4d67-9a0f-8b2c9c5a7d74",
+    "name": "Ben Humble",
+    "chamber": "house",
+    "party": "R",
+    "district": "50",
+    "bioUrl": "https://www.palegis.us/house/members/bio/2068/rep-humble",
+    "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Ben_Humble_2026-06-03_215000.jpeg"
+  },
+  {
     "id": "ocd-person/b64463e2-41f6-4d58-a725-03db71798c1c",
     "name": "Ben Sanchez",
     "chamber": "house",
@@ -189,6 +180,15 @@
     "imageUrl": "https://www.palegis.us/resources/images/members/300/1822.jpg"
   },
   {
+    "id": "ocd-person/f268d5f4-8364-452f-a179-b951115d197f",
+    "name": "Brad Chambers",
+    "chamber": "house",
+    "party": "D",
+    "district": "41",
+    "bioUrl": "https://www.palegis.us/house/members/bio/2084/rep-chambers",
+    "imageUrl": "https://img.legistorm.com/people/972/221972.jpg?rand=5738"
+  },
+  {
     "id": "ocd-person/979ea568-4c43-41bd-ba1e-4c2da172bb82",
     "name": "Brad Roae",
     "chamber": "house",
@@ -196,15 +196,6 @@
     "district": "6",
     "bioUrl": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1083",
     "imageUrl": "https://www.palegis.us/resources/images/members/300/1083.jpg"
-  },
-  {
-    "id": "ocd-person/f619eb4d-d296-46b9-af60-12f33d90e6e0",
-    "name": "Brandon Dukes",
-    "chamber": "house",
-    "party": "D",
-    "district": "12",
-    "bioUrl": "https://www.palegis.us/house/members/bio/2067/rep-dukes",
-    "imageUrl": "https://www.pahouse.com/imageHandler/top/125/175/755deff6-049c-f111-afcc-b489d332d98e"
   },
   {
     "id": "ocd-person/9aea39f8-1503-4fea-9440-1e0e9c2f8fa3",
@@ -223,15 +214,6 @@
     "district": "120",
     "bioUrl": "https://www.palegis.us/house/members/bio/2033/rep-pugh",
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqVdrj2w84kNrKi7RN0poR6kywKVZcSV7m-g&s"
-  },
-  {
-    "id": "ocd-person/1a6e36d3-ff44-4e21-bb9d-397a56482b34",
-    "name": "Brett Miller",
-    "chamber": "house",
-    "party": "R",
-    "district": "41",
-    "bioUrl": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1699",
-    "imageUrl": "https://www.palegis.us/resources/images/members/300/1699.jpg"
   },
   {
     "id": "ocd-person/0f035e7e-d035-4d8c-bc5b-876ba70452cc",
@@ -261,6 +243,15 @@
     "imageUrl": "https://www.palegis.us/resources/images/members/300/1902.jpg"
   },
   {
+    "id": "ocd-person/de500f64-b081-4ec4-849e-cb011f30ee11",
+    "name": "Brian Wrightson",
+    "chamber": "senate",
+    "party": "D",
+    "district": "40",
+    "bioUrl": "https://www.palegis.us/senate/members/bio/2093/sen-wrightson",
+    "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Brian_Wrightson_20260519_004515_1.jpg"
+  },
+  {
     "id": "ocd-person/e5149ed2-f2bb-4054-8064-e2331ffaf1c0",
     "name": "Bridget Malloy Kosierowski",
     "chamber": "house",
@@ -270,22 +261,22 @@
     "imageUrl": "https://www.palegis.us/resources/images/members/300/1866.jpg"
   },
   {
-    "id": "ocd-person/fd5d0580-766c-482c-a12f-e4689e0bcf30",
-    "name": "Bryan Cutler",
+    "id": "ocd-person/374bdb16-088a-4e9c-91f9-0ddfc0230452",
+    "name": "Brittany Bloam",
     "chamber": "house",
-    "party": "R",
-    "district": "100",
-    "bioUrl": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1105",
-    "imageUrl": "https://www.palegis.us/resources/images/members/300/1105.jpg"
+    "party": "D",
+    "district": "45",
+    "bioUrl": "https://www.palegis.us/house/members/bio/2081/rep-bloam",
+    "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Brittany_Bloam_20260324_055455.jpg"
   },
   {
-    "id": "ocd-person/9b9857aa-5fad-4678-a4f9-7e40bc642f64",
-    "name": "Bud Cook",
+    "id": "ocd-person/3b8a6b7f-2d33-45d0-87f8-7acf019874e3",
+    "name": "Bryan Allen",
     "chamber": "house",
-    "party": "R",
-    "district": "50",
-    "bioUrl": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1745",
-    "imageUrl": "https://www.palegis.us/resources/images/members/300/1745.jpg"
+    "party": "D",
+    "district": "18",
+    "bioUrl": "https://www.palegis.us/house/members/bio/2080/rep-allen",
+    "imageUrl": "https://img.legistorm.com/people/348/79348.jpg?rand=58299"
   },
   {
     "id": "ocd-person/66b8c0a7-f8be-4acd-aafb-29ca02fcde65",
@@ -342,6 +333,15 @@
     "imageUrl": "https://www.palegis.us/resources/images/members/300/2064.jpg"
   },
   {
+    "id": "ocd-person/085a683a-2eab-4793-b6e5-59e91c07c6a3",
+    "name": "Ce-Ce Gerlach",
+    "chamber": "house",
+    "party": "D",
+    "district": "22",
+    "bioUrl": "https://www.palegis.us/house/members/bio/2075/rep-gerlach",
+    "imageUrl": "https://img.legistorm.com/people/004/194004.jpg?rand=5691"
+  },
+  {
     "id": "ocd-person/851902e6-5649-4c0c-948a-57fb9c1dd40d",
     "name": "Chad Reichard",
     "chamber": "house",
@@ -369,6 +369,15 @@
     "imageUrl": "https://www.palegis.us/resources/images/members/300/1928.jpg"
   },
   {
+    "id": "ocd-person/94a4425a-6e88-46f8-a736-b25260cb5a92",
+    "name": "Chris Johnson",
+    "chamber": "house",
+    "party": "D",
+    "district": "200",
+    "bioUrl": "https://www.palegis.us/house/members/bio/2088/rep-johnson",
+    "imageUrl": "https://www.kipp.org/wp-content/uploads/2017/10/Christopher-Johnson-KIPP-Philly.jpg"
+  },
+  {
     "id": "ocd-person/d83a0679-02c9-469b-89ed-11f9b46166c5",
     "name": "Chris Pielli",
     "chamber": "house",
@@ -378,13 +387,13 @@
     "imageUrl": "https://www.palegis.us/resources/images/members/300/1975.jpg"
   },
   {
-    "id": "ocd-person/e6a8e555-0d65-4a1f-9673-56ad1e3c7855",
-    "name": "Chris Rabb",
-    "chamber": "house",
+    "id": "ocd-person/86976590-e925-4d0b-9223-ee766148adb4",
+    "name": "Chris Thomas",
+    "chamber": "senate",
     "party": "D",
-    "district": "200",
-    "bioUrl": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1760",
-    "imageUrl": "https://www.palegis.us/resources/images/members/300/1760.jpg"
+    "district": "24",
+    "bioUrl": "https://www.palegis.us/senate/members/bio/2094/sen-thomas",
+    "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Untitled-design-_8__20260827_164727_52911_1.png"
   },
   {
     "id": "ocd-person/43d9c3c2-aeec-416c-859d-ad90600bbe0e",
@@ -412,15 +421,6 @@
     "district": "145",
     "bioUrl": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1707",
     "imageUrl": "https://www.palegis.us/resources/images/members/300/1707.jpg"
-  },
-  {
-    "id": "ocd-person/e17c51da-556e-4afe-aad4-137ee3a0881e",
-    "name": "Craig Williams",
-    "chamber": "house",
-    "party": "R",
-    "district": "160",
-    "bioUrl": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1916",
-    "imageUrl": "https://www.palegis.us/resources/images/members/300/1916.jpg"
   },
   {
     "id": "ocd-person/402d7e3b-1935-47fa-8124-61490037d016",
@@ -558,6 +558,15 @@
     "imageUrl": "https://www.palegis.us/resources/images/members/300/1959.jpg"
   },
   {
+    "id": "ocd-person/01d50576-8ff0-4a80-9fdd-ab5adf46a6af",
+    "name": "Dave Nissley",
+    "chamber": "house",
+    "party": "R",
+    "district": "100",
+    "bioUrl": "https://www.palegis.us/house/members/bio/2070/rep-nissley",
+    "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Dave_Nissley_2026.jpg"
+  },
+  {
     "id": "ocd-person/2fbada46-9c48-4be5-a49f-e1ca0af132ed",
     "name": "Dave Zimmerman",
     "chamber": "house",
@@ -565,15 +574,6 @@
     "district": "99",
     "bioUrl": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1711",
     "imageUrl": "https://www.palegis.us/resources/images/members/300/1711.jpg"
-  },
-  {
-    "id": "ocd-person/fb4a0115-dd63-4e25-8d36-0ea6afc55faf",
-    "name": "David Maloney",
-    "chamber": "house",
-    "party": "R",
-    "district": "130",
-    "bioUrl": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1226",
-    "imageUrl": "https://www.palegis.us/resources/images/members/300/1226.jpg"
   },
   {
     "id": "ocd-person/c88ccd9a-3378-4284-9dc6-767a4826526e",
@@ -603,15 +603,6 @@
     "imageUrl": "https://www.palegis.us/resources/images/members/300/1924.jpg"
   },
   {
-    "id": "ocd-person/5913495d-53f8-4c39-8507-650cfe51c08b",
-    "name": "Donna Scheuren",
-    "chamber": "house",
-    "party": "R",
-    "district": "147",
-    "bioUrl": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1973",
-    "imageUrl": "https://www.palegis.us/resources/images/members/300/1973.jpg"
-  },
-  {
     "id": "ocd-person/cda65f80-13e8-463c-88fa-6f5569a599bf",
     "name": "Doug Mastriano",
     "chamber": "senate",
@@ -639,13 +630,13 @@
     "imageUrl": "https://www.palegis.us/resources/images/members/300/1615.jpg"
   },
   {
-    "id": "ocd-person/c1cb6f95-37c8-4e25-802e-80387e70ad74",
-    "name": "Eddie Pashinski",
-    "chamber": "house",
+    "id": "ocd-person/85ff64c6-12c5-4af6-be41-6e21f9500168",
+    "name": "Eileen Hartnett Albillar",
+    "chamber": "senate",
     "party": "D",
-    "district": "121",
-    "bioUrl": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1112",
-    "imageUrl": "https://www.palegis.us/resources/images/members/300/1112.jpg"
+    "district": "6",
+    "bioUrl": "https://www.palegis.us/senate/members/bio/2092/sen-albillar",
+    "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Eileen_Hartnett_Albillar_20260519_003454_1.jpg"
   },
   {
     "id": "ocd-person/8a2a9b56-cdfa-45e0-a26e-b45b547a2eae",
@@ -664,6 +655,15 @@
     "district": "184",
     "bioUrl": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1861",
     "imageUrl": "https://www.palegis.us/resources/images/members/300/1861.jpg"
+  },
+  {
+    "id": "ocd-person/977cb39a-d068-4a70-8185-87050fffb597",
+    "name": "Elizabeth Moro",
+    "chamber": "house",
+    "party": "D",
+    "district": "160",
+    "bioUrl": "https://www.palegis.us/house/members/bio/2083/rep-moro",
+    "imageUrl": "https://img.legistorm.com/people/090/220090.jpg?rand=55743"
   },
   {
     "id": "ocd-person/875b1add-2803-4cc3-964b-0e351ed6ca1c",
@@ -711,24 +711,6 @@
     "imageUrl": "https://www.palegis.us/resources/images/members/300/1163.jpg"
   },
   {
-    "id": "ocd-person/611d3c65-f30f-4dde-8f80-7db4ec405a36",
-    "name": "Frank Farry",
-    "chamber": "senate",
-    "party": "R",
-    "district": "6",
-    "bioUrl": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1169",
-    "imageUrl": "https://www.palegis.us/resources/images/members/300/1169.jpg"
-  },
-  {
-    "id": "ocd-person/3088ff8e-d2d9-46b9-8ea3-bd35af9438c2",
-    "name": "Gary Day",
-    "chamber": "house",
-    "party": "R",
-    "district": "187",
-    "bioUrl": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1190",
-    "imageUrl": "https://www.palegis.us/resources/images/members/300/1190.jpg"
-  },
-  {
     "id": "ocd-person/18127660-d04e-43c2-b931-084f0c87142c",
     "name": "Gene Yaw",
     "chamber": "senate",
@@ -774,13 +756,13 @@
     "imageUrl": "https://www.palegis.us/resources/images/members/300/1950.jpg"
   },
   {
-    "id": "ocd-person/7a1f510f-12e0-4018-b6da-556b404399be",
-    "name": "Greg Vitali",
+    "id": "ocd-person/4a48a6a7-2bec-4403-8c76-604b539021e5",
+    "name": "Hadley Haas",
     "chamber": "house",
     "party": "D",
-    "district": "166",
-    "bioUrl": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=210",
-    "imageUrl": "https://www.palegis.us/resources/images/members/300/210.jpg"
+    "district": "44",
+    "bioUrl": "https://www.palegis.us/house/members/bio/2089/rep-haas",
+    "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/HadleyHaas2024.jpg"
   },
   {
     "id": "ocd-person/d5f1bbaf-5daf-4266-9b18-16042f49db1b",
@@ -828,15 +810,6 @@
     "imageUrl": "https://www.palegis.us/resources/images/members/300/1937.jpg"
   },
   {
-    "id": "ocd-person/fea0b7c4-d51a-463f-964a-75722678083b",
-    "name": "James Malone",
-    "chamber": "senate",
-    "party": "D",
-    "district": "36",
-    "bioUrl": "https://www.palegis.us/senate/members/bio/2061/sen-malone",
-    "imageUrl": "https://www.palegis.us/resources/images/members/300/2061.jpg"
-  },
-  {
     "id": "ocd-person/82938e14-97ce-44f0-942f-5bd2d7c532ba",
     "name": "Jamie Barton",
     "chamber": "house",
@@ -871,15 +844,6 @@
     "district": "202",
     "bioUrl": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1761",
     "imageUrl": "https://www.palegis.us/resources/images/members/300/1761.jpg"
-  },
-  {
-    "id": "ocd-person/ecd51b53-a59b-4b92-b203-c1d24f748cb1",
-    "name": "Jarrett Coleman",
-    "chamber": "senate",
-    "party": "R",
-    "district": "16",
-    "bioUrl": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/Senate_bio.cfm?id=2008",
-    "imageUrl": "https://www.palegis.us/resources/images/members/300/2008.jpg"
   },
   {
     "id": "ocd-person/4a2176cc-292b-4d19-aff6-8b4c4b460ba0",
@@ -927,6 +891,15 @@
     "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Jeff_Olsommer.jpeg"
   },
   {
+    "id": "ocd-person/0a07af41-7b3a-4a1b-ad9a-9a2fd42d8e1b",
+    "name": "Jeff Warren",
+    "chamber": "house",
+    "party": "D",
+    "district": "137",
+    "bioUrl": "https://www.palegis.us/house/members/bio/2086/rep-j-warren",
+    "imageUrl": "https://www.conservationpa.org/sites/default/files/person/warren.png"
+  },
+  {
     "id": "ocd-person/65b852b7-0c73-487d-aaf4-2b6648fa6383",
     "name": "Jen Mazzocco",
     "chamber": "house",
@@ -970,6 +943,15 @@
     "district": "36",
     "bioUrl": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1899",
     "imageUrl": "https://www.palegis.us/resources/images/members/300/1899.jpg"
+  },
+  {
+    "id": "ocd-person/d9bb5305-10fa-427a-92ba-2ceeb2f1d7dc",
+    "name": "Jessica McClay",
+    "chamber": "house",
+    "party": "D",
+    "district": "121",
+    "bioUrl": "https://www.palegis.us/house/members/bio/2077/rep-mcclay",
+    "imageUrl": "https://img.legistorm.com/people/200/222200.jpg?rand=52437"
   },
   {
     "id": "ocd-person/6ae972c8-aff3-4886-a7d7-bd2cc5e40a38",
@@ -1053,15 +1035,6 @@
     "imageUrl": "https://www.palegis.us/resources/images/members/300/1947.jpg"
   },
   {
-    "id": "ocd-person/0e873ea0-c8a2-4fbb-a408-de0c5bd36de9",
-    "name": "Joe Emrick",
-    "chamber": "house",
-    "party": "R",
-    "district": "137",
-    "bioUrl": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1207",
-    "imageUrl": "https://www.palegis.us/resources/images/members/300/1207.jpg"
-  },
-  {
     "id": "ocd-person/acc00fca-50e5-46f7-8676-d502ecfc94ac",
     "name": "Joe Hamm",
     "chamber": "house",
@@ -1069,15 +1042,6 @@
     "district": "84",
     "bioUrl": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1904",
     "imageUrl": "https://www.palegis.us/resources/images/members/300/1904.jpg"
-  },
-  {
-    "id": "ocd-person/b1beaa5c-93d2-479e-9408-47c7687cd212",
-    "name": "Joe Hogan",
-    "chamber": "house",
-    "party": "R",
-    "district": "142",
-    "bioUrl": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1971",
-    "imageUrl": "https://www.palegis.us/resources/images/members/300/1971.jpg"
   },
   {
     "id": "ocd-person/99728978-f905-406c-8b52-f2912f374602",
@@ -1161,15 +1125,6 @@
     "imageUrl": "https://www.palegis.us/resources/images/members/300/1925.jpg"
   },
   {
-    "id": "ocd-person/8c1966e4-80f4-4a98-bf55-b1de0b9705b3",
-    "name": "John Lawrence",
-    "chamber": "house",
-    "party": "R",
-    "district": "13",
-    "bioUrl": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1215",
-    "imageUrl": "https://www.palegis.us/resources/images/members/300/1215.jpg"
-  },
-  {
     "id": "ocd-person/b6a10f6b-3f2e-42df-adf9-7184222af2c2",
     "name": "John Schlegel",
     "chamber": "house",
@@ -1233,6 +1188,15 @@
     "imageUrl": "https://www.palegis.us/resources/images/members/300/1234.jpg"
   },
   {
+    "id": "ocd-person/0320f786-ac49-4c38-9b4d-5f2566d9c05f",
+    "name": "Judy Trombetta",
+    "chamber": "house",
+    "party": "D",
+    "district": "166",
+    "bioUrl": "https://www.palegis.us/house/members/bio/2085/rep-trombetta",
+    "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Judy-Trombetta-Headshot_20260513_181205_29487.jpg"
+  },
+  {
     "id": "ocd-person/b6ed7151-9ea4-4828-b639-785f9e358eb1",
     "name": "Judy Ward",
     "chamber": "senate",
@@ -1249,15 +1213,6 @@
     "district": "105",
     "bioUrl": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1960",
     "imageUrl": "https://www.palegis.us/resources/images/members/300/1960.jpg"
-  },
-  {
-    "id": "ocd-person/26925ace-f614-409d-80a2-9b6a42e7ddb5",
-    "name": "K.C. Tomlinson",
-    "chamber": "house",
-    "party": "R",
-    "district": "18",
-    "bioUrl": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1876",
-    "imageUrl": "https://www.palegis.us/resources/images/members/300/1876.jpg"
   },
   {
     "id": "ocd-person/08283fbe-18bc-4daf-972c-617d1e35d746",
@@ -1296,15 +1251,6 @@
     "imageUrl": "https://www.palegis.us/resources/images/members/300/1632.jpg"
   },
   {
-    "id": "ocd-person/99c32bc9-33c2-4394-94e6-2f9d0ff43133",
-    "name": "Keith Harris",
-    "chamber": "house",
-    "party": "D",
-    "district": "195",
-    "bioUrl": "https://www.palegis.us/house/members/bio/2020/rep-kharris",
-    "imageUrl": "https://storage.googleapis.com/enview-public-general/legislative-people-photos/150757.jpg"
-  },
-  {
     "id": "ocd-person/5a5a7a42-bc5e-4a07-aee1-d1a01e810385",
     "name": "Kerry Benninghoff",
     "chamber": "house",
@@ -1321,6 +1267,15 @@
     "district": "39",
     "bioUrl": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/Senate_bio.cfm?id=1188",
     "imageUrl": "https://www.palegis.us/resources/images/members/300/1188.jpg"
+  },
+  {
+    "id": "ocd-person/df6fc854-79f6-4507-ad86-a6f9d655f90d",
+    "name": "Kristin Egan",
+    "chamber": "house",
+    "party": "D",
+    "district": "142",
+    "bioUrl": "https://www.palegis.us/house/members/bio/2090/rep-egan",
+    "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/KE2_20260427_172051_16482.jpg"
   },
   {
     "id": "ocd-person/f1c8d8ab-0220-4b1e-96d0-6e0ae0b6df87",
@@ -1467,6 +1422,15 @@
     "imageUrl": "https://www.palegis.us/resources/images/members/300/1202.jpg"
   },
   {
+    "id": "ocd-person/0120322d-c73e-43a8-beda-9bc0439ecb08",
+    "name": "Madelyn Alvarino",
+    "chamber": "house",
+    "party": "D",
+    "district": "13",
+    "bioUrl": "https://www.palegis.us/house/members/bio/2087/rep-alvarino",
+    "imageUrl": "https://img.legistorm.com/people/326/220326.jpg?rand=47561"
+  },
+  {
     "id": "ocd-person/96711736-a47d-4bd6-bcc3-92297ec01516",
     "name": "Malcolm Kenyatta",
     "chamber": "house",
@@ -1512,6 +1476,15 @@
     "imageUrl": "https://www.palegis.us/resources/images/members/300/1868.jpg"
   },
   {
+    "id": "ocd-person/26d1c817-642d-4491-804d-eb3dde34104c",
+    "name": "Margaret Burke",
+    "chamber": "house",
+    "party": "D",
+    "district": "147",
+    "bioUrl": "https://www.palegis.us/house/members/bio/2082/rep-burke",
+    "imageUrl": "https://img.legistorm.com/people/715/221715.jpg?rand=47226"
+  },
+  {
     "id": "ocd-person/323c52e8-f841-4a0b-a49e-91103949fbc8",
     "name": "Maria Collett",
     "chamber": "senate",
@@ -1528,6 +1501,15 @@
     "district": "128",
     "bioUrl": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1209",
     "imageUrl": "https://www.palegis.us/resources/images/members/300/1209.jpg"
+  },
+  {
+    "id": "ocd-person/a9cb78b3-a613-438e-b8d0-d9002364b170",
+    "name": "Mark Pinsley",
+    "chamber": "senate",
+    "party": "D",
+    "district": "16",
+    "bioUrl": "https://www.palegis.us/senate/members/bio/2095/sen-pinsley",
+    "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/MarkPinsley_2026-10-01_181808.jpg"
   },
   {
     "id": "ocd-person/68e26db9-10ba-414b-9d06-440dd1fd3f10",
@@ -1575,15 +1557,6 @@
     "imageUrl": "https://www.palegis.us/resources/images/members/300/1857.jpg"
   },
   {
-    "id": "ocd-person/2b9c199b-dd4e-477a-a5d0-849180c956a0",
-    "name": "Mary Jo Daley",
-    "chamber": "house",
-    "party": "D",
-    "district": "148",
-    "bioUrl": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1622",
-    "imageUrl": "https://www.palegis.us/resources/images/members/300/1622.jpg"
-  },
-  {
     "id": "ocd-person/a15da78b-2475-4606-854f-7477dfc4233d",
     "name": "Matt Bradford",
     "chamber": "house",
@@ -1602,6 +1575,24 @@
     "imageUrl": "https://www.palegis.us/resources/images/members/300/1753.jpg"
   },
   {
+    "id": "ocd-person/c7850785-1f1b-489e-b38a-95e5a026030a",
+    "name": "Megan Griffin-Shelley",
+    "chamber": "house",
+    "party": "D",
+    "district": "148",
+    "bioUrl": "https://www.palegis.us/house/members/bio/2072/rep-griffin-shelley",
+    "imageUrl": "https://img.legistorm.com/people/971/167971.jpg?rand=50227"
+  },
+  {
+    "id": "ocd-person/7da79e00-1a0d-4ea4-aadc-bff4a72ec0f6",
+    "name": "Melissa Brewer",
+    "chamber": "house",
+    "party": "R",
+    "district": "130",
+    "bioUrl": "https://www.palegis.us/house/members/bio/2069/rep-brewer",
+    "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Melissa_Brewer_26.jpeg"
+  },
+  {
     "id": "ocd-person/2cb7688e-e8ea-431e-9f56-34ee9a9a3ecc",
     "name": "Melissa Shusterman",
     "chamber": "house",
@@ -1609,6 +1600,15 @@
     "district": "157",
     "bioUrl": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1851",
     "imageUrl": "https://www.palegis.us/resources/images/members/300/1851.jpg"
+  },
+  {
+    "id": "ocd-person/63af6c8c-2104-4a0b-b27d-f659cf69d968",
+    "name": "Meriam Sabih",
+    "chamber": "house",
+    "party": "D",
+    "district": "131",
+    "bioUrl": "https://www.palegis.us/house/members/bio/2091/rep-sabih",
+    "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Meriam_Sabih_2026.jpg"
   },
   {
     "id": "ocd-person/ef4ff98e-baba-4655-b24f-66ec5933fcb0",
@@ -1654,15 +1654,6 @@
     "district": "132",
     "bioUrl": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1649",
     "imageUrl": "https://www.palegis.us/resources/images/members/300/1649.jpg"
-  },
-  {
-    "id": "ocd-person/b4559406-2139-4c7c-9ce9-7a2a604a8a95",
-    "name": "Milou Mackenzie",
-    "chamber": "house",
-    "party": "R",
-    "district": "131",
-    "bioUrl": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1909",
-    "imageUrl": "https://www.palegis.us/resources/images/members/300/1909.jpg"
   },
   {
     "id": "ocd-person/f5b2ec4d-1d69-483a-a6ec-143d50ad395b",
@@ -1744,6 +1735,15 @@
     "district": "45",
     "bioUrl": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1900",
     "imageUrl": "https://www.palegis.us/resources/images/members/300/1900.jpg"
+  },
+  {
+    "id": "ocd-person/af38be09-4e61-4853-8502-e359404e6f31",
+    "name": "Nicky Woods",
+    "chamber": "house",
+    "party": "R",
+    "district": "98",
+    "bioUrl": "https://www.palegis.us/house/members/bio/2078/rep-woods",
+    "imageUrl": "https://static.wixstatic.com/media/60732a_0f20cfaad5f349b18f8325fee1f43d23~mv2.jpg/v1/fill/w_498,h_666,al_c,q_80,enc_avif,quality_auto/60732a_0f20cfaad5f349b18f8325fee1f43d23~mv2.jpg"
   },
   {
     "id": "ocd-person/6f172bc8-50b0-4dd3-aed6-b5fd48b70eeb",
@@ -1854,6 +1854,15 @@
     "imageUrl": "https://www.palegis.us/resources/images/members/300/1706.jpg"
   },
   {
+    "id": "ocd-person/f5e62c86-58b8-40f2-a89d-5ba1cc4cea4b",
+    "name": "Rachel Cuevas",
+    "chamber": "house",
+    "party": "D",
+    "district": "187",
+    "bioUrl": "https://www.pahouse.com/Cuevas/",
+    "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Apr212026_13211_IMG-20260407-155438_2026-04-23_170454.png"
+  },
+  {
     "id": "ocd-person/a737f4d4-5b45-469b-8d51-98c7aa78183a",
     "name": "Regina Young",
     "chamber": "house",
@@ -1926,15 +1935,6 @@
     "imageUrl": "https://www.palegis.us/resources/images/members/300/1874.jpg"
   },
   {
-    "id": "ocd-person/3e2840e6-f904-43be-911e-235b906458a5",
-    "name": "Rosemary Brown",
-    "chamber": "senate",
-    "party": "R",
-    "district": "40",
-    "bioUrl": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1200",
-    "imageUrl": "https://www.palegis.us/resources/images/members/300/1200.jpg"
-  },
-  {
     "id": "ocd-person/5348e28d-bbbe-493f-8f77-a509cb315abe",
     "name": "Russ Diamond",
     "chamber": "house",
@@ -1960,6 +1960,15 @@
     "district": "52",
     "bioUrl": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1708",
     "imageUrl": "https://www.palegis.us/resources/images/members/300/1708.jpg"
+  },
+  {
+    "id": "ocd-person/d17c0884-ebd9-4d22-917d-ca634f0c594a",
+    "name": "Sara Agerton",
+    "chamber": "house",
+    "party": "D",
+    "district": "88",
+    "bioUrl": "https://www.palegis.us/house/members/bio/2071/rep-agerton",
+    "imageUrl": "https://img.legistorm.com/people/863/219863.jpg?rand=7654"
   },
   {
     "id": "ocd-person/983dc33a-559e-4f01-9c60-08fed48a1415",
@@ -1998,6 +2007,15 @@
     "imageUrl": "https://www.palegis.us/resources/images/members/300/1763.jpg"
   },
   {
+    "id": "ocd-person/327f6705-9250-4f8c-aa01-0c7bea0c3970",
+    "name": "Scott Timko",
+    "chamber": "house",
+    "party": "R",
+    "district": "12",
+    "bioUrl": "https://www.palegis.us/house/members/bio/2076/rep-timko",
+    "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/IMG-5725_20260811_155413_32560_1.jpeg"
+  },
+  {
     "id": "ocd-person/d8624d56-a38e-4918-98ac-d7795569ad06",
     "name": "Sean Dougherty",
     "chamber": "house",
@@ -2016,22 +2034,13 @@
     "imageUrl": "https://www.palegis.us/resources/images/members/300/1767.jpg"
   },
   {
-    "id": "ocd-person/7c0b9792-8ece-4ae8-b0f3-f5d4b79ff9f1",
-    "name": "Shelby Labs",
+    "id": "ocd-person/6447639c-c00e-48f2-a76f-48768bb211d7",
+    "name": "Sierra McNeil",
     "chamber": "house",
-    "party": "R",
-    "district": "143",
-    "bioUrl": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1911",
-    "imageUrl": "https://www.palegis.us/resources/images/members/300/1911.jpg"
-  },
-  {
-    "id": "ocd-person/9e4954ab-971c-4620-9f9d-ebb68311e3f1",
-    "name": "Sheryl Delozier",
-    "chamber": "house",
-    "party": "R",
-    "district": "88",
-    "bioUrl": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1167",
-    "imageUrl": "https://www.palegis.us/resources/images/members/300/1167.jpg"
+    "party": "D",
+    "district": "195",
+    "bioUrl": "https://www.palegis.us/house/members/bio/2073/rep-s-mcneil",
+    "imageUrl": "https://www.lasalle.edu/wp-content/uploads/2025/07/Untitled-design-300x300.png"
   },
   {
     "id": "ocd-person/bccfe530-42ce-47b0-aadf-ae863b37cf9a",
@@ -2133,6 +2142,15 @@
     "imageUrl": "https://www.palegis.us/resources/images/members/300/1159.jpg"
   },
   {
+    "id": "ocd-person/d6bd55e5-e960-401e-bbe7-6abb0043a745",
+    "name": "Tim Hayes",
+    "chamber": "house",
+    "party": "D",
+    "district": "143",
+    "bioUrl": "https://www.palegis.us/house/members/bio/2074/rep-hayes",
+    "imageUrl": "https://img.legistorm.com/people/192/222192.jpg?rand=48571"
+  },
+  {
     "id": "ocd-person/f9f2479f-0c37-47d1-a4eb-666146e2856f",
     "name": "Tim Kearney",
     "chamber": "senate",
@@ -2189,9 +2207,9 @@
   {
     "id": "ocd-person/7f6b3c0e-4446-4243-ae49-d2d33ab30273",
     "name": "Tom Jones",
-    "chamber": "house",
+    "chamber": "senate",
     "party": "R",
-    "district": "98",
+    "district": "36",
     "bioUrl": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1957",
     "imageUrl": "https://www.palegis.us/resources/images/members/300/1957.jpg"
   },
@@ -2212,24 +2230,6 @@
     "district": "8",
     "bioUrl": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/Senate_bio.cfm?id=153",
     "imageUrl": "https://www.palegis.us/resources/images/members/300/153.jpg"
-  },
-  {
-    "id": "ocd-person/d9ad47a6-7e74-45f2-93a5-1b7e40ad36db",
-    "name": "Tracy Pennycuick",
-    "chamber": "senate",
-    "party": "R",
-    "district": "24",
-    "bioUrl": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1912",
-    "imageUrl": "https://www.palegis.us/resources/images/members/300/1912.jpg"
-  },
-  {
-    "id": "ocd-person/590df273-5587-46bd-98dc-f3943cd1ddd8",
-    "name": "Valerie Gaydos",
-    "chamber": "house",
-    "party": "R",
-    "district": "44",
-    "bioUrl": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1831",
-    "imageUrl": "https://www.palegis.us/resources/images/members/300/1831.jpg"
   },
   {
     "id": "ocd-person/53a598e0-3595-4b19-8f65-4a538bdc7a74",

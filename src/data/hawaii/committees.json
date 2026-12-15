@@ -5,7 +5,10 @@
     "chamber": "senate",
     "members": [
       "ocd-person/ff0ea974-b3aa-4261-aa1b-fa9cf74b3728",
-      "ocd-person/9f87e7d6-a307-45ab-b384-96a8599dab56"
+      "ocd-person/9f87e7d6-a307-45ab-b384-96a8599dab56",
+      "ocd-person/4f069ee2-9761-4de3-925a-48843627beed",
+      "ocd-person/451d1a20-20d4-4c75-95b9-ca4ba6dd3d1d",
+      "ocd-person/d76e8f2c-2e55-4d2a-94e4-c13cc0a9e5e2"
     ],
     "officialUrl": "https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=AEN"
   },
@@ -30,7 +33,10 @@
     "chamber": "senate",
     "members": [
       "ocd-person/3b99a717-698f-4bcf-a630-183bb63e623e",
-      "ocd-person/ca85a087-4a1f-450b-9386-11c13eb8c280"
+      "ocd-person/ca85a087-4a1f-450b-9386-11c13eb8c280",
+      "ocd-person/d31a4d99-d6f1-42f8-b902-b6bff3c667e8",
+      "ocd-person/4f069ee2-9761-4de3-925a-48843627beed",
+      "ocd-person/f0a277d4-dbc5-4dfe-952b-bdee42260d39"
     ],
     "officialUrl": "https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=CPN"
   },
@@ -86,7 +92,10 @@
     "chamber": "senate",
     "members": [
       "ocd-person/d76e8f2c-2e55-4d2a-94e4-c13cc0a9e5e2",
-      "ocd-person/5ef4a0ba-e9b0-4a62-9ac7-42d88308f3df"
+      "ocd-person/5ef4a0ba-e9b0-4a62-9ac7-42d88308f3df",
+      "ocd-person/ca85a087-4a1f-450b-9386-11c13eb8c280",
+      "ocd-person/f196e943-c8d6-4a35-96c2-252171c6529a",
+      "ocd-person/8a60db8b-b07f-45da-8169-46ddd043ce02"
     ],
     "officialUrl": "https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=EDT"
   },
@@ -114,7 +123,9 @@
     "chamber": "senate",
     "members": [
       "ocd-person/f196e943-c8d6-4a35-96c2-252171c6529a",
-      "ocd-person/9f87e7d6-a307-45ab-b384-96a8599dab56"
+      "ocd-person/9f87e7d6-a307-45ab-b384-96a8599dab56",
+      "ocd-person/8a60db8b-b07f-45da-8169-46ddd043ce02",
+      "ocd-person/3b99a717-698f-4bcf-a630-183bb63e623e"
     ],
     "officialUrl": "https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=EDU"
   },
@@ -139,7 +150,10 @@
     "chamber": "senate",
     "members": [
       "ocd-person/5ef4a0ba-e9b0-4a62-9ac7-42d88308f3df",
-      "ocd-person/d6359473-e0b5-4040-8d7f-9d95a0518650"
+      "ocd-person/d6359473-e0b5-4040-8d7f-9d95a0518650",
+      "ocd-person/4f069ee2-9761-4de3-925a-48843627beed",
+      "ocd-person/d76e8f2c-2e55-4d2a-94e4-c13cc0a9e5e2",
+      "ocd-person/ff0ea974-b3aa-4261-aa1b-fa9cf74b3728"
     ],
     "officialUrl": "https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=EIG"
   },
@@ -215,7 +229,10 @@
     "chamber": "senate",
     "members": [
       "ocd-person/cac74229-bacc-4358-8208-23cdac57d57c",
-      "ocd-person/451d1a20-20d4-4c75-95b9-ca4ba6dd3d1d"
+      "ocd-person/451d1a20-20d4-4c75-95b9-ca4ba6dd3d1d",
+      "ocd-person/d31a4d99-d6f1-42f8-b902-b6bff3c667e8",
+      "ocd-person/07ed1559-820e-4ea1-803e-024ce5359a87",
+      "ocd-person/8a60db8b-b07f-45da-8169-46ddd043ce02"
     ],
     "officialUrl": "https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=HHS"
   },
@@ -258,7 +275,9 @@
     "chamber": "senate",
     "members": [
       "ocd-person/d6359473-e0b5-4040-8d7f-9d95a0518650",
-      "ocd-person/3b99a717-698f-4bcf-a630-183bb63e623e"
+      "ocd-person/3b99a717-698f-4bcf-a630-183bb63e623e",
+      "ocd-person/22139704-8a26-4f4a-8a03-989990c21f37",
+      "ocd-person/8a60db8b-b07f-45da-8169-46ddd043ce02"
     ],
     "officialUrl": "https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=HOU"
   },
@@ -307,6 +326,18 @@
     "officialUrl": "https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=JHA"
   },
   {
+    "id": "ocd-organization/ee662412-ad5e-4bb8-9845-baee26468853",
+    "name": "Judiciary and Hawaiian Affairs",
+    "chamber": "senate",
+    "members": [
+      "ocd-person/07ed1559-820e-4ea1-803e-024ce5359a87",
+      "ocd-person/cac74229-bacc-4358-8208-23cdac57d57c",
+      "ocd-person/19b5116e-d2b7-4f4b-8d7d-f4dfcbcbe1d6",
+      "ocd-person/8a60db8b-b07f-45da-8169-46ddd043ce02"
+    ],
+    "officialUrl": "https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=JHW"
+  },
+  {
     "id": "ocd-organization/e5723db2-33a9-43ea-950c-648016dd9ab0",
     "name": "Labor",
     "chamber": "house",
@@ -326,7 +357,10 @@
     "chamber": "senate",
     "members": [
       "ocd-person/22139704-8a26-4f4a-8a03-989990c21f37",
-      "ocd-person/19b5116e-d2b7-4f4b-8d7d-f4dfcbcbe1d6"
+      "ocd-person/19b5116e-d2b7-4f4b-8d7d-f4dfcbcbe1d6",
+      "ocd-person/4f069ee2-9761-4de3-925a-48843627beed",
+      "ocd-person/f0a277d4-dbc5-4dfe-952b-bdee42260d39",
+      "ocd-person/7e04af29-c684-402f-a7b0-bdde0591197c"
     ],
     "officialUrl": "https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=LBT"
   },
@@ -364,7 +398,10 @@
     "chamber": "senate",
     "members": [
       "ocd-person/ca85a087-4a1f-450b-9386-11c13eb8c280",
-      "ocd-person/f0a277d4-dbc5-4dfe-952b-bdee42260d39"
+      "ocd-person/f0a277d4-dbc5-4dfe-952b-bdee42260d39",
+      "ocd-person/4f069ee2-9761-4de3-925a-48843627beed",
+      "ocd-person/3484e323-b1a2-4c41-ad9f-8153445f8cd4",
+      "ocd-person/19b5116e-d2b7-4f4b-8d7d-f4dfcbcbe1d6"
     ],
     "officialUrl": "https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=PRM"
   },
@@ -403,7 +440,10 @@
     "chamber": "senate",
     "members": [
       "ocd-person/d31a4d99-d6f1-42f8-b902-b6bff3c667e8",
-      "ocd-person/77991a5e-d7df-4282-b1cc-2398c56c18cc"
+      "ocd-person/77991a5e-d7df-4282-b1cc-2398c56c18cc",
+      "ocd-person/4f069ee2-9761-4de3-925a-48843627beed",
+      "ocd-person/22139704-8a26-4f4a-8a03-989990c21f37",
+      "ocd-person/e75469cc-851a-4e63-9908-9e63b5215448"
     ],
     "officialUrl": "https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=TRS"
   },
@@ -428,7 +468,10 @@
     "chamber": "senate",
     "members": [
       "ocd-person/3484e323-b1a2-4c41-ad9f-8153445f8cd4",
-      "ocd-person/77991a5e-d7df-4282-b1cc-2398c56c18cc"
+      "ocd-person/77991a5e-d7df-4282-b1cc-2398c56c18cc",
+      "ocd-person/e75469cc-851a-4e63-9908-9e63b5215448",
+      "ocd-person/07ed1559-820e-4ea1-803e-024ce5359a87",
+      "ocd-person/8a60db8b-b07f-45da-8169-46ddd043ce02"
     ],
     "officialUrl": "https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=WLA"
   },
@@ -438,7 +481,18 @@
     "chamber": "senate",
     "members": [
       "ocd-person/0a9ef1d8-8fec-48f4-963c-50f39332cfa7",
-      "ocd-person/7e04af29-c684-402f-a7b0-bdde0591197c"
+      "ocd-person/7e04af29-c684-402f-a7b0-bdde0591197c",
+      "ocd-person/22139704-8a26-4f4a-8a03-989990c21f37",
+      "ocd-person/3484e323-b1a2-4c41-ad9f-8153445f8cd4",
+      "ocd-person/f196e943-c8d6-4a35-96c2-252171c6529a",
+      "ocd-person/e75469cc-851a-4e63-9908-9e63b5215448",
+      "ocd-person/5ef4a0ba-e9b0-4a62-9ac7-42d88308f3df",
+      "ocd-person/451d1a20-20d4-4c75-95b9-ca4ba6dd3d1d",
+      "ocd-person/77991a5e-d7df-4282-b1cc-2398c56c18cc",
+      "ocd-person/d76e8f2c-2e55-4d2a-94e4-c13cc0a9e5e2",
+      "ocd-person/8a60db8b-b07f-45da-8169-46ddd043ce02",
+      "ocd-person/d6359473-e0b5-4040-8d7f-9d95a0518650",
+      "ocd-person/ff0ea974-b3aa-4261-aa1b-fa9cf74b3728"
     ],
     "officialUrl": "https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=WAM"
   }

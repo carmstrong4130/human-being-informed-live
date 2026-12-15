@@ -12,7 +12,6 @@
       "ocd-person/627922d3-e631-4c32-841f-148f061b0c75",
       "ocd-person/ddad148b-d8ed-4eff-826d-3861709eb500",
       "ocd-person/a669e6fd-ba4c-42db-b2e8-079600a60f58",
-      "ocd-person/2d74c456-7818-42bc-a284-63026fbbfc56",
       "ocd-person/5ef3ef20-0fd1-41a3-be56-7844d169bba8"
     ],
     "officialUrl": "https://www.akleg.gov/basis/Committee/Details/33?code=SASC"
@@ -22,11 +21,9 @@
     "name": "Committee on Committees",
     "chamber": "house",
     "members": [
-      "ocd-person/b097e069-345d-42da-b821-0c2c9747ccfc",
       "ocd-person/8ed150a0-45be-4844-abe5-d921c9f5a435",
       "ocd-person/7474d172-6c90-47f9-aae1-9f66c9518be2",
-      "ocd-person/d7d4a21d-942e-46f7-92b6-237f1741b025",
-      "ocd-person/2d74c456-7818-42bc-a284-63026fbbfc56"
+      "ocd-person/d7d4a21d-942e-46f7-92b6-237f1741b025"
     ],
     "officialUrl": "https://www.akleg.gov/basis/Committee/Details/33?code=HCCM"
   },
@@ -106,7 +103,6 @@
     "members": [
       "ocd-person/fbe52f5e-1dd2-4d44-9205-b2ebbbe39eee",
       "ocd-person/a669e6fd-ba4c-42db-b2e8-079600a60f58",
-      "ocd-person/b097e069-345d-42da-b821-0c2c9747ccfc",
       "ocd-person/7474d172-6c90-47f9-aae1-9f66c9518be2",
       "ocd-person/d7d4a21d-942e-46f7-92b6-237f1741b025",
       "ocd-person/722ec3e9-7e0d-4dda-bf19-11d873df7031",
@@ -152,8 +148,6 @@
     "name": "Fisheries Special",
     "chamber": "house",
     "members": [
-      "ocd-person/2d74c456-7818-42bc-a284-63026fbbfc56",
-      "ocd-person/b097e069-345d-42da-b821-0c2c9747ccfc",
       "ocd-person/354dc869-cbaf-4298-89cd-c691c0f52a1e",
       "ocd-person/7474d172-6c90-47f9-aae1-9f66c9518be2",
       "ocd-person/0160c6d2-4090-4143-8e23-f8501501bdd0",
@@ -253,7 +247,6 @@
     "members": [
       "ocd-person/2ba2d14f-a08a-4f05-a9d4-5ca63d09561e",
       "ocd-person/c1d170a4-d099-43cb-b7e5-5a9db63ae716",
-      "ocd-person/b097e069-345d-42da-b821-0c2c9747ccfc",
       "ocd-person/53f7b86b-ce31-4199-86ef-f566ae9aa02c",
       "ocd-person/e1989648-fdd3-4e88-a0f0-9e27e75c0f03",
       "ocd-person/bfdc2ee2-7760-4119-9d68-4962f1e1a285",
@@ -277,14 +270,12 @@
       "ocd-person/c66c309d-1612-4eab-863c-59e34b643e2c",
       "ocd-person/1ac31dd3-6e42-43b1-91b0-4da4a1399543",
       "ocd-person/bfdc2ee2-7760-4119-9d68-4962f1e1a285",
-      "ocd-person/b097e069-345d-42da-b821-0c2c9747ccfc",
       "ocd-person/8ed150a0-45be-4844-abe5-d921c9f5a435",
       "ocd-person/4ac9a4bf-e2d9-4257-a360-9e91dc234deb",
       "ocd-person/7474d172-6c90-47f9-aae1-9f66c9518be2",
       "ocd-person/d7d4a21d-942e-46f7-92b6-237f1741b025",
       "ocd-person/2ba2d14f-a08a-4f05-a9d4-5ca63d09561e",
       "ocd-person/1ae3974e-660d-4526-b351-fff9b689b51a",
-      "ocd-person/2d74c456-7818-42bc-a284-63026fbbfc56",
       "ocd-person/e187d603-9202-4f64-80b0-6366702aec11",
       "ocd-person/0b2d5ec3-c1b2-4b09-8444-144c92125cc4"
     ],
@@ -342,9 +333,7 @@
     "name": "Rules",
     "chamber": "house",
     "members": [
-      "ocd-person/2d74c456-7818-42bc-a284-63026fbbfc56",
       "ocd-person/7474d172-6c90-47f9-aae1-9f66c9518be2",
-      "ocd-person/b097e069-345d-42da-b821-0c2c9747ccfc",
       "ocd-person/8ed150a0-45be-4844-abe5-d921c9f5a435",
       "ocd-person/d7d4a21d-942e-46f7-92b6-237f1741b025",
       "ocd-person/aea19844-4572-4086-9462-e50ad3ff4b76",
@@ -447,7 +436,6 @@
       "ocd-person/abb33c56-f4ba-4c95-938e-658677368ca4",
       "ocd-person/a1adb2e5-3c63-4032-81e8-9e787976ca63",
       "ocd-person/0160c6d2-4090-4143-8e23-f8501501bdd0",
-      "ocd-person/2d74c456-7818-42bc-a284-63026fbbfc56",
       "ocd-person/6692f2e6-2ad5-4b9c-a3f5-a0243c087064"
     ],
     "officialUrl": "https://www.akleg.gov/basis/Committee/Details/33?code=HTRA"
