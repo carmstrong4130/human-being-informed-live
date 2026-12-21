@@ -281,7 +281,7 @@
   {
     "id": "ocd-person/ab6c2e37-3818-467c-ad60-997274e897d0",
     "name": "C.T. Wilson",
-    "chamber": "house",
+    "chamber": "senate",
     "party": "D",
     "district": "28",
     "bioUrl": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/wilson",
@@ -340,15 +340,6 @@
     "district": "19",
     "bioUrl": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/crutchfield01",
     "imageUrl": "https://mgaleg.maryland.gov/2023RS/images/crutchfield01.jpg"
-  },
-  {
-    "id": "ocd-person/3b21ad36-c0bc-4341-9f55-c4529affc7f5",
-    "name": "Cheryl Kagan",
-    "chamber": "senate",
-    "party": "D",
-    "district": "17",
-    "bioUrl": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/kagan01",
-    "imageUrl": "http://mgaleg.maryland.gov/2016RS/images/kagan01.jpg"
   },
   {
     "id": "ocd-person/f6826933-02c6-40ff-9df9-b9e82c54febc",
@@ -510,7 +501,7 @@
     "party": "D",
     "district": "47B",
     "bioUrl": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/taveras01",
-    "imageUrl": "https://global-uploads.webflow.com/5e1b86c619c05c91b9967ad6/620e4aa91638bf13a472cf3e_DtOqMwcsRnKd3LnHjPV2jw_thumb_d6b.jpg"
+    "imageUrl": "https://mgaleg.maryland.gov/2027RS/images/taveras01.jpg"
   },
   {
     "id": "ocd-person/59787563-473b-4975-a473-4a1e4d505905",
@@ -649,7 +640,7 @@
   },
   {
     "id": "ocd-person/396e14a6-1903-4a12-ad7b-aefae5263b0c",
-    "name": "Heather Bagnall Tudball",
+    "name": "Heather Bagnall",
     "chamber": "house",
     "party": "D",
     "district": "33C",
@@ -1109,7 +1100,7 @@
   {
     "id": "ocd-person/8ae09510-12a7-41f7-ae83-82b48e3b9af4",
     "name": "Malcolm Ruff",
-    "chamber": "house",
+    "chamber": "senate",
     "party": "D",
     "district": "41",
     "bioUrl": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/ruff01",
@@ -1127,7 +1118,7 @@
   {
     "id": "ocd-person/5393ab25-fbd9-455b-8da2-76c53e955823",
     "name": "Mark Chang",
-    "chamber": "house",
+    "chamber": "senate",
     "party": "D",
     "district": "32",
     "bioUrl": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/chang01",
@@ -1289,7 +1280,7 @@
   {
     "id": "ocd-person/36e6313f-b85b-4c14-9ff4-e23fc015d904",
     "name": "Nic Kipke",
-    "chamber": "house",
+    "chamber": "senate",
     "party": "R",
     "district": "31",
     "bioUrl": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/kipke",
@@ -1613,7 +1604,7 @@
   {
     "id": "ocd-person/bede8bef-3c7b-469d-809d-98ee3be92630",
     "name": "Tiffany Alston",
-    "chamber": "house",
+    "chamber": "senate",
     "party": "D",
     "district": "24",
     "bioUrl": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/alston01",

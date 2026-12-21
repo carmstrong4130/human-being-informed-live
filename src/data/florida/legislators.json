@@ -18,15 +18,6 @@
     "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4782.jpg"
   },
   {
-    "id": "ocd-person/de5ddba1-d7fe-41da-9f36-16a03b0b22fc",
-    "name": "Alex Andrade",
-    "chamber": "house",
-    "party": "R",
-    "district": "2",
-    "bioUrl": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4710&LegislativeTermId=90",
-    "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4710.jpg"
-  },
-  {
     "id": "ocd-person/b2fce1a8-4ba6-483b-a534-fa48cc43ee7f",
     "name": "Alex Rizo",
     "chamber": "house",
@@ -54,6 +45,15 @@
     "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4765.jpg"
   },
   {
+    "id": "ocd-person/b91c2548-26f6-4fb1-86c3-098bbbff304f",
+    "name": "Amy Trask",
+    "chamber": "house",
+    "party": "D",
+    "district": "22",
+    "bioUrl": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5090",
+    "imageUrl": "https://amytraskforflorida.com/wp-content/uploads/2026/09/Copy-of-ORIGINAL-Walk-Card-Amy.png"
+  },
+  {
     "id": "ocd-person/afd55a58-b8f6-4dd7-9d93-a2207b65e425",
     "name": "Ana Maria Rodriguez",
     "chamber": "senate",
@@ -63,40 +63,67 @@
     "imageUrl": "https://flsenate.gov/PublishedContent/Senators/2022-2024/Photos/s40_5379.jpg"
   },
   {
-    "id": "ocd-person/66c3a112-3008-4332-a6b0-8990a7d992d5",
-    "name": "Angie Nixon",
-    "chamber": "house",
-    "party": "D",
-    "district": "13",
-    "bioUrl": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4766&LegislativeTermId=90",
-    "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4766.jpg"
-  },
-  {
-    "id": "ocd-person/1f8e10ad-0047-4854-b696-38e15fda7afa",
-    "name": "Anna Eskamani",
-    "chamber": "house",
-    "party": "D",
-    "district": "42",
-    "bioUrl": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4746&LegislativeTermId=90",
-    "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4746.jpg"
-  },
-  {
-    "id": "ocd-person/ad877adf-e8f2-4f31-bdd2-38a6aaf74884",
-    "name": "Anne Gerwig",
+    "id": "ocd-person/36fc5c0f-2160-46e0-be34-87d12f0cd6d1",
+    "name": "Anthony Bonna",
     "chamber": "house",
     "party": "R",
-    "district": "93",
-    "bioUrl": "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4925",
-    "imageUrl": "https://www.hlcpbc.org/wp-content/uploads/2021/01/Anne_Gerwig.jpg"
+    "district": "85",
+    "bioUrl": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5092",
+    "imageUrl": "https://img.legistorm.com/people/483/187483.jpg?rand=71389"
+  },
+  {
+    "id": "ocd-person/1aa11aec-b8c0-42e2-8520-218766af6423",
+    "name": "Anthony Nieves",
+    "chamber": "house",
+    "party": "D",
+    "district": "47",
+    "bioUrl": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5085",
+    "imageUrl": "https://img.legistorm.com/people/984/219984.jpg?rand=71318"
   },
   {
     "id": "ocd-person/2c62c9ae-8d1d-4dc3-a86a-fcc5dd7ba286",
     "name": "Ashley Gantt",
-    "chamber": "house",
+    "chamber": "senate",
     "party": "D",
-    "district": "109",
+    "district": "34",
     "bioUrl": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4897&LegislativeTermId=90",
     "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4897.jpg"
+  },
+  {
+    "id": "ocd-person/0644fe8c-44db-495b-9fd0-443b4c630457",
+    "name": "Ashley Herrmann",
+    "chamber": "house",
+    "party": "D",
+    "district": "69",
+    "bioUrl": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5100",
+    "imageUrl": "https://img.legistorm.com/people/979/219979.jpg?rand=94567"
+  },
+  {
+    "id": "ocd-person/72e79082-c6c3-41f8-a825-2141ed09da41",
+    "name": "Ashley Perez-Biliskov",
+    "chamber": "house",
+    "party": "R",
+    "district": "116",
+    "bioUrl": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5086",
+    "imageUrl": "https://img.legistorm.com/people/986/219986.jpg?rand=76410"
+  },
+  {
+    "id": "ocd-person/96e8b5c1-6c40-4072-a9d0-f6b979bf013b",
+    "name": "Audrey Gibson",
+    "chamber": "house",
+    "party": "D",
+    "district": "13",
+    "bioUrl": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4263",
+    "imageUrl": "https://www.flsenate.gov/PublishedContent/Senators/2020-2022/Photos/s06_4765.jpg"
+  },
+  {
+    "id": "ocd-person/5c4d6d67-6d28-4a91-8580-b7a49b39a02f",
+    "name": "August Mangeney",
+    "chamber": "house",
+    "party": "D",
+    "district": "93",
+    "bioUrl": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5096",
+    "imageUrl": "https://img.legistorm.com/people/982/219982.jpg?rand=70822"
   },
   {
     "id": "ocd-person/2af7bd80-7f71-4530-8d69-ee448bc32255",
@@ -153,6 +180,15 @@
     "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4882.jpg"
   },
   {
+    "id": "ocd-person/d5f868de-cf70-4993-8745-0c97d66f8e05",
+    "name": "Brian Hawkins",
+    "chamber": "house",
+    "party": "R",
+    "district": "53",
+    "bioUrl": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5108",
+    "imageUrl": "https://img.legistorm.com/people/391/200391.jpg?rand=76944"
+  },
+  {
     "id": "ocd-person/4737f2dc-8241-4329-85fc-59a9c405d7b6",
     "name": "Brian Hodgers",
     "chamber": "house",
@@ -189,15 +225,6 @@
     "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4642.jpg"
   },
   {
-    "id": "ocd-person/2aa3b059-b565-413d-9eac-24e34b541c1d",
-    "name": "Chad Johnson",
-    "chamber": "house",
-    "party": "R",
-    "district": "22",
-    "bioUrl": "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4908&LegislativeTermId=91",
-    "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Chad_Johnson_20240808_095012.jpg"
-  },
-  {
     "id": "ocd-person/47cd160b-1e9e-469c-a939-002be336302f",
     "name": "Chase Tramont",
     "chamber": "house",
@@ -207,13 +234,13 @@
     "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4867.jpg"
   },
   {
-    "id": "ocd-person/54cd0ebc-6f93-489e-a919-3583fa32b26a",
-    "name": "Chip LaMarca",
-    "chamber": "house",
+    "id": "ocd-person/16f28812-9162-47fd-9389-12c89a81feef",
+    "name": "Chris Nocco",
+    "chamber": "senate",
     "party": "R",
-    "district": "100",
-    "bioUrl": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4722&LegislativeTermId=90",
-    "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4722.jpg"
+    "district": "21",
+    "bioUrl": "https://www.flsenate.gov/Senators/S21",
+    "imageUrl": "https://img.legistorm.com/people/775/219775.jpg?rand=65199"
   },
   {
     "id": "ocd-person/89d7d4d0-82e7-4535-bb79-3260a7b432b5",
@@ -223,15 +250,6 @@
     "district": "95",
     "bioUrl": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4799&LegislativeTermId=90",
     "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4799.jpg"
-  },
-  {
-    "id": "ocd-person/caf95c6f-3143-433e-8654-c17d39b94f88",
-    "name": "Chuck Brannan",
-    "chamber": "house",
-    "party": "R",
-    "district": "10",
-    "bioUrl": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4708&LegislativeTermId=90",
-    "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4708.jpg"
   },
   {
     "id": "ocd-person/f1eda85d-37f2-4475-a318-8278a11c9466",
@@ -270,6 +288,15 @@
     "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4757.jpg"
   },
   {
+    "id": "ocd-person/64fac86b-dac5-4b68-b643-4a55b4fce772",
+    "name": "Dan McDow",
+    "chamber": "house",
+    "party": "D",
+    "district": "33",
+    "bioUrl": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5120",
+    "imageUrl": "https://img.legistorm.com/people/381/220381.jpg?rand=107239"
+  },
+  {
     "id": "ocd-person/767d2aef-21ee-4b6d-b64b-ed9350abaa60",
     "name": "Dana Trabulsy",
     "chamber": "house",
@@ -277,15 +304,6 @@
     "district": "84",
     "bioUrl": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4788&LegislativeTermId=90",
     "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4788.jpg"
-  },
-  {
-    "id": "ocd-person/5a852452-a855-44a6-aa71-1e07e48c0c89",
-    "name": "Danny Alvarez",
-    "chamber": "house",
-    "party": "R",
-    "district": "69",
-    "bioUrl": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4889&LegislativeTermId=90",
-    "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4889.jpg"
   },
   {
     "id": "ocd-person/55815523-33b5-4d42-9864-28e00b805e68",
@@ -306,13 +324,22 @@
     "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Danny_Nix.jpg"
   },
   {
-    "id": "ocd-person/3de11937-c291-4561-bee5-4f747665cb37",
-    "name": "Darryl Rouson",
-    "chamber": "senate",
+    "id": "ocd-person/d344349d-157c-46cd-9b54-90ecdaf764e5",
+    "name": "Daphne Campbell",
+    "chamber": "house",
     "party": "D",
-    "district": "16",
-    "bioUrl": "https://flsenate.gov/Senators/2022-2024/S16",
-    "imageUrl": "https://flsenate.gov/PublishedContent/Senators/2022-2024/Photos/s16_5203.jpg"
+    "district": "108",
+    "bioUrl": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4522",
+    "imageUrl": "http://www.flsenate.gov/PublishedContent/Senators/2016-2018/Photos/s38_5195.jpg"
+  },
+  {
+    "id": "ocd-person/8a0e3a0f-1fdc-44e7-8ec6-8186c604909a",
+    "name": "Darryl Block",
+    "chamber": "house",
+    "party": "D",
+    "district": "36",
+    "bioUrl": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5095",
+    "imageUrl": "https://img.legistorm.com/people/773/219773.jpg?rand=66356"
   },
   {
     "id": "ocd-person/2c1c37bb-fd17-46d6-9694-8f2757f6da3e",
@@ -324,15 +351,6 @@
     "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4843.jpg"
   },
   {
-    "id": "ocd-person/e4bf077a-8468-49a6-a75c-24ee5076352e",
-    "name": "Dave Smith",
-    "chamber": "house",
-    "party": "R",
-    "district": "38",
-    "bioUrl": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4718&LegislativeTermId=90",
-    "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4718.jpg"
-  },
-  {
     "id": "ocd-person/686a3de8-6df1-4144-85bc-edaad7fe1708",
     "name": "David Borrero",
     "chamber": "house",
@@ -340,6 +358,15 @@
     "district": "111",
     "bioUrl": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4794&LegislativeTermId=90",
     "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4794.jpg"
+  },
+  {
+    "id": "ocd-person/b7377e58-3efa-49b5-a1f0-83da9da3d715",
+    "name": "David Silvers",
+    "chamber": "senate",
+    "party": "D",
+    "district": "26",
+    "bioUrl": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4627&LegislativeTermId=90",
+    "imageUrl": "https://myfloridahouse.gov//FileStores/Web/Imaging/Member/4627.jpg"
   },
   {
     "id": "ocd-person/c082de7e-0a73-43a6-94e7-48180a1af3d6",
@@ -378,15 +405,6 @@
     "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4800.jpg"
   },
   {
-    "id": "ocd-person/1be9ca60-ccf5-4beb-835a-3c292e04eaef",
-    "name": "Dianne Hart-Lowman",
-    "chamber": "house",
-    "party": "D",
-    "district": "63",
-    "bioUrl": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4736&LegislativeTermId=90",
-    "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4736.jpg"
-  },
-  {
     "id": "ocd-person/c45cbed2-9b2e-4507-a6d1-3f960d330c34",
     "name": "Don Gaetz",
     "chamber": "senate",
@@ -396,49 +414,22 @@
     "imageUrl": "http://www.flsenate.gov/PublishedContent/Senators/2014-2016/Photos/s01_4804.jpg"
   },
   {
-    "id": "ocd-person/bcb3b06f-882e-4012-af21-4c9ba68d093d",
-    "name": "Dotie Joseph",
+    "id": "ocd-person/c4e6b4e3-1dbb-424f-b6c6-cc1ace032cfd",
+    "name": "Elizabeth Holmes",
     "chamber": "house",
     "party": "D",
-    "district": "108",
-    "bioUrl": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4716&LegislativeTermId=90",
-    "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4716.jpg"
+    "district": "94",
+    "bioUrl": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5101",
+    "imageUrl": "https://img.legistorm.com/people/980/219980.jpg?rand=67008"
   },
   {
-    "id": "ocd-person/c585b9bb-83d4-4d01-8a02-778578cfe2d6",
-    "name": "Doug Bankson",
-    "chamber": "house",
-    "party": "R",
-    "district": "39",
-    "bioUrl": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4873&LegislativeTermId=90",
-    "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4873.jpg"
-  },
-  {
-    "id": "ocd-person/0e375630-02a4-4e59-ac80-869f9a199b2a",
-    "name": "Ed Hooper",
-    "chamber": "senate",
-    "party": "R",
-    "district": "21",
-    "bioUrl": "https://flsenate.gov/Senators/2022-2024/S21",
-    "imageUrl": "https://flsenate.gov/PublishedContent/Senators/2022-2024/Photos/s21_5344.jpg"
-  },
-  {
-    "id": "ocd-person/e2d16b6f-6522-46c6-9817-3d4f4d1b66ce",
-    "name": "Emily Gregory",
+    "id": "ocd-person/85bcfd63-660b-4eb6-a05b-7415be37ee58",
+    "name": "Eric Gray",
     "chamber": "house",
     "party": "D",
-    "district": "87",
-    "bioUrl": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5069",
-    "imageUrl": "https://www.sun-sentinel.com/wp-content/uploads/2025/10/TFL-L-Emily-Gregory-candidate-01.jpg?w=864"
-  },
-  {
-    "id": "ocd-person/30a6de56-a2b6-44b4-ab5a-e1bc6d944c93",
-    "name": "Erika Booth",
-    "chamber": "house",
-    "party": "R",
     "district": "35",
-    "bioUrl": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4914&LegislativeTermId=91",
-    "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Erika_Booth.jpg"
+    "bioUrl": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5093",
+    "imageUrl": "https://img.legistorm.com/people/964/219964.jpg?rand=112025"
   },
   {
     "id": "ocd-person/9cf042e6-01c0-4f8e-aab5-68508a0fda66",
@@ -450,15 +441,6 @@
     "imageUrl": "https://flsenate.gov/PublishedContent/Senators/2022-2024/Photos/s29_5426.jpg"
   },
   {
-    "id": "ocd-person/38674fed-3bec-4623-a5eb-d31e4851323f",
-    "name": "Fabi\\xE1n Basabe",
-    "chamber": "house",
-    "party": "R",
-    "district": "106",
-    "bioUrl": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4900&LegislativeTermId=90",
-    "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4900.jpg"
-  },
-  {
     "id": "ocd-person/1d219f7c-140b-48fd-ac39-4683c48dbc87",
     "name": "Felicia Robinson",
     "chamber": "house",
@@ -468,11 +450,20 @@
     "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4791.jpg"
   },
   {
-    "id": "ocd-person/5a138490-70a4-46fa-967e-8739d1ea7456",
-    "name": "Fentrice Driskell",
+    "id": "ocd-person/b645b3f1-8f1e-4a72-b2a9-c68fc7bffd98",
+    "name": "Felipe Sousa-Lazaballet",
     "chamber": "house",
     "party": "D",
-    "district": "67",
+    "district": "42",
+    "bioUrl": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5119",
+    "imageUrl": "https://images.squarespace-cdn.com/content/v1/677331a317672826652ddd76/b01fda21-a308-4fb5-be31-856c731b7036/Felipe+Sousa+Lazaballet-7.jpg"
+  },
+  {
+    "id": "ocd-person/5a138490-70a4-46fa-967e-8739d1ea7456",
+    "name": "Fentrice Driskell",
+    "chamber": "senate",
+    "party": "D",
+    "district": "16",
     "bioUrl": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4745&LegislativeTermId=90",
     "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4745.jpg"
   },
@@ -504,31 +495,13 @@
     "imageUrl": "https://flsenate.gov/PublishedContent/Senators/2022-2024/Photos/s31_5348.jpg"
   },
   {
-    "id": "ocd-person/25748543-5a46-49c2-bc52-f7d39c18a2e6",
-    "name": "Griff Griffitts",
+    "id": "ocd-person/9240841d-2f2d-462c-a97a-7649049fa2ba",
+    "name": "Gloria Romero Roses",
     "chamber": "house",
-    "party": "R",
-    "district": "6",
-    "bioUrl": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4862&LegislativeTermId=90",
-    "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4862.jpg"
-  },
-  {
-    "id": "ocd-person/fd753355-7d8a-4eda-ab3c-8a6478e1ac73",
-    "name": "Hilary Holley",
-    "chamber": "house",
-    "party": "R",
-    "district": "51",
-    "bioUrl": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5072",
-    "imageUrl": "https://floridapolitics.com/wp-content/uploads/2025/10/Hillary-Holley-copy.jpg"
-  },
-  {
-    "id": "ocd-person/d38a5a91-afd4-46d2-9bd3-7ccaf7aa0d2b",
-    "name": "Hillary Cassel",
-    "chamber": "house",
-    "party": "R",
-    "district": "101",
-    "bioUrl": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4895&LegislativeTermId=90",
-    "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4895.jpg"
+    "party": "D",
+    "district": "113",
+    "bioUrl": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5105",
+    "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Gloria_Roses_20260225_093831.jpeg"
   },
   {
     "id": "ocd-person/3b65ecb0-8a3d-469c-9db4-b70c8724610f",
@@ -549,22 +522,67 @@
     "imageUrl": "https://assets.civicengine.com/uploads/candidate/headshot/841906/841906.jpg"
   },
   {
+    "id": "ocd-person/3563b342-8943-4260-a192-908f7bfd0692",
+    "name": "Jackie Randall",
+    "chamber": "house",
+    "party": "D",
+    "district": "21",
+    "bioUrl": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5088",
+    "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/JacquelynRandall_20260615_024815_41021_1.jpg"
+  },
+  {
+    "id": "ocd-person/a0647e48-a5f5-4b34-91a5-e7509d39ce3c",
+    "name": "Jacqueline Coffie-Leeks",
+    "chamber": "house",
+    "party": "D",
+    "district": "63",
+    "bioUrl": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5082",
+    "imageUrl": "https://img.legistorm.com/people/777/219777.jpg?rand=114392"
+  },
+  {
+    "id": "ocd-person/c8ab5be5-a01f-4970-a44e-5951009e5cc5",
+    "name": "Jake Johansson",
+    "chamber": "senate",
+    "party": "R",
+    "district": "8",
+    "bioUrl": "https://www.flsenate.gov/Senators/S8",
+    "imageUrl": "https://img.legistorm.com/people/161/190161.jpg?rand=44859"
+  },
+  {
     "id": "ocd-person/797767ca-fadc-49d9-a7a5-5722baf6557e",
     "name": "James Buchanan",
-    "chamber": "house",
+    "chamber": "senate",
     "party": "R",
-    "district": "74",
+    "district": "22",
     "bioUrl": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4731&LegislativeTermId=90",
     "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4731.jpg"
   },
   {
-    "id": "ocd-person/b1525f57-c2db-407e-bca9-66675cc4d3ff",
-    "name": "Jason Brodeur",
-    "chamber": "senate",
-    "party": "R",
-    "district": "10",
-    "bioUrl": "https://flsenate.gov/Senators/2022-2024/S10",
-    "imageUrl": "https://flsenate.gov/PublishedContent/Senators/2022-2024/Photos/s10_5077.jpg"
+    "id": "ocd-person/d88849cd-aa61-48e2-a5a1-8f9fcb59f49e",
+    "name": "James Bush",
+    "chamber": "house",
+    "party": "D",
+    "district": "109",
+    "bioUrl": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4011",
+    "imageUrl": "https://img.legistorm.com/people/646/72646.jpg?rand=70521"
+  },
+  {
+    "id": "ocd-person/d42cf617-3179-496d-b67b-28690dbb4780",
+    "name": "Jane Aman",
+    "chamber": "house",
+    "party": "D",
+    "district": "37",
+    "bioUrl": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5097",
+    "imageUrl": "https://img.legistorm.com/people/725/219725.jpg?rand=70326"
+  },
+  {
+    "id": "ocd-person/36e6897c-f4a8-4c29-b4d4-04911b89afa6",
+    "name": "Jarod Fox",
+    "chamber": "house",
+    "party": "D",
+    "district": "39",
+    "bioUrl": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5106",
+    "imageUrl": "https://img.legistorm.com/people/793/219793.jpg?rand=105334"
   },
   {
     "id": "ocd-person/42278250-8dc9-4fcc-ab11-964aa8e369e7",
@@ -592,15 +610,6 @@
     "district": "2",
     "bioUrl": "https://flsenate.gov/Senators/2022-2024/S2",
     "imageUrl": "https://flsenate.gov/PublishedContent/Senators/2022-2024/Photos/s02_5389.jpg"
-  },
-  {
-    "id": "ocd-person/5bd19ebd-e225-49a5-b0f5-42f6380a9fa8",
-    "name": "Jeff Holcomb",
-    "chamber": "house",
-    "party": "R",
-    "district": "53",
-    "bioUrl": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4890&LegislativeTermId=90",
-    "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4890.jpg"
   },
   {
     "id": "ocd-person/68e0a17f-338b-497b-ba07-1f74e9623f1d",
@@ -657,22 +666,13 @@
     "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4797.jpg"
   },
   {
-    "id": "ocd-person/24b4458a-bc61-42f8-805a-6bc43edf6acb",
-    "name": "Joe Gruters",
+    "id": "ocd-person/7cf2fb1e-f4f1-43c3-b019-09a1c1f60164",
+    "name": "John Lowndes",
     "chamber": "senate",
-    "party": "R",
-    "district": "22",
-    "bioUrl": "https://flsenate.gov/Senators/2022-2024/S22",
-    "imageUrl": "https://flsenate.gov/PublishedContent/Senators/2022-2024/Photos/s22_5347.jpg"
-  },
-  {
-    "id": "ocd-person/fa6bc3c9-a107-4954-adf1-e1461e9f3520",
-    "name": "Johanna L\\xF3pez",
-    "chamber": "house",
     "party": "D",
-    "district": "43",
-    "bioUrl": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4875&LegislativeTermId=90",
-    "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4875.jpg"
+    "district": "10",
+    "bioUrl": "https://www.flsenate.gov/Senators/S10",
+    "imageUrl": "https://img.legistorm.com/people/776/219776.jpg?rand=55809"
   },
   {
     "id": "ocd-person/5055fc3a-3cdd-4f4d-addb-23634fd1df92",
@@ -693,6 +693,24 @@
     "imageUrl": "https://assets.civicengine.com/uploads/candidate/headshot/828599/828599.jpg"
   },
   {
+    "id": "ocd-person/0c1ca1a7-f657-40a1-8746-4ddcf85e7f14",
+    "name": "Jon Fay",
+    "chamber": "house",
+    "party": "R",
+    "district": "2",
+    "bioUrl": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5076",
+    "imageUrl": "https://img.legistorm.com/people/906/219906.jpg?rand=74201"
+  },
+  {
+    "id": "ocd-person/f83ef94e-012f-4c0f-8e75-86428ac85c32",
+    "name": "Jon Maples",
+    "chamber": "house",
+    "party": "R",
+    "district": "87",
+    "bioUrl": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5094",
+    "imageUrl": "https://img.legistorm.com/people/836/219836.jpg?rand=75368"
+  },
+  {
     "id": "ocd-person/e5e1f892-4d9e-464e-b58d-6acf50069b75",
     "name": "Jonathan Martin",
     "chamber": "senate",
@@ -700,6 +718,15 @@
     "district": "33",
     "bioUrl": "https://flsenate.gov/Senators/2022-2024/S33",
     "imageUrl": "https://flsenate.gov/PublishedContent/Senators/2022-2024/Photos/s33_5524.jpg"
+  },
+  {
+    "id": "ocd-person/fdc53d05-dd62-45bf-8dbe-f62065517868",
+    "name": "Jordan Varnadore",
+    "chamber": "house",
+    "party": "R",
+    "district": "71",
+    "bioUrl": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5078",
+    "imageUrl": "https://www.bradenton.com/public/latest-news/bhp2qj/picture316912139/alternates/LANDSCAPE_768/jordan%20varnadore.jpg"
   },
   {
     "id": "ocd-person/c3e8a214-183a-4b9c-970c-5332e83eb8e6",
@@ -736,15 +763,6 @@
     "district": "65",
     "bioUrl": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4888&LegislativeTermId=90",
     "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4888.jpg"
-  },
-  {
-    "id": "ocd-person/ae123d54-1076-49b2-84f9-2897b7d60ebd",
-    "name": "Kathleen Passidomo",
-    "chamber": "senate",
-    "party": "R",
-    "district": "28",
-    "bioUrl": "https://flsenate.gov/Senators/2022-2024/S28",
-    "imageUrl": "https://flsenate.gov/PublishedContent/Senators/2022-2024/Photos/s28_5196.jpg"
   },
   {
     "id": "ocd-person/43356d29-3396-423e-9286-f7bd1e52ebde",
@@ -828,11 +846,29 @@
     "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4774.jpg"
   },
   {
+    "id": "ocd-person/a575b986-2059-44a0-b187-6c487d6f2067",
+    "name": "Kyandra Darling",
+    "chamber": "house",
+    "party": "D",
+    "district": "62",
+    "bioUrl": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5084",
+    "imageUrl": "https://img.legistorm.com/people/778/219778.jpg?rand=85472"
+  },
+  {
+    "id": "ocd-person/565546dd-d03e-4062-85a4-ff095ad98c3b",
+    "name": "Lauren Book",
+    "chamber": "senate",
+    "party": "D",
+    "district": "30",
+    "bioUrl": "https://flsenate.gov/Senators/2022-2024/S35",
+    "imageUrl": "https://flsenate.gov/PublishedContent/Senators/2022-2024/Photos/s35_5189.jpg"
+  },
+  {
     "id": "ocd-person/f835385b-0837-4cfc-a81c-54982ba185d7",
     "name": "Lauren Melo",
-    "chamber": "house",
+    "chamber": "senate",
     "party": "R",
-    "district": "82",
+    "district": "28",
     "bioUrl": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4784&LegislativeTermId=90",
     "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4784.jpg"
   },
@@ -846,15 +882,6 @@
     "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4874.jpg"
   },
   {
-    "id": "ocd-person/56263ea0-3c5c-45cb-998d-ac7cf8db5446",
-    "name": "Lawrence McClure",
-    "chamber": "house",
-    "party": "R",
-    "district": "68",
-    "bioUrl": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4686&LegislativeTermId=90",
-    "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4686.jpg"
-  },
-  {
     "id": "ocd-person/69e5941c-0def-4c79-a33e-c318ff516c9a",
     "name": "Leonard Spencer",
     "chamber": "house",
@@ -862,6 +889,15 @@
     "district": "45",
     "bioUrl": "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4915&LegislativeTermId=91",
     "imageUrl": "https://floridapolitics.com/wp-content/uploads/2024/05/Spencer-Leonars.jpeg"
+  },
+  {
+    "id": "ocd-person/03a1bda3-f817-48df-bee4-24efd7c8ffaf",
+    "name": "Liesa Priddy",
+    "chamber": "house",
+    "party": "R",
+    "district": "82",
+    "bioUrl": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5091",
+    "imageUrl": "https://assets.civicengine.com/uploads/candidate/headshot/952522/liesa-priddy.png"
   },
   {
     "id": "ocd-person/7d59a4fe-d0f1-43a8-93b4-bcd3b7fe5b4e",
@@ -873,13 +909,13 @@
     "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4778.jpg"
   },
   {
-    "id": "ocd-person/8bcd1df3-2697-42a9-842a-f3cced1fcb0f",
-    "name": "Lindsay Cross",
+    "id": "ocd-person/532793df-cca8-4520-92f9-3c8ac5a585d8",
+    "name": "Lindsay Polega-Quigley",
     "chamber": "house",
     "party": "D",
     "district": "60",
-    "bioUrl": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4887&LegislativeTermId=90",
-    "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4887.jpg"
+    "bioUrl": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5107",
+    "imageUrl": "https://img.legistorm.com/people/994/219994.jpg?rand=75885"
   },
   {
     "id": "ocd-person/314f9b75-2167-4b73-b7b8-9c7dee31aaee",
@@ -891,13 +927,31 @@
     "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4893.jpg"
   },
   {
-    "id": "ocd-person/762d321c-5bbe-4513-b9f0-7e3d8a6972f5",
-    "name": "Lori Berman",
-    "chamber": "senate",
+    "id": "ocd-person/597061df-ccca-4ad9-8ffd-19eb649029ba",
+    "name": "Lucia B\\xE1ez-Geller",
+    "chamber": "house",
     "party": "D",
-    "district": "26",
-    "bioUrl": "https://flsenate.gov/Senators/2022-2024/S26",
-    "imageUrl": "https://flsenate.gov/PublishedContent/Senators/2022-2024/Photos/s26_5339.jpg"
+    "district": "106",
+    "bioUrl": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5098",
+    "imageUrl": "https://img.legistorm.com/people/731/219731.jpg?rand=67518"
+  },
+  {
+    "id": "ocd-person/b5738af7-cb07-45fe-9bdb-1c91a4cb1b12",
+    "name": "Luis Salazar",
+    "chamber": "house",
+    "party": "D",
+    "district": "64",
+    "bioUrl": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5073",
+    "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Luis_Salazar_20251218_030134.jpeg"
+  },
+  {
+    "id": "ocd-person/9f37202b-19cb-4599-9714-58959ac73600",
+    "name": "Luis Viera",
+    "chamber": "house",
+    "party": "D",
+    "district": "67",
+    "bioUrl": "https://www.tampa.gov/city-council/about-us/luis-viera",
+    "imageUrl": "https://www.tampa.gov/sites/default/files/styles/card_image_vertical/public/card-images/2021-09/luis-vera-profile.jpg"
   },
   {
     "id": "ocd-person/3038008c-cb9b-4735-92b4-b8f2be9c5d8e",
@@ -918,13 +972,31 @@
     "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4789.jpg"
   },
   {
-    "id": "ocd-person/7079537f-b144-4304-b389-8e572e62e1c9",
-    "name": "Meg Weinberger",
+    "id": "ocd-person/28e47ebc-2873-49f6-8c3e-2198cd0fd9d9",
+    "name": "Marshall Rawson",
     "chamber": "house",
     "party": "R",
-    "district": "94",
-    "bioUrl": "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4926",
-    "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Nick_Ward_20240808_093359.jpg"
+    "district": "10",
+    "bioUrl": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5089",
+    "imageUrl": "https://assets.civicengine.com/uploads/candidate/headshot/951914/951914.jpg"
+  },
+  {
+    "id": "ocd-person/59e3581a-a00d-4ec2-b0b2-377298de30cc",
+    "name": "Matt Woodside",
+    "chamber": "house",
+    "party": "R",
+    "district": "31",
+    "bioUrl": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5087",
+    "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Matthew_Davidson_Woodside_20260131_011334.jpeg"
+  },
+  {
+    "id": "ocd-person/dbd60c80-40e9-4098-be56-39e0892cf7a8",
+    "name": "Michael Ferguson",
+    "chamber": "house",
+    "party": "D",
+    "district": "100",
+    "bioUrl": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5103",
+    "imageUrl": "https://img.legistorm.com/people/730/219730.jpg?rand=73610"
   },
   {
     "id": "ocd-person/fc683ed7-c458-46b4-a133-6ab6916237d0",
@@ -936,15 +1008,6 @@
     "imageUrl": null
   },
   {
-    "id": "ocd-person/9b6f17f5-ec19-4302-8a45-2b40175bb39b",
-    "name": "Michele Rayner",
-    "chamber": "house",
-    "party": "D",
-    "district": "62",
-    "bioUrl": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4781&LegislativeTermId=90",
-    "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4781.jpg"
-  },
-  {
     "id": "ocd-person/a3c0aa9f-c261-4904-b73b-4dc127778222",
     "name": "Michelle Salzman",
     "chamber": "house",
@@ -954,6 +1017,15 @@
     "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4763.jpg"
   },
   {
+    "id": "ocd-person/b805b463-bd4f-4dbc-8621-676d0d334d7a",
+    "name": "Mike Friend",
+    "chamber": "house",
+    "party": "D",
+    "district": "102",
+    "bioUrl": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5099",
+    "imageUrl": "https://img.legistorm.com/people/960/219960.jpg?rand=73325"
+  },
+  {
     "id": "ocd-person/9a44c892-cd4a-452b-88cb-435e8ece8d82",
     "name": "Mike Giallombardo",
     "chamber": "house",
@@ -961,15 +1033,6 @@
     "district": "79",
     "bioUrl": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4783&LegislativeTermId=90",
     "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4783.jpg"
-  },
-  {
-    "id": "ocd-person/1c170657-03fb-4ab7-ae9f-f8e83568471e",
-    "name": "Mike Gottlieb",
-    "chamber": "house",
-    "party": "D",
-    "district": "102",
-    "bioUrl": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4724&LegislativeTermId=90",
-    "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4724.jpg"
   },
   {
     "id": "ocd-person/a4a0a7bf-62c4-412e-9501-007d712009ca",
@@ -988,15 +1051,6 @@
     "district": "98",
     "bioUrl": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4927&LegislativeTermId=91",
     "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/MitchRosenwald.jpg"
-  },
-  {
-    "id": "ocd-person/4a001cb2-e0ab-4036-a85d-b4f8ab3664cc",
-    "name": "Monique Miller",
-    "chamber": "house",
-    "party": "R",
-    "district": "33",
-    "bioUrl": "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4913",
-    "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Monique_Miller.jpg"
   },
   {
     "id": "ocd-person/609d82db-51d0-4705-a6c4-4d0bd487a61f",
@@ -1026,6 +1080,33 @@
     "imageUrl": "https://flsenate.gov/PublishedContent/Senators/2022-2024/Photos/s18_5365.jpg"
   },
   {
+    "id": "ocd-person/b6d49c49-0da4-4822-81be-50ef9b372a7c",
+    "name": "Nick Pachota",
+    "chamber": "house",
+    "party": "R",
+    "district": "74",
+    "bioUrl": "https://flhouse.gov/Sections/Representatives/details.aspx?MemberId=5079",
+    "imageUrl": "https://img.legistorm.com/people/985/219985.jpg?rand=73667"
+  },
+  {
+    "id": "ocd-person/a2c7d951-dd9f-45ca-a1fb-0997c234cd41",
+    "name": "Nik Dean",
+    "chamber": "house",
+    "party": "D",
+    "district": "38",
+    "bioUrl": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5104",
+    "imageUrl": "https://img.legistorm.com/people/779/219779.jpg?rand=71278"
+  },
+  {
+    "id": "ocd-person/3a306c74-ab96-4dee-92fc-cc7c0cd8742a",
+    "name": "Octavio Hernandez",
+    "chamber": "house",
+    "party": "D",
+    "district": "51",
+    "bioUrl": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5110",
+    "imageUrl": "https://img.legistorm.com/people/972/219972.jpg?rand=74678"
+  },
+  {
     "id": "ocd-person/4bae75ba-b3df-4780-984b-144ae4d80a77",
     "name": "Omar Blanco",
     "chamber": "house",
@@ -1044,15 +1125,6 @@
     "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4764.jpg"
   },
   {
-    "id": "ocd-person/0a0ec0a3-4f1d-4cd8-b790-d51bff717798",
-    "name": "Paula Stark",
-    "chamber": "house",
-    "party": "R",
-    "district": "47",
-    "bioUrl": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4878&LegislativeTermId=90",
-    "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4878.jpg"
-  },
-  {
     "id": "ocd-person/ab654947-84ed-4526-9b00-487642499106",
     "name": "Peggy Gossett-Seidman",
     "chamber": "house",
@@ -1060,15 +1132,6 @@
     "district": "91",
     "bioUrl": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4891&LegislativeTermId=90",
     "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4891.jpg"
-  },
-  {
-    "id": "ocd-person/1b25c111-e59b-429e-a6b7-fd22a38c1581",
-    "name": "Rachel Plakon",
-    "chamber": "house",
-    "party": "R",
-    "district": "36",
-    "bioUrl": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4871&LegislativeTermId=90",
-    "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4871.jpg"
   },
   {
     "id": "ocd-person/6d1623ae-0b24-4007-9c0f-af352ea22180",
@@ -1161,6 +1224,15 @@
     "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4901.jpg"
   },
   {
+    "id": "ocd-person/9ec4a593-9eca-4225-898f-85f430f68f5e",
+    "name": "Ryan Gill",
+    "chamber": "house",
+    "party": "R",
+    "district": "68",
+    "bioUrl": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5077",
+    "imageUrl": "https://img.legistorm.com/people/951/219951.jpg?rand=75490"
+  },
+  {
     "id": "ocd-person/965e180a-177f-49ac-baba-0f0c7fe9a836",
     "name": "Sam Garrison",
     "chamber": "house",
@@ -1188,6 +1260,15 @@
     "imageUrl": "https://lakeandsumterstyle.com/wp-content/uploads/2025/09/548330102_10238294438960625_7665889559183237490_n-e1758302240695-1200x730.jpg"
   },
   {
+    "id": "ocd-person/cc431474-76ea-45d6-92aa-26e2d80d4968",
+    "name": "Samuel Vilchez Santiago",
+    "chamber": "house",
+    "party": "D",
+    "district": "43",
+    "bioUrl": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5109",
+    "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/imageedit-1-5337717099_20260622_014933_41891_1.jpg"
+  },
+  {
     "id": "ocd-person/c844e345-f2a8-42fa-9ef9-d278bcb8fa4c",
     "name": "Shane Abbott",
     "chamber": "house",
@@ -1195,15 +1276,6 @@
     "district": "5",
     "bioUrl": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4864&LegislativeTermId=90",
     "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4864.jpg"
-  },
-  {
-    "id": "ocd-person/a8a2eaa4-449b-441f-96bb-d8a3e8191479",
-    "name": "Shev Jones",
-    "chamber": "senate",
-    "party": "D",
-    "district": "34",
-    "bioUrl": "https://flsenate.gov/Senators/2022-2024/S34",
-    "imageUrl": "https://flsenate.gov/PublishedContent/Senators/2022-2024/Photos/s34_5453.jpg"
   },
   {
     "id": "ocd-person/5844fc0a-b2d2-4a09-baa7-6774e684326a",
@@ -1215,22 +1287,13 @@
     "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4658.jpg"
   },
   {
-    "id": "ocd-person/a5af681e-9679-4fed-83a3-ed16405055cb",
-    "name": "Susan Plasencia",
+    "id": "ocd-person/d47c7708-9740-4006-9ebb-ed0856f9d2b6",
+    "name": "Susan Frantz",
     "chamber": "house",
     "party": "R",
-    "district": "37",
-    "bioUrl": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4872&LegislativeTermId=90",
-    "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4872.jpg"
-  },
-  {
-    "id": "ocd-person/811dfa67-2615-4d45-9cf9-bd1a587a34fe",
-    "name": "Susan Vald\\xE9s",
-    "chamber": "house",
-    "party": "R",
-    "district": "64",
-    "bioUrl": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4752&LegislativeTermId=90",
-    "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4752.jpg"
+    "district": "78",
+    "bioUrl": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5080",
+    "imageUrl": "https://img.legistorm.com/people/883/219883.jpg?rand=83319"
   },
   {
     "id": "ocd-person/bb2ae855-2e7a-4744-9271-a8ae1af89428",
@@ -1251,6 +1314,15 @@
     "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4868.jpg"
   },
   {
+    "id": "ocd-person/1cd17701-a643-4dae-96e8-3dec462ad5ca",
+    "name": "Terrance Freeman",
+    "chamber": "house",
+    "party": "R",
+    "district": "12",
+    "bioUrl": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5083",
+    "imageUrl": "https://img.legistorm.com/people/989/135989.jpg?rand=75269"
+  },
+  {
     "id": "ocd-person/36219a90-2f5f-4ac6-b6ad-04139103c70c",
     "name": "Tiffany Esposito",
     "chamber": "house",
@@ -1260,22 +1332,13 @@
     "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4892.jpg"
   },
   {
-    "id": "ocd-person/8c728fd0-2a3b-48ea-88a9-c7d675eb05d0",
-    "name": "Tina Polsky",
-    "chamber": "senate",
-    "party": "D",
-    "district": "30",
-    "bioUrl": "https://flsenate.gov/Senators/2022-2024/S30",
-    "imageUrl": "https://flsenate.gov/PublishedContent/Senators/2022-2024/Photos/s30_5371.jpg"
-  },
-  {
-    "id": "ocd-person/a44181b6-df0b-466d-9989-d369083201aa",
-    "name": "Toby Overdorf",
+    "id": "ocd-person/e6012f11-3350-4370-9579-446e21e8a5a4",
+    "name": "Todd Delmay",
     "chamber": "house",
-    "party": "R",
-    "district": "85",
-    "bioUrl": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4728&LegislativeTermId=90",
-    "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4728.jpg"
+    "party": "D",
+    "district": "101",
+    "bioUrl": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5102",
+    "imageUrl": "https://img.legistorm.com/people/789/219789.jpg?rand=69717"
   },
   {
     "id": "ocd-person/35f68144-b99b-4f86-b223-726897926bfa",
@@ -1296,15 +1359,6 @@
     "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4662.jpg"
   },
   {
-    "id": "ocd-person/4ae2bacf-d265-42a5-888d-5050015a6602",
-    "name": "Tommy Wright",
-    "chamber": "senate",
-    "party": "R",
-    "district": "8",
-    "bioUrl": "https://flsenate.gov/Senators/2022-2024/S8",
-    "imageUrl": "https://flsenate.gov/PublishedContent/Senators/2022-2024/Photos/s08_5346.jpg"
-  },
-  {
     "id": "ocd-person/217f848d-99c2-43aa-98d2-6fee2812c1e6",
     "name": "Traci Koster",
     "chamber": "house",
@@ -1323,13 +1377,13 @@
     "imageUrl": "https://flsenate.gov/PublishedContent/Senators/2022-2024/Photos/s05_5385.jpg"
   },
   {
-    "id": "ocd-person/ac26aaa6-1f59-4893-ae7f-30f5d2e5d8fc",
-    "name": "Tyler Sirois",
+    "id": "ocd-person/9409f4d5-8f99-4b96-8184-9360f240fc6e",
+    "name": "Tricia Berry",
     "chamber": "house",
     "party": "R",
-    "district": "31",
-    "bioUrl": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4748&LegislativeTermId=90",
-    "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4748.jpg"
+    "district": "6",
+    "bioUrl": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5081",
+    "imageUrl": "https://img.legistorm.com/people/772/219772.jpg?rand=75890"
   },
   {
     "id": "ocd-person/2d1c1c14-3ff1-468e-920a-07a081df4775",
@@ -1350,6 +1404,15 @@
     "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/WallaceAristide.png"
   },
   {
+    "id": "ocd-person/05b5c784-c1a3-42d4-80c4-d70c7c2660c9",
+    "name": "Walter Price",
+    "chamber": "house",
+    "party": "R",
+    "district": "55",
+    "bioUrl": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5075",
+    "imageUrl": "https://img.legistorm.com/people/993/219993.jpg?rand=70410"
+  },
+  {
     "id": "ocd-person/f2b23850-7feb-484e-8ed2-68e2f6108fbf",
     "name": "Webster Barnaby",
     "chamber": "house",
@@ -1359,24 +1422,6 @@
     "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4770.jpg"
   },
   {
-    "id": "ocd-person/042b27f1-ec82-497e-958c-ebe5da28b706",
-    "name": "Will Robinson",
-    "chamber": "house",
-    "party": "R",
-    "district": "71",
-    "bioUrl": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4733&LegislativeTermId=90",
-    "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4733.jpg"
-  },
-  {
-    "id": "ocd-person/17ae3cd7-1aa0-44b4-baab-ed839b6776a6",
-    "name": "Wyman Duggan",
-    "chamber": "house",
-    "party": "R",
-    "district": "12",
-    "bioUrl": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4712&LegislativeTermId=90",
-    "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4712.jpg"
-  },
-  {
     "id": "ocd-person/88aacea0-124a-4980-b046-90cfb0cda4db",
     "name": "Yvette Benarroch",
     "chamber": "house",
@@ -1384,14 +1429,5 @@
     "district": "81",
     "bioUrl": "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4923",
     "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/YvetteBennaroch24.JPG"
-  },
-  {
-    "id": "ocd-person/0f5d2710-6b7c-4444-8a45-ea3e917805ba",
-    "name": "Yvonne Hinson",
-    "chamber": "house",
-    "party": "D",
-    "district": "21",
-    "bioUrl": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4768&LegislativeTermId=90",
-    "imageUrl": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4768.jpg"
   }
 ]

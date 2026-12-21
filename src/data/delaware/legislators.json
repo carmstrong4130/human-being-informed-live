@@ -9,6 +9,24 @@
     "imageUrl": "https://housedems.delaware.gov/wp-content/blogs.dir/210/files/sites/210/2025/08/Untitled-design-1-710x710.png"
   },
   {
+    "id": "ocd-person/313def5a-852b-4196-b908-c2e7a7d474c0",
+    "name": "Annie Norman",
+    "chamber": "house",
+    "party": "D",
+    "district": "34",
+    "bioUrl": "https://housedems.delaware.gov/members/house-district-34/",
+    "imageUrl": "https://housedems.delaware.gov/wp-content/blogs.dir/210/files/sites/210/2026/11/Norman_1-600x710.jpg"
+  },
+  {
+    "id": "ocd-person/5b6dd6b0-4cfd-4510-9f8e-9fcb398ab859",
+    "name": "Ayanna Khan-Flowers",
+    "chamber": "house",
+    "party": "D",
+    "district": "9",
+    "bioUrl": "https://housedems.delaware.gov/members/house-district-9/",
+    "imageUrl": "https://img1.wsimg.com/isteam/ip/7f8ed0c8-78e5-4124-be40-b67347cd2bf6/ChatGPT%20Image%20Jun%2019%2C%202026%2C%2009_09_51%20AM.png/:/rs=w:957,h:1000,cg:true,m/cr=w:957,h:1000"
+  },
+  {
     "id": "ocd-person/fccfb524-6aee-40a9-8469-081e961dd072",
     "name": "Bill Bush",
     "chamber": "house",
@@ -18,13 +36,13 @@
     "imageUrl": "https://housedems.delaware.gov/wp-content/blogs.dir/210/files/sites/210/2023/02/Bush.jpg"
   },
   {
-    "id": "ocd-person/35bf376a-ffc2-4468-b6ab-0ef72cc8d05b",
-    "name": "Bill Carson",
+    "id": "ocd-person/b88a6ab2-55ca-4612-a7dc-c1c8052e08a4",
+    "name": "Branden Fletcher-Dominguez",
     "chamber": "house",
     "party": "D",
-    "district": "28",
-    "bioUrl": "https://legis.delaware.gov/AssemblyMember/150/Carson",
-    "imageUrl": "https://housedems.delaware.gov/wp-content/blogs.dir/210/files/sites/210/2023/02/Carson.jpg"
+    "district": "3",
+    "bioUrl": "https://housedems.delaware.gov/members/house-district-3/",
+    "imageUrl": "https://housedems.delaware.gov/wp-content/blogs.dir/210/files/sites/210/2024/11/fletcher-dominguez-headshot-e1793820543363.jpg"
   },
   {
     "id": "ocd-person/8b5f6201-6c2f-4847-8d69-737ae776c44b",
@@ -63,13 +81,13 @@
     "imageUrl": "https://senategop.delaware.gov/wp-content/blogs.dir/216/files/sites/216/2022/10/Richardson.Headshot.2023.Downsized-710x710.jpg"
   },
   {
-    "id": "ocd-person/4f6f337c-16e7-4d39-a503-6b4b36650d2d",
-    "name": "Charles Postles",
+    "id": "ocd-person/0c3328ae-3140-40e9-8145-41eab5267c14",
+    "name": "Carlie Carey",
     "chamber": "house",
     "party": "R",
-    "district": "33",
-    "bioUrl": "https://legis.delaware.gov/AssemblyMember/150/Postles",
-    "imageUrl": "https://housegop.delaware.gov/wp-content/blogs.dir/207/files/sites/207/2022/08/Charlie_Postles_Member_Card_710x710.png"
+    "district": "38",
+    "bioUrl": "https://housegop.delaware.gov/members/house-district-38/",
+    "imageUrl": "https://bloximages.newyork1.vip.townnews.com/coastalpoint.com/content/tncms/assets/v3/editorial/d/1d/d1dbed38-5b55-4739-ba16-d7009ad77875/6ae4f053ed3e0.image.jpg?resize=451%2C500"
   },
   {
     "id": "ocd-person/933a1f48-bea2-43f7-9ccb-a793ac4ac71d",
@@ -117,22 +135,13 @@
     "imageUrl": "https://senatedems.delaware.gov/wp-content/blogs.dir/219/files/sites/219/2023/03/Senator-Brown.png"
   },
   {
-    "id": "ocd-person/44e38555-6698-43cb-aa8b-f47de87ba4e3",
-    "name": "Dave Lawson",
-    "chamber": "senate",
-    "party": "R",
-    "district": "15",
-    "bioUrl": "https://legis.delaware.gov/AssemblyMember/150/Lawson",
-    "imageUrl": "https://senategop.delaware.gov/wp-content/blogs.dir/216/files/sites/216/2022/10/Lawson_Dave_Member_Card-min-1.png"
-  },
-  {
-    "id": "ocd-person/25071aeb-2a5c-4e8b-b166-4a313b3ac22d",
-    "name": "Dave Sokola",
-    "chamber": "senate",
+    "id": "ocd-person/757450dd-0cb4-480f-8131-d759a351328c",
+    "name": "Dave Redlawsk",
+    "chamber": "house",
     "party": "D",
-    "district": "8",
-    "bioUrl": "https://legis.delaware.gov/AssemblyMember/150/Sokola",
-    "imageUrl": "https://senatedems.delaware.gov/wp-content/blogs.dir/219/files/sites/219/2023/03/Senator-Sokola.png"
+    "district": "23",
+    "bioUrl": "https://housedems.delaware.gov/members/house-district-23/",
+    "imageUrl": "https://housedems.delaware.gov/wp-content/blogs.dir/210/files/sites/210/2024/11/Redlawsk-710x710.jpg"
   },
   {
     "id": "ocd-person/0b53dd28-648e-4fe1-a05a-36a21ec12e63",
@@ -142,15 +151,6 @@
     "district": "18",
     "bioUrl": "https://legis.delaware.gov/AssemblyMember/150/Wilson",
     "imageUrl": "https://senategop.delaware.gov/wp-content/blogs.dir/216/files/sites/216/2022/10/Wilson_David_Member_Card-min-1.png"
-  },
-  {
-    "id": "ocd-person/7e631da1-ef0f-4c6f-ba17-e5ae2860dad6",
-    "name": "Debra Heffernan",
-    "chamber": "house",
-    "party": "D",
-    "district": "6",
-    "bioUrl": "https://legis.delaware.gov/AssemblyMember/150/Heffernan",
-    "imageUrl": "https://housedems.delaware.gov/wp-content/blogs.dir/210/files/sites/210/2023/02/Heffernan.jpg"
   },
   {
     "id": "ocd-person/5c5f5bf8-d155-4911-8e06-eb6cc664859e",
@@ -169,6 +169,15 @@
     "district": "24",
     "bioUrl": "https://legis.delaware.gov/AssemblyMember/150/Osienski",
     "imageUrl": "https://housedems.delaware.gov/wp-content/blogs.dir/210/files/sites/210/2023/02/Osienski.jpg"
+  },
+  {
+    "id": "ocd-person/63e5e87e-7b24-4f5e-a338-de1d87942dcd",
+    "name": "Emily Thompson",
+    "chamber": "senate",
+    "party": "R",
+    "district": "15",
+    "bioUrl": "https://senategop.delaware.gov/members/senate-district-15/",
+    "imageUrl": "https://senategop.delaware.gov/wp-content/blogs.dir/216/files/sites/216/2022/10/Thompson-Headshot-710x710.jpg"
   },
   {
     "id": "ocd-person/fb743246-9c86-45f5-95eb-34bc1e11bef1",
@@ -198,15 +207,6 @@
     "imageUrl": "https://housedems.delaware.gov/wp-content/blogs.dir/210/files/sites/210/2024/11/Untitled-design-5-710x710.png"
   },
   {
-    "id": "ocd-person/0cac3293-534b-4188-93e3-37ef6cd333ae",
-    "name": "Frank Cooke",
-    "chamber": "house",
-    "party": "D",
-    "district": "16",
-    "bioUrl": "https://legis.delaware.gov/AssemblyMember/150/Cooke",
-    "imageUrl": "https://housedems.delaware.gov/wp-content/blogs.dir/210/files/sites/210/2023/02/Cooke.jpg"
-  },
-  {
     "id": "ocd-person/7d5fb783-232d-4cc2-b7c7-fdbf4d06eb69",
     "name": "Gerald Hocker",
     "chamber": "senate",
@@ -216,6 +216,15 @@
     "imageUrl": "https://senategop.delaware.gov/wp-content/blogs.dir/216/files/sites/216/2022/10/Hocker_Gerald_Member_Card-min.png"
   },
   {
+    "id": "ocd-person/471ede24-bbe9-46dd-acf4-9e89cb3596c5",
+    "name": "Gregg Lindner",
+    "chamber": "house",
+    "party": "D",
+    "district": "4",
+    "bioUrl": "https://housedems.delaware.gov/members/house-district-4/",
+    "imageUrl": "https://static.wixstatic.com/media/34eb21_2131664d65664bc7ae4703c91007734c~mv2.jpg/v1/fill/w_584,h_476,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/34eb21_2131664d65664bc7ae4703c91007734c~mv2.jpg"
+  },
+  {
     "id": "ocd-person/7188a518-8d78-42e8-b618-ee38a10d20a4",
     "name": "Jack Walsh",
     "chamber": "senate",
@@ -223,15 +232,6 @@
     "district": "9",
     "bioUrl": "https://legis.delaware.gov/AssemblyMember/150/Walsh",
     "imageUrl": "https://senatedems.delaware.gov/wp-content/blogs.dir/219/files/sites/219/2023/03/Senator-Walsh.png"
-  },
-  {
-    "id": "ocd-person/aa0846e8-7d8d-46ed-b4c9-54c9c2243d16",
-    "name": "Jeff Hilovsky",
-    "chamber": "house",
-    "party": "R",
-    "district": "4",
-    "bioUrl": "https://legis.delaware.gov/AssemblyMember/152/Hilovsky",
-    "imageUrl": "https://housegop.delaware.gov/wp-content/blogs.dir/207/files/sites/207/2022/12/JeffHilovsky2023-square-710x710.jpg"
   },
   {
     "id": "ocd-person/ef94fe15-3a43-405c-8ec6-d446784dfb32",
@@ -252,13 +252,13 @@
     "imageUrl": "https://housegop.delaware.gov/wp-content/blogs.dir/207/files/sites/207/2022/08/Vanderwende_Jesse_Member_Card.jpg"
   },
   {
-    "id": "ocd-person/d020ca16-1926-4279-adc8-c0a6cddeac6e",
-    "name": "Josue Ortega",
+    "id": "ocd-person/ae913229-aa7b-4f45-b65a-3f03a9f2e0ef",
+    "name": "John Atkins",
     "chamber": "house",
-    "party": "D",
-    "district": "3",
-    "bioUrl": "https://housedems.delaware.gov/members/house-district-3/",
-    "imageUrl": "https://housedems.delaware.gov/wp-content/blogs.dir/210/files/sites/210/2024/11/474480597_4306272319612855_6829813080207680412_n-710x710.jpg"
+    "party": "R",
+    "district": "41",
+    "bioUrl": "https://legis.delaware.gov/legislature.nsf/52087754ec8b9261852569c10055df42/ad145ba757d8635185256e2900584dec?OpenDocument&TableRow=1.5.5",
+    "imageUrl": "https://housegop.delaware.gov/wp-content/blogs.dir/207/files/sites/207/2022/08/John-Atkins-Nov-2026-member-page.jpg"
   },
   {
     "id": "ocd-person/5b43a977-2fe9-49e8-b3de-6873eab0692c",
@@ -286,15 +286,6 @@
     "district": "32",
     "bioUrl": "https://legis.delaware.gov/AssemblyMember/152/Harris",
     "imageUrl": "https://housedems.delaware.gov/wp-content/blogs.dir/210/files/sites/210/2023/02/Harris.jpg"
-  },
-  {
-    "id": "ocd-person/d1020a85-27a1-4458-9ae2-90b09367be2c",
-    "name": "Kevin Hensley",
-    "chamber": "house",
-    "party": "R",
-    "district": "9",
-    "bioUrl": "https://legis.delaware.gov/AssemblyMember/150/Hensley",
-    "imageUrl": "https://housegop.delaware.gov/wp-content/blogs.dir/207/files/sites/207/2022/08/hensley-headshot-cropped-jan-231.jpeg"
   },
   {
     "id": "ocd-person/80dfa709-d199-4950-a067-2dafc40241b9",
@@ -342,15 +333,6 @@
     "imageUrl": "https://senatedems.delaware.gov/wp-content/blogs.dir/219/files/sites/219/2023/03/Senator-Sturgeon.png"
   },
   {
-    "id": "ocd-person/85f716aa-751a-4258-a68b-f6ed94b2daa0",
-    "name": "Lyndon Yearick",
-    "chamber": "house",
-    "party": "R",
-    "district": "34",
-    "bioUrl": "https://legis.delaware.gov/AssemblyMember/150/Yearick",
-    "imageUrl": "https://housegop.delaware.gov/wp-content/blogs.dir/207/files/sites/207/2022/08/Lyndon_D_Yearick_710x710-710x710.png"
-  },
-  {
     "id": "ocd-person/6c816294-3378-48c1-b2fd-bb5cd57a9deb",
     "name": "Madinah Wilson-Anton",
     "chamber": "house",
@@ -362,9 +344,9 @@
   {
     "id": "ocd-person/1f51da39-f7e2-4489-9307-f2121e9e8adf",
     "name": "Mara Gorman",
-    "chamber": "house",
+    "chamber": "senate",
     "party": "D",
-    "district": "23",
+    "district": "8",
     "bioUrl": "https://legis.delaware.gov/AssemblyMember/153/Gorman",
     "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/MaraGorman2024.jpeg"
   },
@@ -396,6 +378,15 @@
     "imageUrl": "https://housedems.delaware.gov/wp-content/blogs.dir/210/files/sites/210/2023/02/Minor-Brown.jpg"
   },
   {
+    "id": "ocd-person/ed866f1e-a0b6-4d1f-bba7-faf86dd3586a",
+    "name": "Michelle Booker",
+    "chamber": "house",
+    "party": "D",
+    "district": "2",
+    "bioUrl": "https://housedems.delaware.gov/members/house-district-2/",
+    "imageUrl": "https://housedems.delaware.gov/wp-content/blogs.dir/210/files/sites/210/2022/09/Michelle-660x710.jpg"
+  },
+  {
     "id": "ocd-person/c9f1393e-01c8-4597-a6e5-6d43330264dc",
     "name": "Mike Smith",
     "chamber": "house",
@@ -403,6 +394,15 @@
     "district": "22",
     "bioUrl": "https://legis.delaware.gov/AssemblyMember/150/MichaelSmith",
     "imageUrl": "https://housegop.delaware.gov/wp-content/blogs.dir/207/files/sites/207/2022/08/RepSmith-headshot-jan-25-resized.jpg"
+  },
+  {
+    "id": "ocd-person/47810267-e9ae-430f-be2c-169cb9465b40",
+    "name": "Morgan Hudson",
+    "chamber": "house",
+    "party": "R",
+    "district": "33",
+    "bioUrl": "https://housegop.delaware.gov/members/house-district-33/",
+    "imageUrl": "https://housegop.delaware.gov/wp-content/blogs.dir/207/files/sites/207/2022/08/Morgan-Hudson-member-page.jpg"
   },
   {
     "id": "ocd-person/5e54d79a-5ba8-4966-93aa-2e05788a3ddc",
@@ -423,6 +423,24 @@
     "imageUrl": "https://housedems.delaware.gov/wp-content/blogs.dir/210/files/sites/210/2023/02/Chukwuocha.jpg"
   },
   {
+    "id": "ocd-person/d50be197-6fdd-4a74-81ed-8aa630e88c5d",
+    "name": "Pamela Salaam",
+    "chamber": "house",
+    "party": "D",
+    "district": "16",
+    "bioUrl": "https://housedems.delaware.gov/members/house-district-16/",
+    "imageUrl": "https://housedems.delaware.gov/wp-content/blogs.dir/210/files/sites/210/2022/09/Pam-710x710.jpg"
+  },
+  {
+    "id": "ocd-person/70f30eba-0fa5-4904-afe8-8bfacd51c7f2",
+    "name": "Rae Krantz",
+    "chamber": "house",
+    "party": "D",
+    "district": "6",
+    "bioUrl": "https://housedems.delaware.gov/members/house-district-6/",
+    "imageUrl": "https://housedems.delaware.gov/wp-content/blogs.dir/210/files/sites/210/2026/11/Krantz-e1793807537989-710x710.jpg"
+  },
+  {
     "id": "ocd-person/6a8995a4-deab-416f-89ce-987c8c6557aa",
     "name": "Rae Moore",
     "chamber": "house",
@@ -430,33 +448,6 @@
     "district": "8",
     "bioUrl": "https://legis.delaware.gov/AssemblyMember/151/SMoore",
     "imageUrl": "https://housedems.delaware.gov/wp-content/blogs.dir/210/files/sites/210/2022/09/Moore_Sheraea_Member_Card-min-710x710.png"
-  },
-  {
-    "id": "ocd-person/e841e17b-6ea1-4401-b3d3-9b99237b6366",
-    "name": "Ray Seigfried",
-    "chamber": "senate",
-    "party": "D",
-    "district": "5",
-    "bioUrl": "https://senatedems.delaware.gov/members/senate-district-5/",
-    "imageUrl": "https://senatedems.delaware.gov/wp-content/blogs.dir/219/files/sites/219/2022/09/8344182d-3f96-487f-aee1-554e065f16c4-533x710.jpg"
-  },
-  {
-    "id": "ocd-person/26490cf5-c29c-485e-bdc5-1e340a4c10f6",
-    "name": "Rich Collins",
-    "chamber": "house",
-    "party": "R",
-    "district": "41",
-    "bioUrl": "https://legis.delaware.gov/AssemblyMember/150/Collins",
-    "imageUrl": "https://housegop.delaware.gov/wp-content/blogs.dir/207/files/sites/207/2022/08/Rich_Collins_Member_Card_710x710.png"
-  },
-  {
-    "id": "ocd-person/5cd844e2-9346-40d9-a804-7531aa49ccd4",
-    "name": "Ron Gray",
-    "chamber": "house",
-    "party": "R",
-    "district": "38",
-    "bioUrl": "https://legis.delaware.gov/AssemblyMember/150/Gray",
-    "imageUrl": "https://housegop.delaware.gov/wp-content/blogs.dir/207/files/sites/207/2022/08/Ron_Gray_Member_Card.jpg"
   },
   {
     "id": "ocd-person/d96a4018-ca3f-40a6-a12c-cc38d757e9f0",
@@ -486,6 +477,15 @@
     "imageUrl": "https://housegop.delaware.gov/wp-content/blogs.dir/207/files/sites/207/2023/02/morris-headshot-compressed-jan-23.jpeg"
   },
   {
+    "id": "ocd-person/39b56c1b-fc31-49a8-89e3-e7d8c5c59e98",
+    "name": "Shay Frisby",
+    "chamber": "senate",
+    "party": "D",
+    "district": "5",
+    "bioUrl": "https://senatedems.delaware.gov/members/senate-district-5/",
+    "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Shay-arms-folded_20260829_040935_53133_1.jpg"
+  },
+  {
     "id": "ocd-person/0a452e37-d7e7-403d-97ff-740c1d257eda",
     "name": "Sophie Phillips",
     "chamber": "house",
@@ -502,15 +502,6 @@
     "district": "7",
     "bioUrl": "https://legis.delaware.gov/AssemblyMember/151/Mantzavinos",
     "imageUrl": "https://senatedems.delaware.gov/wp-content/blogs.dir/219/files/sites/219/2023/03/Senator-Mantzavinos.png"
-  },
-  {
-    "id": "ocd-person/3ad8467d-5ec5-4626-aab5-11e42b62ad60",
-    "name": "Stephanie Bolden",
-    "chamber": "house",
-    "party": "D",
-    "district": "2",
-    "bioUrl": "https://legis.delaware.gov/AssemblyMember/150/Bolden",
-    "imageUrl": "https://housedems.delaware.gov/wp-content/blogs.dir/210/files/sites/210/2023/02/Bolden.jpg"
   },
   {
     "id": "ocd-person/24e001be-be7a-4110-8488-2e385315ff5b",
@@ -537,7 +528,7 @@
     "party": "D",
     "district": "3",
     "bioUrl": "https://legis.delaware.gov/AssemblyMember/150/Lockman",
-    "imageUrl": "https://senatedems.delaware.gov/wp-content/blogs.dir/219/files/sites/219/2023/03/Senator-Lockman.png"
+    "imageUrl": "https://senatedems.delaware.gov/wp-content/blogs.dir/219/files/sites/219/2022/09/lockman-headshot-640x710.jpg"
   },
   {
     "id": "ocd-person/89be0266-5ecf-40ac-9f5c-3dba2ce79a0d",
@@ -547,6 +538,15 @@
     "district": "17",
     "bioUrl": "https://legis.delaware.gov/AssemblyMember/150/Paradee",
     "imageUrl": "https://senatedems.delaware.gov/wp-content/blogs.dir/219/files/sites/219/2023/03/Senator-Paradee.png"
+  },
+  {
+    "id": "ocd-person/7c4ac7e1-3907-4829-9692-8d24f38c89b3",
+    "name": "Tye Grier",
+    "chamber": "house",
+    "party": "D",
+    "district": "28",
+    "bioUrl": "https://housedems.delaware.gov/members/house-district-28/",
+    "imageUrl": "https://housedems.delaware.gov/wp-content/blogs.dir/210/files/sites/210/2022/10/Copy-of-Grier-2_20260823_174127_52557_1.jpg"
   },
   {
     "id": "ocd-person/312de86b-37d6-4ffe-a47c-63163e4177c0",

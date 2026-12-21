@@ -11,9 +11,9 @@
   {
     "id": "ocd-person/3e0a00e8-0ec8-418d-a2e3-a7eef0a5d186",
     "name": "Al Paolillo",
-    "chamber": "house",
+    "chamber": "senate",
     "party": "D",
-    "district": "97",
+    "district": "11",
     "bioUrl": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27097%27&dist_name=Paolillo,%20Alphonse",
     "imageUrl": "http://www2.housedems.ct.gov/Paolillo/images/Paolillo_HS.jpg"
   },
@@ -587,9 +587,9 @@
   {
     "id": "ocd-person/cab156d4-4d6c-4c5f-ae17-c380f063d2b0",
     "name": "Jack Fazzino",
-    "chamber": "house",
+    "chamber": "senate",
     "party": "D",
-    "district": "83",
+    "district": "13",
     "bioUrl": "ftp://ftp.cga.ct.gov/pub/data/LegislatorDatabase.csv",
     "imageUrl": "https://www.cga.ct.gov/legpics/083.png"
   },
@@ -1172,9 +1172,9 @@
   {
     "id": "ocd-person/298d6d03-248e-44c2-be42-269bc417745c",
     "name": "Maryam Khan",
-    "chamber": "house",
+    "chamber": "senate",
     "party": "D",
-    "district": "5",
+    "district": "2",
     "bioUrl": "https://www.cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27005%27&dist_name=005%20-%Khan,%Maryam",
     "imageUrl": "http://www2.housedems.ct.gov/Khan/images/Khan_HS.jpg"
   },

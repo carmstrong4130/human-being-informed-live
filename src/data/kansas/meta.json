@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-09T18:52:19.624Z",
+  "lastUpdated": "2026-12-21T17:57:09.991Z",
   "session": {
     "id": null,
     "label": "",
@@ -8,7 +8,7 @@
     "next": null
   },
   "counts": {
-    "legislators": 165,
+    "legislators": 164,
     "committees": 77,
     "bills": 0,
     "voteEvents": 0
@@ -17,5 +17,5 @@
     "name": "Kansas State Legislature",
     "url": "https://www.kslegislature.org"
   },
-  "lastUpdatedRoster": "2026-11-09T18:52:19.624Z"
+  "lastUpdatedRoster": "2026-12-21T17:57:09.991Z"
 }

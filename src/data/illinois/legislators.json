@@ -784,7 +784,7 @@
   },
   {
     "id": "ocd-person/3b2af944-b2b7-4b13-87db-1c8cdd45de3c",
-    "name": "Kimberly Du Buclet",
+    "name": "Kimberly du Buclet",
     "chamber": "house",
     "party": "D",
     "district": "5",
@@ -1136,9 +1136,9 @@
   {
     "id": "ocd-person/3115335b-b84e-49e5-b0ed-8ee2ab139784",
     "name": "Nabeela Syed",
-    "chamber": "house",
+    "chamber": "senate",
     "party": "D",
-    "district": "51",
+    "district": "26",
     "bioUrl": "https://ilga.gov/house/Rep.asp?GA=103&MemberID=3232",
     "imageUrl": "https://cdn.ilga.gov/assets/img/members/{1B81D1C2-BEE3-408C-B52D-8B269BC5DA24}.jpg"
   },

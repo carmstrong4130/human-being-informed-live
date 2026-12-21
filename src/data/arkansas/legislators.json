@@ -360,6 +360,15 @@
     "imageUrl": "https://www.arkleg.state.ar.us/Content/photos/2023/House/567_sm.jpg"
   },
   {
+    "id": "ocd-person/561b24d2-9dbc-4d50-a453-84e9e67ebcfd",
+    "name": "Harrell Wilson",
+    "chamber": "senate",
+    "party": "R",
+    "district": "1",
+    "bioUrl": "https://www.arkleg.state.ar.us/Legislators/Detail?member=Wilson",
+    "imageUrl": "https://img.legistorm.com/people/995/220995.jpg?rand=116532"
+  },
+  {
     "id": "ocd-person/8f4c182b-d257-45b7-8c34-c4c1f12bb4f6",
     "name": "Hope Duke",
     "chamber": "house",
@@ -619,6 +628,15 @@
     "district": "89",
     "bioUrl": "https://arkleg.state.ar.us/Legislators/Detail?member=Gonzales",
     "imageUrl": "https://www.arkleg.state.ar.us/Content/photos/2023/House/481_sm.jpg"
+  },
+  {
+    "id": "ocd-person/0cdbaecb-9f7c-49ce-b9f2-c7e76e6c7da2",
+    "name": "Kara Armas",
+    "chamber": "house",
+    "party": "R",
+    "district": "8",
+    "bioUrl": "https://arkleg.state.ar.us/Legislators/Detail?member=K.+Armas",
+    "imageUrl": "https://arkansasadvocate.com/wp-content/uploads/2026/09/Kara-Armas-200x300.jpg"
   },
   {
     "id": "ocd-person/dfbad34c-8e78-4a93-9029-9e50cb0ccb51",

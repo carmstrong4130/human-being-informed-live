@@ -200,9 +200,9 @@
   {
     "id": "ocd-person/c8c1a9c5-c7c2-4894-8829-fc83251bcaf2",
     "name": "Emily Sirota",
-    "chamber": "house",
+    "chamber": "senate",
     "party": "D",
-    "district": "9",
+    "district": "32",
     "bioUrl": "https://leg.colorado.gov/legislators/emily-sirota",
     "imageUrl": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBeTVUQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--14b86aa8d8dc84d49199d71d5ad732b0abe8eb38/Sirota,%20Emily.jpg"
   },
@@ -668,9 +668,9 @@
   {
     "id": "ocd-person/d8b6809c-61d9-4ea3-b21b-c846051468c2",
     "name": "Monica Duran",
-    "chamber": "house",
+    "chamber": "senate",
     "party": "D",
-    "district": "23",
+    "district": "22",
     "bioUrl": "https://leg.colorado.gov/legislators/monica-duran",
     "imageUrl": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBeDVUQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--807d51d68890b754bbaed0298372904fcf4a75d5/Duran,%20Monica.jpg"
   },
@@ -803,9 +803,9 @@
   {
     "id": "ocd-person/b44045eb-e2fb-4723-9e91-d68fb55c0bf7",
     "name": "Sheila Lieder",
-    "chamber": "house",
+    "chamber": "senate",
     "party": "D",
-    "district": "28",
+    "district": "20",
     "bioUrl": "https://leg.colorado.gov/legislators/sheila-lieder",
     "imageUrl": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBeE5UQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--bbb6f4456c06c54b1c8fffade0441c9a63ccf12e/Lieder,%20Sheila.jpg"
   },

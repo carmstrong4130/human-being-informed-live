@@ -54,6 +54,15 @@
     "imageUrl": "https://dccouncil.gov/wp-content/uploads/2017/03/silverman2-75x75-c-default.jpg"
   },
   {
+    "id": "ocd-person/33889f5b-498d-491d-a330-a55c19cb1ac2",
+    "name": "Jamal Holtz",
+    "chamber": "legislature",
+    "party": "D",
+    "district": "At-Large",
+    "bioUrl": "https://dccouncil.gov/council/at-large-councilmember-jamal-holt/",
+    "imageUrl": "https://img.legistorm.com/people/153/221153.jpg?rand=3370"
+  },
+  {
     "id": "ocd-person/4fc6d65b-d6d2-46d7-bdea-48b5458576ab",
     "name": "Janeese Lewis George",
     "chamber": "legislature",
@@ -79,15 +88,6 @@
     "district": "Chairman",
     "bioUrl": "https://dccouncil.gov/council/phil-mendelson/",
     "imageUrl": "https://dccouncil.gov/wp-content/uploads/2017/03/Photo-107-002-110x110-c-default.jpg"
-  },
-  {
-    "id": "ocd-person/07b9c384-a232-40d5-b445-61db9e4bb65b",
-    "name": "Robert White",
-    "chamber": "legislature",
-    "party": "D",
-    "district": "At-Large",
-    "bioUrl": "https://dccouncil.gov/council/councilmember-robert-c-white-jr/",
-    "imageUrl": "https://dccouncil.gov/wp-content/uploads/2017/06/CM-Robert-White-Headshot_Photo-credit-Sebastian-Vizcarra-scaled-75x75-c-default.jpg"
   },
   {
     "id": "ocd-person/8c48b12b-59a2-41bb-96c5-fc3b367637aa",

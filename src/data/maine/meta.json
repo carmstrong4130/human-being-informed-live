@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-23T20:17:30.047Z",
+  "lastUpdated": "2026-12-21T17:57:09.991Z",
   "session": {
     "id": null,
     "label": "",
@@ -8,7 +8,7 @@
     "next": null
   },
   "counts": {
-    "legislators": 188,
+    "legislators": 190,
     "committees": 33,
     "bills": 0,
     "voteEvents": 0
@@ -17,5 +17,5 @@
     "name": "Maine Legislature",
     "url": "https://legislature.maine.gov"
   },
-  "lastUpdatedRoster": "2026-11-23T20:17:30.047Z"
+  "lastUpdatedRoster": "2026-12-21T17:57:09.991Z"
 }

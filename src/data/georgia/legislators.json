@@ -729,15 +729,6 @@
     "imageUrl": "https://www.legis.ga.gov/api/images/default-source/portraits/ginn-frank-751.jpg"
   },
   {
-    "id": "ocd-person/a0bfdc0d-4110-4cd2-b83c-834bba4300f5",
-    "name": "Freddie Sims",
-    "chamber": "senate",
-    "party": "D",
-    "district": "12",
-    "bioUrl": "https://www.legis.ga.gov/members/senate",
-    "imageUrl": "https://www.legis.ga.gov/api/images/default-source/portraits/sims-freddie-209.jpg"
-  },
-  {
     "id": "ocd-person/dc99efc3-076b-4d00-b4b0-66a0507a4057",
     "name": "Gabe Okoye",
     "chamber": "house",
@@ -1703,18 +1694,18 @@
   {
     "id": "ocd-person/d291834f-70cd-48b5-b7db-b05d23d74a4c",
     "name": "Ruwa Romman",
-    "chamber": "house",
+    "chamber": "senate",
     "party": "D",
-    "district": "97",
+    "district": "7",
     "bioUrl": "https://www.legis.ga.gov/members/house",
     "imageUrl": "https://www.legis.ga.gov/api/images/default-source/portraits/romman-ruwa-5039.jpg"
   },
   {
     "id": "ocd-person/2a66b922-b812-4c45-9786-478187cd5e33",
     "name": "Saira Draper",
-    "chamber": "house",
+    "chamber": "senate",
     "party": "D",
-    "district": "90",
+    "district": "44",
     "bioUrl": "https://www.legis.ga.gov/members/house",
     "imageUrl": "https://www.legis.ga.gov/api/images/default-source/portraits/draper-saira-5038.jpg"
   },
@@ -1991,9 +1982,9 @@
   {
     "id": "ocd-person/9fe70ed7-31a0-4732-92b1-54d2a79a4654",
     "name": "Teddy Reese",
-    "chamber": "house",
+    "chamber": "senate",
     "party": "D",
-    "district": "140",
+    "district": "15",
     "bioUrl": "https://www.legis.ga.gov/members/house",
     "imageUrl": "https://www.legis.ga.gov/api/images/default-source/portraits/reese-tremaine-teddy-5050.jpg"
   },
@@ -2108,9 +2099,9 @@
   {
     "id": "ocd-person/97a002db-6151-4fdf-9bce-013a6344764f",
     "name": "Will Wade",
-    "chamber": "house",
+    "chamber": "senate",
     "party": "R",
-    "district": "9",
+    "district": "51",
     "bioUrl": "https://www.legis.ga.gov/members/house",
     "imageUrl": "https://www.legis.ga.gov/api/images/default-source/portraits/wade-will-4988.jpg"
   },

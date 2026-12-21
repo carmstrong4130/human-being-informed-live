@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T05:16:01.602Z",
+  "lastUpdated": "2026-12-21T17:57:09.991Z",
   "session": {
     "id": null,
     "label": "",
@@ -8,7 +8,7 @@
     "next": null
   },
   "counts": {
-    "legislators": 132,
+    "legislators": 134,
     "committees": 41,
     "bills": 0,
     "voteEvents": 0
@@ -17,5 +17,5 @@
     "name": "Arkansas General Assembly",
     "url": "https://www.arkleg.state.ar.us"
   },
-  "lastUpdatedRoster": "2026-12-15T05:16:01.602Z"
+  "lastUpdatedRoster": "2026-12-21T17:57:09.991Z"
 }

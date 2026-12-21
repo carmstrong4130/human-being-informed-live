@@ -524,9 +524,9 @@
   {
     "id": "ocd-person/a3f4c05a-b51a-4b8f-bc5d-d4cb82d74164",
     "name": "Erika Uyterhoeven",
-    "chamber": "house",
+    "chamber": "senate",
     "party": "D",
-    "district": "27th Middlesex",
+    "district": "Second Middlesex",
     "bioUrl": "https://malegislature.gov/Legislators/Profile/E_U1",
     "imageUrl": "https://malegislature.gov/Legislators/Profile/170/E_U1.jpg"
   },
@@ -938,9 +938,9 @@
   {
     "id": "ocd-person/7d66e1ca-1fb3-4194-bb18-f9924c528df2",
     "name": "Kate Lipper-Garabedian",
-    "chamber": "house",
+    "chamber": "senate",
     "party": "D",
-    "district": "32nd Middlesex",
+    "district": "Fifth Middlesex",
     "bioUrl": "https://malegislature.gov/Legislators/Profile/KLG1",
     "imageUrl": "https://malegislature.gov/Legislators/Profile/170/KLG1.jpg"
   },

@@ -1,30 +1,12 @@
 [
   {
-    "id": "ocd-person/906cd606-c6ff-41e5-87a6-e038b711fa61",
-    "name": "Aaron Dana",
+    "id": "ocd-person/9ecc7aad-ece2-4f36-b7d6-f070e4ba2900",
+    "name": "Abigail Geer",
     "chamber": "house",
-    "party": "I",
-    "district": "Passamaquoddy Tribe",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1507",
-    "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/27852f04-e612-46a5-9727-1bbd1d5e48e0_DANA.jpg"
-  },
-  {
-    "id": "ocd-person/b6cdaab7-6aec-4c65-a239-e18c6e839fbc",
-    "name": "Abden Simmons",
-    "chamber": "house",
-    "party": "R",
-    "district": "45",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/144",
-    "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/75e9b804-f745-4f44-9817-146eb1a8c378_simmas[1].jpg"
-  },
-  {
-    "id": "ocd-person/513edd6e-0d85-4ad6-8852-577cd5c0ee02",
-    "name": "Abigail Griffin",
-    "chamber": "house",
-    "party": "R",
-    "district": "34",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1369",
-    "imageUrl": null
+    "party": "D",
+    "district": "86",
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/3164",
+    "imageUrl": "https://img.legistorm.com/people/001/222001.jpg?rand=10981"
   },
   {
     "id": "ocd-person/dff0e200-fd8c-4ada-ac3d-e014a529dd59",
@@ -36,21 +18,30 @@
     "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/cc770c67-4f1f-4e24-a168-4a359d33b108_ALEE.jpg"
   },
   {
+    "id": "ocd-person/97677b17-3551-4952-826e-ad4f0ae6c3fb",
+    "name": "Adrienne Paul",
+    "chamber": "house",
+    "party": "R",
+    "district": "85",
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/3163",
+    "imageUrl": "https://img.legistorm.com/people/472/220472.jpg?rand=12257"
+  },
+  {
+    "id": "ocd-person/d068acad-4cc0-4d67-8b09-d1506aaba23d",
+    "name": "Alex Orestis",
+    "chamber": "house",
+    "party": "D",
+    "district": "150",
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/3192",
+    "imageUrl": "https://img.legistorm.com/people/470/220470.jpg?rand=9752"
+  },
+  {
     "id": "ocd-person/4bc2b129-52c1-4dfd-99af-dd38f620183a",
     "name": "Alicia Collins",
     "chamber": "house",
     "party": "R",
     "district": "61",
     "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3119",
-    "imageUrl": null
-  },
-  {
-    "id": "ocd-person/82b51bea-5f96-46d6-bbcf-4d973f701b27",
-    "name": "Allison Hepler",
-    "chamber": "house",
-    "party": "D",
-    "district": "49",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1353",
     "imageUrl": null
   },
   {
@@ -63,6 +54,15 @@
     "imageUrl": null
   },
   {
+    "id": "ocd-person/b16f8618-273e-44e6-b67c-d08f360a677b",
+    "name": "Amanda Heath",
+    "chamber": "senate",
+    "party": "D",
+    "district": "15",
+    "bioUrl": "https://legislature.maine.gov/district15",
+    "imageUrl": "https://img.legistorm.com/people/320/221320.jpg?rand=103198"
+  },
+  {
     "id": "ocd-person/8f61f208-cf99-489a-aa36-847438b0ed60",
     "name": "Ambureen Rana",
     "chamber": "house",
@@ -70,15 +70,6 @@
     "district": "21",
     "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1464",
     "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/1f89f046-4256-4341-9236-68c67e6efd77_ARANA.jpg"
-  },
-  {
-    "id": "ocd-person/20082672-8aa7-4d49-bad7-fe5a92d1720d",
-    "name": "Amy Arata",
-    "chamber": "house",
-    "party": "R",
-    "district": "104",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1356",
-    "imageUrl": null
   },
   {
     "id": "ocd-person/d9825f86-280b-4b70-9a6e-2bb7f02e239a",
@@ -92,28 +83,37 @@
   {
     "id": "ocd-person/42c79801-802e-4f3d-8917-f3f956766e50",
     "name": "Amy Roeder",
-    "chamber": "house",
+    "chamber": "senate",
     "party": "D",
-    "district": "23",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1437",
+    "district": "9",
+    "bioUrl": "https://legislature.maine.gov/district9",
     "imageUrl": null
   },
   {
-    "id": "ocd-person/8646c09c-1d84-4065-bcf2-8be6a8baf494",
-    "name": "Ann Fredericks",
+    "id": "ocd-person/a67484fc-fc88-4eb3-9641-5d5f4fcaf409",
+    "name": "Andrew Zarro",
+    "chamber": "house",
+    "party": "D",
+    "district": "115",
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/3177",
+    "imageUrl": "https://img.legistorm.com/people/406/220406.jpg?rand=10258"
+  },
+  {
+    "id": "ocd-person/71066be6-ac96-41be-9668-1d549cbd1047",
+    "name": "Andy Torbett",
     "chamber": "house",
     "party": "R",
-    "district": "143",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1468",
-    "imageUrl": null
+    "district": "31",
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/3147",
+    "imageUrl": "https://img.legistorm.com/people/462/220462.jpg?rand=10001"
   },
   {
     "id": "ocd-person/187c138c-d84d-4813-884e-553b8a9354f1",
     "name": "Ann Matlack",
-    "chamber": "house",
+    "chamber": "senate",
     "party": "D",
-    "district": "43",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1364",
+    "district": "12",
+    "bioUrl": "https://legislature.maine.gov/District12",
     "imageUrl": null
   },
   {
@@ -126,15 +126,6 @@
     "imageUrl": "https://legislature.maine.gov/uploads/visual_edit/carney-web-1-1024x854.jpg"
   },
   {
-    "id": "ocd-person/56960ccd-b154-42ae-9fb3-c323e07c23b1",
-    "name": "Anne-Marie Mastraccio",
-    "chamber": "house",
-    "party": "D",
-    "district": "142",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/111",
-    "imageUrl": null
-  },
-  {
     "id": "ocd-person/2f7e7649-5c68-4f8f-8c9a-7993b66d383a",
     "name": "Annie Graham",
     "chamber": "house",
@@ -144,13 +135,22 @@
     "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/3c31dd8d-1de9-4bf3-b506-b7c45790974f_AGRAHAM.jpg"
   },
   {
-    "id": "ocd-person/7777fc5c-d508-4332-aac4-ec4799cf1721",
-    "name": "Art Bell",
+    "id": "ocd-person/aaa15674-a77c-464a-afe5-070453429c98",
+    "name": "Anthony Bouchard",
+    "chamber": "house",
+    "party": "I",
+    "district": "Mi'kmaq Nation",
+    "bioUrl": "https://www.legislature.maine.gov/house/MemberProfiles/Details/3194",
+    "imageUrl": "https://img.legistorm.com/people/749/222749.jpg?rand=9365"
+  },
+  {
+    "id": "ocd-person/df585c55-ffa1-402e-a9ab-0ea2647b9c4c",
+    "name": "April Fournier",
     "chamber": "house",
     "party": "D",
-    "district": "103",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1419",
-    "imageUrl": null
+    "district": "114",
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/3176",
+    "imageUrl": "https://img.legistorm.com/people/598/220598.jpg?rand=10809"
   },
   {
     "id": "ocd-person/28891c40-a850-4e37-a339-4f60976ab515",
@@ -162,13 +162,22 @@
     "imageUrl": "https://legislature.maine.gov/house/Repository/MemberProfiles/a95e40c7-2d4d-43b4-9294-4c29dced0cc4_Mingo-2024.jpg"
   },
   {
-    "id": "ocd-person/72cc3b25-8e1e-4095-93be-216ee191572c",
-    "name": "Barbara Bagshaw",
+    "id": "ocd-person/7d7f8943-3838-4a5e-87f9-cb5cfc894c10",
+    "name": "Austin Theriault",
     "chamber": "house",
     "party": "R",
-    "district": "106",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1473",
-    "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/d2a8373a-d1e8-4e25-936a-4fbcd3ac4087_BBAGSHAW.jpg"
+    "district": "1",
+    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1453",
+    "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/d5c9b049-28da-4f9a-8248-aa4d7e022268_THERIAULT.jpg"
+  },
+  {
+    "id": "ocd-person/a5544432-9b04-4ef6-877f-d8012169543c",
+    "name": "Ayn Hanselmann",
+    "chamber": "house",
+    "party": "D",
+    "district": "142",
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/3187",
+    "imageUrl": "https://img.legistorm.com/people/634/220634.jpg?rand=10982"
   },
   {
     "id": "ocd-person/f52b3788-349b-4b6c-84a3-72d02a953616",
@@ -180,6 +189,15 @@
     "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/04372b02-d30f-4b91-a71e-0d7e188b385f_HYMES.jpg"
   },
   {
+    "id": "ocd-person/7f7b453a-e7b5-4f7f-ba4f-4c879ed69cdc",
+    "name": "Beth Bosworth",
+    "chamber": "senate",
+    "party": "D",
+    "district": "18",
+    "bioUrl": "https://legislature.maine.gov/district18",
+    "imageUrl": "https://img.legistorm.com/people/277/221277.jpg?rand=122721"
+  },
+  {
     "id": "ocd-person/44cd2c44-aa58-4129-bc5f-eefc64bf836f",
     "name": "Bill Bridgeo",
     "chamber": "house",
@@ -189,49 +207,31 @@
     "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/3f618227-f773-43c5-9a0e-d081871faa0e_WBRIDGEO.jpg"
   },
   {
-    "id": "ocd-person/30ae681d-e01b-4305-9c6e-60df2e62b49b",
-    "name": "Bill Pluecker",
-    "chamber": "house",
-    "party": "I",
-    "district": "44",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1383",
-    "imageUrl": null
-  },
-  {
     "id": "ocd-person/43c2650b-6248-46f9-a553-8c2bd0bab294",
     "name": "Billy Bob Faulkingham",
-    "chamber": "house",
+    "chamber": "senate",
     "party": "R",
-    "district": "12",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1379",
+    "district": "6",
+    "bioUrl": "https://legislature.maine.gov/district6",
     "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/b1dc14b4-920f-4f14-99c9-bce559bceb76_FaulkinghamNEW.jpg"
   },
   {
-    "id": "ocd-person/8292a538-3cda-492f-8686-da248f432df3",
-    "name": "Bob Foley",
+    "id": "ocd-person/1ab50539-b4c8-4cbe-872b-3969693d5c39",
+    "name": "Bob Kelly",
     "chamber": "house",
-    "party": "R",
-    "district": "145",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/64",
-    "imageUrl": null
+    "party": "D",
+    "district": "131",
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/3182",
+    "imageUrl": "https://img.legistorm.com/people/570/220570.jpg?rand=12129"
   },
   {
-    "id": "ocd-person/32f4600c-1bc1-4758-8d94-69878c863e00",
-    "name": "Bob Nutting",
+    "id": "ocd-person/29b9c661-f32a-4d79-98c9-1a1573eb1911",
+    "name": "Bradley Youngs",
     "chamber": "house",
-    "party": "R",
-    "district": "66",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/218",
-    "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/10857e45-bb21-4dfb-92af-ab7059898dbe_nuttrw.jpg"
-  },
-  {
-    "id": "ocd-person/72193c8f-2b94-4e56-bff4-482bde6037eb",
-    "name": "Brad Farrin",
-    "chamber": "senate",
-    "party": "R",
-    "district": "3",
-    "bioUrl": "https://legislature.maine.gov/District3",
-    "imageUrl": "https://legislature.maine.gov/uploads/visual_edit/farrin-bradlee-1.jpg"
+    "party": "D",
+    "district": "106",
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/3172",
+    "imageUrl": "https://img.legistorm.com/people/459/220459.jpg?rand=10052"
   },
   {
     "id": "ocd-person/81ab0331-83cd-4551-bf74-b732623c86b8",
@@ -241,24 +241,6 @@
     "district": "Houlton Band of Maliseet Indians",
     "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3140",
     "imageUrl": "https://legislature.maine.gov/house/Repository/MemberProfiles/909de2c4-7928-4af4-8767-3f32cbb0fab6_Reynolds-R-2025.jpg"
-  },
-  {
-    "id": "ocd-person/0b3965de-8fe2-42b4-bc21-115d6b2b470f",
-    "name": "Bruce Bickford",
-    "chamber": "senate",
-    "party": "R",
-    "district": "20",
-    "bioUrl": "https://legislature.maine.gov/District20",
-    "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/6512eb18-497f-48cf-8e14-5c46c8827181_bickba.jpg"
-  },
-  {
-    "id": "ocd-person/cf1f0a32-7107-44ea-96f2-1f3c604d87cc",
-    "name": "Caldwell Jackson",
-    "chamber": "house",
-    "party": "R",
-    "district": "80",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1485",
-    "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/4a816ecf-f3c1-49e1-88e9-f7a4d18cb5de_JACKSON.jpg"
   },
   {
     "id": "ocd-person/38a3d5d7-cc62-4479-bfba-03d40099e7cd",
@@ -281,20 +263,29 @@
   {
     "id": "ocd-person/1793f579-da58-422f-bc22-36da20ce246c",
     "name": "Chad Perkins",
-    "chamber": "house",
+    "chamber": "senate",
     "party": "R",
-    "district": "31",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1467",
+    "district": "4",
+    "bioUrl": "https://legislature.maine.gov/district4",
     "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/a6f40ce5-a695-480d-92cf-cfe044f027ac_CPERKINS.jpg"
   },
   {
-    "id": "ocd-person/d87034c7-fd93-4ba1-a61b-f4ea810506c9",
-    "name": "Charles Skold",
+    "id": "ocd-person/726385e8-f83b-4227-bf07-6aa39fc103b6",
+    "name": "Charles Tilburg",
     "chamber": "house",
     "party": "D",
-    "district": "119",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1475",
-    "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/f62e4eee-633b-458e-9410-219176bec3a2_CSKOLD.jpg"
+    "district": "137",
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/3184",
+    "imageUrl": "https://img.legistorm.com/people/461/220461.jpg?rand=9949"
+  },
+  {
+    "id": "ocd-person/65cd2860-e534-41b5-bfcb-73bef29fcbae",
+    "name": "Charlotte Nutt",
+    "chamber": "house",
+    "party": "D",
+    "district": "48",
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/3154",
+    "imageUrl": "https://img.legistorm.com/people/468/220468.jpg?rand=9908"
   },
   {
     "id": "ocd-person/cef7caa9-828c-4272-a694-2aa16a5397ea",
@@ -315,6 +306,15 @@
     "imageUrl": "https://legislature.maine.gov/uploads/visual_edit/chipcurry-web-1024x683.jpg"
   },
   {
+    "id": "ocd-person/6ddd5ef6-47ed-4cd4-b9c1-2e50acdfb181",
+    "name": "Chris Lewey",
+    "chamber": "house",
+    "party": "D",
+    "district": "82",
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/3161",
+    "imageUrl": "https://img.legistorm.com/people/649/220649.jpg?rand=10644"
+  },
+  {
     "id": "ocd-person/bdb29bb6-c6a2-461a-8527-06ac1ba20049",
     "name": "Christina Mitchell",
     "chamber": "house",
@@ -324,13 +324,22 @@
     "imageUrl": null
   },
   {
-    "id": "ocd-person/14000c75-b0e9-451c-a081-9121970897de",
-    "name": "Christopher Kessler",
+    "id": "ocd-person/58ea9725-4f9a-4942-8c18-922d8458249a",
+    "name": "Christopher Easton",
     "chamber": "house",
     "party": "D",
-    "district": "121",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1384",
-    "imageUrl": null
+    "district": "81",
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/3160",
+    "imageUrl": "https://img.legistorm.com/people/937/221937.jpg?rand=10227"
+  },
+  {
+    "id": "ocd-person/f4ff680b-6b7e-40c0-afc9-61c8248bca0a",
+    "name": "Clint Collamore",
+    "chamber": "house",
+    "party": "I",
+    "district": "45",
+    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1498",
+    "imageUrl": "https://img.legistorm.com/people/415/122415.jpg?rand=35156"
   },
   {
     "id": "ocd-person/5a475e6f-5277-425e-bb09-1c55facbc736",
@@ -340,6 +349,15 @@
     "district": "14",
     "bioUrl": "https://legislature.maine.gov/District14",
     "imageUrl": "https://legislature.maine.gov/uploads/visual_edit/hickman-1024x1024.jpg"
+  },
+  {
+    "id": "ocd-person/70739a51-c644-4262-b5d2-5285d432279a",
+    "name": "Dale Crafts",
+    "chamber": "house",
+    "party": "R",
+    "district": "97",
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/199",
+    "imageUrl": null
   },
   {
     "id": "ocd-person/eb5efd36-8020-46f1-a6ef-6dac6873f692",
@@ -353,20 +371,20 @@
   {
     "id": "ocd-person/f9010476-1b1e-4407-b672-b81cd0ee8ae6",
     "name": "Dan Sayre",
-    "chamber": "house",
+    "chamber": "senate",
     "party": "D",
-    "district": "135",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1479",
+    "district": "34",
+    "bioUrl": "https://legislature.maine.gov/district34",
     "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/5eaede44-a899-42af-a114-5ea2bc5af4db_DSAYRE.jpg"
   },
   {
-    "id": "ocd-person/43e6cd5d-1e16-4099-b46b-1b6883e679b6",
-    "name": "Dan Shagoury",
+    "id": "ocd-person/4972cd02-219b-48fa-8f09-6dafd3404a4c",
+    "name": "Dana Staples",
     "chamber": "house",
     "party": "D",
-    "district": "55",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1503",
-    "imageUrl": null
+    "district": "88",
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/3165",
+    "imageUrl": "https://img.legistorm.com/people/326/221326.jpg?rand=9830"
   },
   {
     "id": "ocd-person/49a5c100-0379-4ce8-af49-de4c4f817abc",
@@ -378,15 +396,6 @@
     "imageUrl": "https://assets.civicengine.com/uploads/candidate/headshot/782561/782561.jpg"
   },
   {
-    "id": "ocd-person/1e9dcfd4-a93c-49e3-9099-fa4a85f732d0",
-    "name": "Dave Rollins",
-    "chamber": "house",
-    "party": "D",
-    "district": "59",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3118",
-    "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/David_Rollins.jpg"
-  },
-  {
     "id": "ocd-person/f338ea4f-b539-450c-bca4-161c427bb81a",
     "name": "David Boyer",
     "chamber": "house",
@@ -394,6 +403,15 @@
     "district": "87",
     "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1489",
     "imageUrl": null
+  },
+  {
+    "id": "ocd-person/3602436a-451f-4054-8233-127a8567677a",
+    "name": "David Giles",
+    "chamber": "house",
+    "party": "R",
+    "district": "27",
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/3146",
+    "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/profile-pic_20260612_162307_29830_1.jpg"
   },
   {
     "id": "ocd-person/b3f3ab98-9169-42f8-b7d7-c04b3bdfb545",
@@ -432,24 +450,6 @@
     "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/da8c36fc-c7af-419a-b9a9-a0b4080be157_teplda[1].jpg"
   },
   {
-    "id": "ocd-person/3080d13f-59de-437a-b405-a2313be6ee89",
-    "name": "Deqa Dhalac",
-    "chamber": "house",
-    "party": "D",
-    "district": "120",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1476",
-    "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/57526b13-6bb7-4ccf-b3e4-136ae6208e84_DHALAC.jpg"
-  },
-  {
-    "id": "ocd-person/ec504278-9872-4842-a99c-80b31e563707",
-    "name": "Dick Bradstreet",
-    "chamber": "senate",
-    "party": "R",
-    "district": "15",
-    "bioUrl": "https://legislature.maine.gov/District15",
-    "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/25f23c49-eaab-420a-8fdd-b4d2afb931bc_bradrt.jpg"
-  },
-  {
     "id": "ocd-person/0f9ba178-89fb-439e-afa2-c327414d966d",
     "name": "Dick Campbell",
     "chamber": "house",
@@ -477,6 +477,24 @@
     "imageUrl": "https://legislature.maine.gov/uploads/visual_edit/bailey-donna-6.jpg"
   },
   {
+    "id": "ocd-person/d515fbce-5d5f-4ab8-8bfb-39e8b59df235",
+    "name": "Doug Carlisle",
+    "chamber": "house",
+    "party": "R",
+    "district": "5",
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/3143",
+    "imageUrl": "https://gray-wagm-prod.gtv-cdn.com/resizer/v2/L3WO374BHZHXTPFJHYN5KOIVLM.jpg?auth=831f6e9c27ca75a569621c294e7b836d7d1f2c807f1100897e27c16c2b050103&width=800&height=450&smart=true"
+  },
+  {
+    "id": "ocd-person/63bad23d-15c8-4ae3-b5e6-3aab4d393d24",
+    "name": "Doug Thomas",
+    "chamber": "house",
+    "party": "R",
+    "district": "72",
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/404",
+    "imageUrl": "https://img.legistorm.com/people/940/20940.jpg?rand=7980"
+  },
+  {
     "id": "ocd-person/81123167-ba38-419a-92e5-fe0102d6a553",
     "name": "Drew Gattine",
     "chamber": "house",
@@ -486,31 +504,22 @@
     "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/a5278ffe-f50e-4998-83fb-cad702fc9659_gattam.jpg"
   },
   {
-    "id": "ocd-person/03370150-e682-4bce-9989-4a8b73f10042",
-    "name": "Dylan Pugh",
+    "id": "ocd-person/195b436d-110a-4ba2-b8f9-f053d772a261",
+    "name": "Eric Nathanson",
     "chamber": "house",
     "party": "D",
-    "district": "114",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3136",
-    "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Dylan_Pugh_20240820_054928.png"
+    "district": "124",
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/3181",
+    "imageUrl": "https://img.legistorm.com/people/294/220294.jpg?rand=9165"
   },
   {
-    "id": "ocd-person/3fbfa65e-661c-4b82-a754-9ae0c6956797",
-    "name": "Ed Crockett",
+    "id": "ocd-person/57bae59c-b38a-4e0a-b68d-8ec5956874b4",
+    "name": "Ernie Fitts",
     "chamber": "house",
-    "party": "I",
-    "district": "112",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1351",
-    "imageUrl": null
-  },
-  {
-    "id": "ocd-person/65c05666-3d38-4098-b2fc-6a519f21f71f",
-    "name": "Ellie Sato",
-    "chamber": "house",
-    "party": "D",
-    "district": "109",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3134",
-    "imageUrl": "https://images.squarespace-cdn.com/content/v1/65cccc6e88ea086805c14520/d05b9ffc-92b9-4cd2-af99-e26fe90c96c6/Ellie+Sato+2024+Profile.jpg"
+    "party": "R",
+    "district": "80",
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/3159",
+    "imageUrl": "https://img.legistorm.com/people/630/220630.jpg?rand=9720"
   },
   {
     "id": "ocd-person/1e34b996-ad95-4a32-866c-dd65ee82e3f4",
@@ -520,15 +529,6 @@
     "district": "64",
     "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3121",
     "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/FlaviaDeBrito20245.jpeg"
-  },
-  {
-    "id": "ocd-person/7893adc7-d4fb-42e4-bae0-1258ce673096",
-    "name": "Gary Drinkwater",
-    "chamber": "house",
-    "party": "R",
-    "district": "27",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1376",
-    "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/3b421f7d-d986-4022-886f-90d3f5e19f79_drinkwater.jpg"
   },
   {
     "id": "ocd-person/55262df3-ff33-4e9e-a504-912ac2558ede",
@@ -558,15 +558,6 @@
     "imageUrl": null
   },
   {
-    "id": "ocd-person/90989c27-4cd8-409e-8325-9bd50dac9cf4",
-    "name": "Gregg Swallow",
-    "chamber": "house",
-    "party": "R",
-    "district": "7",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1381",
-    "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/e42361cf-f827-42a9-85de-64b34fc21ab3_swallow.jpg"
-  },
-  {
     "id": "ocd-person/050d357e-3b22-4647-942f-56c9d8755194",
     "name": "Henry Ingwersen",
     "chamber": "senate",
@@ -594,15 +585,6 @@
     "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/191052f1-463d-4a44-bfdc-ecde7bb45ec0_SARGENT.jpg"
   },
   {
-    "id": "ocd-person/468ba602-86c5-4293-85b2-45e87313c1c3",
-    "name": "Holly Stover",
-    "chamber": "house",
-    "party": "D",
-    "district": "48",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1363",
-    "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/fc29e232-5948-4268-8919-22a92f6ab7ab_stover.jpg"
-  },
-  {
     "id": "ocd-person/e603c478-27c7-4f68-ba31-4ef3732ab916",
     "name": "Irene Gifford",
     "chamber": "house",
@@ -621,29 +603,38 @@
     "imageUrl": null
   },
   {
-    "id": "ocd-person/b7b97724-7abc-44fb-bace-d3606d3fadb2",
-    "name": "Jan Dodge",
-    "chamber": "house",
-    "party": "D",
-    "district": "39",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1366",
-    "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/3966d66f-a9d5-4de6-963e-cbe39eacecb3_JDODGE.jpg"
-  },
-  {
-    "id": "ocd-person/2288cf22-64f4-4f1f-b5e3-b1ada5c72914",
-    "name": "Jeff Adams",
+    "id": "ocd-person/5515ae19-2515-4db5-a21e-b5a0e76c5ab0",
+    "name": "Jamie Newton",
     "chamber": "house",
     "party": "R",
-    "district": "144",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1469",
-    "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/19be31f4-e0c7-4466-bcc7-ba2191307f59_ADAMS.jpg"
+    "district": "139",
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/3185",
+    "imageUrl": "https://img.legistorm.com/people/656/220656.jpg?rand=10627"
+  },
+  {
+    "id": "ocd-person/3de1a2d0-d7e7-4175-88cc-483aa1cc582a",
+    "name": "Jantzen Craine",
+    "chamber": "house",
+    "party": "R",
+    "district": "7",
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/3144",
+    "imageUrl": "https://img.legistorm.com/people/424/220424.jpg?rand=9566"
+  },
+  {
+    "id": "ocd-person/e0e6834b-1218-4d28-88a1-d00c6c24c115",
+    "name": "Jason Shedlock",
+    "chamber": "house",
+    "party": "D",
+    "district": "120",
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/3179",
+    "imageUrl": "https://img.legistorm.com/people/282/220282.jpg?rand=9811"
   },
   {
     "id": "ocd-person/3ef077c6-482d-4dc2-92ef-69ac2a09bf06",
     "name": "Jeff Timberlake",
-    "chamber": "senate",
+    "chamber": "house",
     "party": "R",
-    "district": "17",
+    "district": "91",
     "bioUrl": "https://legislature.maine.gov/District17",
     "imageUrl": "https://legislature.maine.gov/uploads/visual_edit/timberlake-jeff-3.jpg"
   },
@@ -655,6 +646,15 @@
     "district": "70",
     "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1433",
     "imageUrl": null
+  },
+  {
+    "id": "ocd-person/56721374-5882-4e93-9acf-d0cc8bfb17b8",
+    "name": "Jenny Mayher",
+    "chamber": "house",
+    "party": "D",
+    "district": "46",
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/3153",
+    "imageUrl": "https://img.legistorm.com/people/655/220655.jpg?rand=9878"
   },
   {
     "id": "ocd-person/c2268745-e66c-42d5-93bf-3b52819006e9",
@@ -675,13 +675,13 @@
     "imageUrl": "https://legislature.maine.gov/uploads/visual_edit/dill-5x7.jpg"
   },
   {
-    "id": "ocd-person/32c9dbd7-beb7-481e-b0f4-22f3eaa00e50",
-    "name": "Jim Libby",
-    "chamber": "senate",
-    "party": "R",
-    "district": "22",
-    "bioUrl": "https://legislature.maine.gov/District22",
-    "imageUrl": "https://legislature.maine.gov/uploads/visual_edit/libby-1.jpg"
+    "id": "ocd-person/7d7a6717-e4fe-466a-acc4-b5ff804831b4",
+    "name": "Jim Sappier",
+    "chamber": "house",
+    "party": "I",
+    "district": "Penobscot Nation",
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/3193",
+    "imageUrl": "https://i0.wp.com/nativenewsonline.net/wp-content/uploads/2026/12/Jim-Sappie-Jr.-.png?w=674&ssl=1"
   },
   {
     "id": "ocd-person/e4f0e3da-2e65-4986-96ad-1ef21f9da73d",
@@ -702,15 +702,6 @@
     "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/4f4a6b7f-2c72-4910-848e-2f14ebf20832_WHITEJ.jpg"
   },
   {
-    "id": "ocd-person/34231d57-22e2-4f2f-be41-d2734fa6211f",
-    "name": "Joe Baldacci",
-    "chamber": "senate",
-    "party": "D",
-    "district": "9",
-    "bioUrl": "https://legislature.maine.gov/District9",
-    "imageUrl": "https://legislature.maine.gov/uploads/visual_edit/baldacci-1024x683.jpg"
-  },
-  {
     "id": "ocd-person/8f4aa04f-f106-456f-a09f-e901c78939b6",
     "name": "Joe Martin",
     "chamber": "senate",
@@ -720,13 +711,13 @@
     "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/JoeMartin2024.jpg"
   },
   {
-    "id": "ocd-person/8c2c2996-5a72-4c9a-a0d9-958099f3a304",
-    "name": "Joe Rafferty",
+    "id": "ocd-person/89f23b15-b9e2-4903-8ccb-18266fdefac0",
+    "name": "Joel Stetkis",
     "chamber": "senate",
-    "party": "D",
-    "district": "34",
-    "bioUrl": "https://legislature.maine.gov/District34",
-    "imageUrl": "https://legislature.maine.gov/uploads/visual_edit/rafferty-1.jpg"
+    "party": "R",
+    "district": "3",
+    "bioUrl": "https://legislature.maine.gov/district3",
+    "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/c211d353-13e2-40bc-9895-1c13c5978575_stetjr[1].jpg"
   },
   {
     "id": "ocd-person/9a9e7eab-5a12-452d-8d3b-57aa2dfa34b4",
@@ -738,22 +729,40 @@
     "imageUrl": "https://assets.civicengine.com/uploads/candidate/headshot/160344/160344.jpg"
   },
   {
-    "id": "ocd-person/b6102f7e-216a-4632-901c-25b2b446f080",
-    "name": "Joseph Underwood",
+    "id": "ocd-person/f3746b66-7c64-43e6-9067-ad71a81226ef",
+    "name": "John Henkelman",
+    "chamber": "house",
+    "party": "D",
+    "district": "143",
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/3188",
+    "imageUrl": "https://img.legistorm.com/people/643/220643.jpg?rand=9768"
+  },
+  {
+    "id": "ocd-person/6d4bfeac-75ba-47db-a6ff-af1f78dab850",
+    "name": "Jonathan Kinney",
     "chamber": "house",
     "party": "R",
-    "district": "5",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1444",
+    "district": "138",
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/95",
     "imageUrl": null
   },
   {
-    "id": "ocd-person/64a07a85-a469-4c9d-9b7c-bf4de46ade74",
-    "name": "Josh Morris",
+    "id": "ocd-person/962fd760-fd44-4f54-a47a-56636f7ba80e",
+    "name": "Joseph Campbell",
     "chamber": "house",
-    "party": "R",
-    "district": "91",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1359",
-    "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/78e82de0-6a49-4118-9325-db07c8e934df_morris.jpg"
+    "party": "D",
+    "district": "107",
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/3173",
+    "imageUrl": "https://img.legistorm.com/people/540/220540.jpg?rand=8689"
+  },
+  {
+    "id": "ocd-person/c4e8916f-db93-459f-98c9-c91b7579516f",
+    "name": "Josh Gerritsen",
+    "chamber": "house",
+    "party": "D",
+    "district": "41",
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/3150",
+    "imageUrl": "https://legislature.maine.gov/house/Repository/MemberProfiles/8f5bf200-2b99-470a-a27d-1f5ff5714f08_Gerritson.jpg"
   },
   {
     "id": "ocd-person/ec1a81b6-7c7f-4bac-99d4-ab0677e865d1",
@@ -765,6 +774,15 @@
     "imageUrl": null
   },
   {
+    "id": "ocd-person/61ae3afc-6893-4e98-b0bb-6ca0fb9676f0",
+    "name": "Karen Gerrish",
+    "chamber": "house",
+    "party": "R",
+    "district": "144",
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/69",
+    "imageUrl": null
+  },
+  {
     "id": "ocd-person/80900bc0-7e26-4195-a0af-ec56b9f34fe0",
     "name": "Karen Montell",
     "chamber": "house",
@@ -772,6 +790,24 @@
     "district": "54",
     "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1502",
     "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/509661e8-e573-4bef-b8ed-47c5c0a586a4_MONTELL.jpg"
+  },
+  {
+    "id": "ocd-person/333fe3f3-7c07-446f-8092-3ef96a65b6b2",
+    "name": "Karin Orenstein",
+    "chamber": "house",
+    "party": "D",
+    "district": "103",
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/3170",
+    "imageUrl": "https://img.legistorm.com/people/709/220709.jpg?rand=12270"
+  },
+  {
+    "id": "ocd-person/a67f1038-9f9c-44eb-ba7e-2bfd67dfbb33",
+    "name": "Katrina Ray-Saulis",
+    "chamber": "house",
+    "party": "D",
+    "district": "59",
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/3157",
+    "imageUrl": "https://img.legistorm.com/people/710/220710.jpg?rand=15795"
   },
   {
     "id": "ocd-person/b07e421b-8c1f-473d-aa7a-10d71e8a443b",
@@ -801,6 +837,15 @@
     "imageUrl": "https://legislature.maine.gov/house/Repository/MemberProfiles/2eb41d60-324f-4af1-ac82-41e394b822ca_fredkw.jpg"
   },
   {
+    "id": "ocd-person/9a315708-ccb5-48e0-81f5-44343810c3b3",
+    "name": "Kiernan Majerus-Collins",
+    "chamber": "house",
+    "party": "D",
+    "district": "95",
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/3167",
+    "imageUrl": "https://img.legistorm.com/people/653/220653.jpg?rand=10054"
+  },
+  {
     "id": "ocd-person/f905d6bf-dd0b-4637-94ba-381e14083f6e",
     "name": "Kilton Webb",
     "chamber": "house",
@@ -821,10 +866,10 @@
   {
     "id": "ocd-person/410a9d92-cdb2-4927-b589-72e32d525883",
     "name": "Kim Pomerleau",
-    "chamber": "house",
+    "chamber": "senate",
     "party": "R",
-    "district": "85",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1488",
+    "district": "22",
+    "bioUrl": "https://legislature.maine.gov/District22",
     "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/be0d0db4-52a9-40c7-8300-6cbb2e7e652d_POMERLEAU.jpg"
   },
   {
@@ -837,6 +882,15 @@
     "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/61a4ca7c-418f-4f26-a7eb-e355ea89333e_Mathieson.jpg"
   },
   {
+    "id": "ocd-person/0e921b2f-5059-40e7-8b0a-a2a1c7e6a3e2",
+    "name": "Kristin Davis",
+    "chamber": "house",
+    "party": "D",
+    "district": "145",
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/3189",
+    "imageUrl": "https://img.legistorm.com/people/426/220426.jpg?rand=11369"
+  },
+  {
     "id": "ocd-person/a65cc42d-ae91-4f47-8269-4673f106682f",
     "name": "Laura Supica",
     "chamber": "house",
@@ -844,15 +898,6 @@
     "district": "22",
     "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1438",
     "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/1a8dbf21-c24a-4e1c-89e3-53030c1ecfe5_Supica.jpg"
-  },
-  {
-    "id": "ocd-person/5df4dc20-8fb9-432c-8844-c72a66a325d6",
-    "name": "Laurel Libby",
-    "chamber": "house",
-    "party": "R",
-    "district": "90",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1423",
-    "imageUrl": null
   },
   {
     "id": "ocd-person/051d0089-f1cc-4523-a48d-ae98700165f8",
@@ -864,49 +909,49 @@
     "imageUrl": null
   },
   {
-    "id": "ocd-person/12fc57e0-db0e-4112-a7c0-226b952a11b8",
-    "name": "Liz Caruso",
+    "id": "ocd-person/3bcb2c2f-4671-40ac-9a86-22b24245afb4",
+    "name": "Lee Clement",
     "chamber": "house",
     "party": "R",
-    "district": "72",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3123",
-    "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/ecaruso.jpg"
+    "district": "96",
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/3168",
+    "imageUrl": "https://img.legistorm.com/people/935/221935.jpg?rand=10060"
   },
   {
-    "id": "ocd-person/3cdb36ad-77a1-401d-8479-630ae970300b",
-    "name": "Lori Gramlich",
+    "id": "ocd-person/cc6b3380-4364-4191-8097-cbbbf4755eba",
+    "name": "Lisa Joy Pratt",
     "chamber": "house",
     "party": "D",
-    "district": "131",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1342",
-    "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/d346883e-e53b-4578-bd40-44eb245624e9_gramlich.jpg"
+    "district": "135",
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/3183",
+    "imageUrl": "https://img.legistorm.com/people/660/220660.jpg?rand=10841"
   },
   {
-    "id": "ocd-person/85c0e0b8-2654-4da5-96e6-8745ec68d0af",
-    "name": "Lucas Lanigan",
-    "chamber": "house",
+    "id": "ocd-person/12fc57e0-db0e-4112-a7c0-226b952a11b8",
+    "name": "Liz Caruso",
+    "chamber": "senate",
     "party": "R",
-    "district": "141",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1481",
-    "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/beba31fd-c03d-41e8-91d9-97bf04b13254_LANIGAN.jpg"
+    "district": "5",
+    "bioUrl": "https://legislature.maine.gov/district5",
+    "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/ecaruso.jpg"
   },
   {
     "id": "ocd-person/1f33e4be-1228-4c31-9b0f-c79012be9d07",
     "name": "Lucien Daigle",
-    "chamber": "house",
+    "chamber": "senate",
     "party": "R",
     "district": "1",
-    "bioUrl": "https://legislature.maine.gov/house/house/memberprofiles/Details/3106",
+    "bioUrl": "https://legislature.maine.gov/District1",
     "imageUrl": "https://legislature.maine.gov/house/Repository/MemberProfiles/834a7b36-8074-466c-b489-a7e7894105ed_Daigle-2024.jpg"
   },
   {
-    "id": "ocd-person/b795e4ca-6b0d-4101-902d-8db5c1b54485",
-    "name": "Lydia Crafts",
+    "id": "ocd-person/2c6deaa4-e111-4e2b-8a6c-d9373464275d",
+    "name": "Lucy Perkins",
     "chamber": "house",
     "party": "D",
-    "district": "46",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1429",
-    "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/aee526c2-f213-42e1-b859-11325b8c555a_Crafts.jpg"
+    "district": "121",
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/3180",
+    "imageUrl": "https://img.legistorm.com/people/658/220658.jpg?rand=9072"
   },
   {
     "id": "ocd-person/61ef08d1-e345-42af-a56e-4fcd5076f0f5",
@@ -918,13 +963,31 @@
     "imageUrl": null
   },
   {
-    "id": "ocd-person/0bb988f9-6dca-4fd8-ac06-3603af31094f",
-    "name": "Mana Abdi",
+    "id": "ocd-person/67f170bd-c756-493a-bdbb-5053fa089f7d",
+    "name": "Madison Cook",
     "chamber": "house",
     "party": "D",
-    "district": "95",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1492",
-    "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/0b0aefe9-d3ab-435e-bf39-4028eaabde3a_MABDI.jpg"
+    "district": "39",
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/3149",
+    "imageUrl": "https://img.legistorm.com/people/544/220544.jpg?rand=9601"
+  },
+  {
+    "id": "ocd-person/80fa9fea-1fea-476d-99ae-36c8215e6fb9",
+    "name": "Mallory Cook",
+    "chamber": "house",
+    "party": "D",
+    "district": "149",
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/3191",
+    "imageUrl": "https://img.legistorm.com/people/625/220625.jpg?rand=9705"
+  },
+  {
+    "id": "ocd-person/6a5a95c5-9e80-40d7-83f2-84065296ed95",
+    "name": "Marc Boisse",
+    "chamber": "house",
+    "party": "R",
+    "district": "141",
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/3186",
+    "imageUrl": "https://img.legistorm.com/people/708/220708.jpg?rand=11243"
   },
   {
     "id": "ocd-person/48305a9e-8f2a-4cea-8689-b93491c82ad5",
@@ -936,49 +999,13 @@
     "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/24740258-3b61-4d37-9179-239dbb5b64ee_MMALON.jpg"
   },
   {
-    "id": "ocd-person/24bd9e6e-f10d-4e0d-a4b1-72bbe45f4e0d",
-    "name": "Marianne Moore",
-    "chamber": "senate",
-    "party": "R",
-    "district": "6",
-    "bioUrl": "https://legislature.maine.gov/District6",
-    "imageUrl": "https://legislature.maine.gov/uploads/visual_edit/moore-5x7.jpg"
-  },
-  {
-    "id": "ocd-person/a3a29593-781a-462d-93cc-685be03b3b56",
-    "name": "Mark Babin",
+    "id": "ocd-person/ea4b234a-7940-4eac-aa03-14c3b86a36ad",
+    "name": "Marissa Tasker",
     "chamber": "house",
-    "party": "R",
-    "district": "3",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1455",
-    "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/05fa532f-1a27-4521-af69-ceecf5c3311e_BABIN.jpg"
-  },
-  {
-    "id": "ocd-person/134a1697-216a-4761-827f-840f72c640a0",
-    "name": "Mark Blier",
-    "chamber": "house",
-    "party": "R",
-    "district": "138",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1344",
-    "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/0b41e77d-6373-4758-bc30-be7babfa921e_BlierNEW.jpg"
-  },
-  {
-    "id": "ocd-person/0e9ec0ba-18f6-4dd5-90c2-5893f0216138",
-    "name": "Mark Cooper",
-    "chamber": "house",
-    "party": "R",
-    "district": "107",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3132",
-    "imageUrl": "https://lh6.googleusercontent.com/iaonAoAk251JqJvVIy5Mb5RzkB2TaV80v3kPPIyh9QsEUa6LefrloPQmmNsjIFVWjom2_C0ai8RxEIy-YP66n6Hqermn--5WbOkpn_emAgPiyCCVZ2tPGnAJZ3mow20oBA=w1280"
-  },
-  {
-    "id": "ocd-person/ce4a4a85-e41d-410f-bfba-07f7f5b9dee0",
-    "name": "Mark Lawrence",
-    "chamber": "senate",
     "party": "D",
-    "district": "35",
-    "bioUrl": "https://legislature.maine.gov/District35",
-    "imageUrl": "https://legislature.maine.gov/uploads/visual_edit/lawrence-5x7-1.jpg"
+    "district": "148",
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/3190",
+    "imageUrl": "https://i0.wp.com/mainedems.org/wp-content/uploads/2026/09/Marissa-Tasker.png?w=800&ssl=1"
   },
   {
     "id": "ocd-person/d16d8ff0-3e6f-4970-9baf-767c9eb09fab",
@@ -997,15 +1024,6 @@
     "district": "129",
     "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3139",
     "imageUrl": "https://static.wixstatic.com/media/5f6ec7_b6a4675891d74ce79ddda0199423840c~mv2.jpg/v1/fill/w_453,h_453,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/36802673_10216176856237143_8803646993508.jpg"
-  },
-  {
-    "id": "ocd-person/ef0c0f85-eacc-4f97-9dba-d0781c40f274",
-    "name": "Marygrace Cimino",
-    "chamber": "house",
-    "party": "R",
-    "district": "83",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3127",
-    "imageUrl": "https://legislature.maine.gov/house/Repository/MemberProfiles/ce529467-4c75-45cf-be2a-29c267886c71_Cimino-2024.jpg"
   },
   {
     "id": "ocd-person/95538c83-57ab-4334-92a9-1991de0c3c9f",
@@ -1053,22 +1071,22 @@
     "imageUrl": "https://legislature.maine.gov/uploads/visual_edit/daughtry-matthea-2.jpg"
   },
   {
-    "id": "ocd-person/efda26eb-c8f7-443c-a963-95419878a856",
-    "name": "Melanie Sachs",
+    "id": "ocd-person/42ce3cc7-374e-4fa7-8af5-b43b5bf19e74",
+    "name": "Maura Pillsbury",
     "chamber": "house",
     "party": "D",
     "district": "102",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1420",
-    "imageUrl": null
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/3169",
+    "imageUrl": "https://img.legistorm.com/people/659/220659.jpg?rand=11093"
   },
   {
-    "id": "ocd-person/b0c25078-ee4b-4638-9523-17997681a6e7",
-    "name": "Michael Brennan",
+    "id": "ocd-person/a4eda7eb-eee8-4f8d-b98a-735d2a4d04eb",
+    "name": "Melissa Winslow",
     "chamber": "house",
-    "party": "D",
-    "district": "115",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1350",
-    "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/3626b818-d26c-4777-99c6-0a04ef459fc3_brennan.jpg"
+    "party": "R",
+    "district": "104",
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/3171",
+    "imageUrl": "https://img.legistorm.com/people/278/220278.jpg?rand=12633"
   },
   {
     "id": "ocd-person/feb330d7-8122-4547-b38a-38279732a9ce",
@@ -1082,10 +1100,10 @@
   {
     "id": "ocd-person/e26fdc8a-3099-4ea4-ad2d-1ccdc45ce1e6",
     "name": "Michele Meyer",
-    "chamber": "house",
+    "chamber": "senate",
     "party": "D",
-    "district": "150",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1337",
+    "district": "35",
+    "bioUrl": "https://legislature.maine.gov/district35",
     "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/b1004d88-844a-4d6d-9e4a-e6a329b430c9_meyer.jpg"
   },
   {
@@ -1098,13 +1116,13 @@
     "imageUrl": null
   },
   {
-    "id": "ocd-person/c3185181-4ae9-42ce-8bf5-9a2f04c2422b",
-    "name": "Mike Lajoie",
+    "id": "ocd-person/378a5260-fbcc-4008-bc13-09fa076f41ea",
+    "name": "Mike Dixon",
     "chamber": "house",
     "party": "D",
-    "district": "96",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/212",
-    "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/5dfb974c-7ace-4bd3-86bf-d975d1ac8aa1_lajoma.jpg"
+    "district": "119",
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/3178",
+    "imageUrl": "https://img.legistorm.com/people/631/220631.jpg?rand=9276"
   },
   {
     "id": "ocd-person/a2494f1d-e78d-4a29-b631-5c40b3fe43d8",
@@ -1116,6 +1134,15 @@
     "imageUrl": "https://legislature.maine.gov/house/Repository/MemberProfiles/506f411f-8742-4cf7-b70e-23fb22504635_Lance-2024.jpg"
   },
   {
+    "id": "ocd-person/6eec16eb-9e6b-4ec7-8147-06b32a24f5b4",
+    "name": "Mike Perkins",
+    "chamber": "house",
+    "party": "R",
+    "district": "66",
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/125",
+    "imageUrl": "https://img.legistorm.com/people/775/59775.jpg?rand=35589"
+  },
+  {
     "id": "ocd-person/648b245c-8c13-4caf-944c-f775ff48aab2",
     "name": "Mike Ray",
     "chamber": "house",
@@ -1123,6 +1150,15 @@
     "district": "40",
     "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3114",
     "imageUrl": "https://d34zq6icsxu12y.cloudfront.net/assets/uploads/Mike%20Ray%20%20%20%20D%20Ray%20%20%20%20Maine.png"
+  },
+  {
+    "id": "ocd-person/e77248f9-7494-4557-8c16-a91958e76525",
+    "name": "Mike Scott",
+    "chamber": "senate",
+    "party": "D",
+    "district": "20",
+    "bioUrl": "https://legislature.maine.gov/district20",
+    "imageUrl": "https://img.legistorm.com/people/322/221322.jpg?rand=184368"
   },
   {
     "id": "ocd-person/fc107a79-150e-414f-b796-960c96d75eb6",
@@ -1143,6 +1179,15 @@
     "imageUrl": "https://legislature.maine.gov/uploads/visual_edit/tipping-1.jpg"
   },
   {
+    "id": "ocd-person/967dd3b5-7b26-46f5-b0e6-376d5117156a",
+    "name": "Mo AuCoin",
+    "chamber": "house",
+    "party": "D",
+    "district": "55",
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/3156",
+    "imageUrl": "https://img.legistorm.com/people/538/220538.jpg?rand=11229"
+  },
+  {
     "id": "ocd-person/35363ed2-34d2-4f93-bbce-2b0fe26d962e",
     "name": "Morgan Rielly",
     "chamber": "house",
@@ -1159,24 +1204,6 @@
     "district": "29",
     "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/3142",
     "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Nancy_Theriault_20260419_055420.jpg"
-  },
-  {
-    "id": "ocd-person/bed16528-b0ae-40e0-89a0-7303b946fb71",
-    "name": "Nate Wadsworth",
-    "chamber": "house",
-    "party": "R",
-    "district": "82",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/46",
-    "imageUrl": "https://legislature.maine.gov/house/Repository/MemberProfiles/2925429e-835c-40cd-8b4d-3176e74732b9_wadsnj.jpg"
-  },
-  {
-    "id": "ocd-person/69e87146-73a0-434e-9cbb-8d7c80e7ce30",
-    "name": "Nathan Carlow",
-    "chamber": "house",
-    "party": "R",
-    "district": "137",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1411",
-    "imageUrl": null
   },
   {
     "id": "ocd-person/e53a09e6-a38e-4622-97e4-c40bf2d93faa",
@@ -1197,6 +1224,15 @@
     "imageUrl": null
   },
   {
+    "id": "ocd-person/eeed9242-7217-4199-a465-6f28701e080d",
+    "name": "Pam Hart",
+    "chamber": "house",
+    "party": "D",
+    "district": "90",
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/3166",
+    "imageUrl": "https://img.legistorm.com/people/640/220640.jpg?rand=10465"
+  },
+  {
     "id": "ocd-person/a3686503-340d-4f8b-91d3-6f8de4d8a55d",
     "name": "Parnell Terry",
     "chamber": "house",
@@ -1204,6 +1240,15 @@
     "district": "108",
     "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3133",
     "imageUrl": null
+  },
+  {
+    "id": "ocd-person/4cbfcf46-3bff-4030-97ec-ad3aef957c2a",
+    "name": "Patric Moore",
+    "chamber": "senate",
+    "party": "D",
+    "district": "16",
+    "bioUrl": "https://legislature.maine.gov/district16",
+    "imageUrl": "https://img.legistorm.com/people/321/221321.jpg?rand=118968"
   },
   {
     "id": "ocd-person/ff5fbabd-df54-46a9-a36c-e78dad524105",
@@ -1215,33 +1260,6 @@
     "imageUrl": "https://legislature.maine.gov/house/Repository/MemberProfiles/901b5f84-dce7-4b2b-880f-7db6e971a263_Flynn-2024.jpg"
   },
   {
-    "id": "ocd-person/062977a2-a482-4c4f-b053-75cae4bdce31",
-    "name": "Peggy Rotundo",
-    "chamber": "senate",
-    "party": "D",
-    "district": "21",
-    "bioUrl": "https://legislature.maine.gov/District21",
-    "imageUrl": "https://legislature.maine.gov/uploads/visual_edit/rotundo.jpg"
-  },
-  {
-    "id": "ocd-person/dac0a6d5-74a6-4948-8e27-cd036a44668d",
-    "name": "Peter Wood",
-    "chamber": "house",
-    "party": "R",
-    "district": "81",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3126",
-    "imageUrl": "https://i0.wp.com/mainehousegop.org/wp-content/uploads/2024/11/Wood_p.jpg?fit=600%2C800&ssl=1"
-  },
-  {
-    "id": "ocd-person/db11e611-94a4-4451-8486-f941a532789d",
-    "name": "Pinny Beebe-Center",
-    "chamber": "senate",
-    "party": "D",
-    "district": "12",
-    "bioUrl": "https://legislature.maine.gov/District12",
-    "imageUrl": "https://legislature.maine.gov/uploads/visual_edit/beebe-center-1024x1024.jpg"
-  },
-  {
     "id": "ocd-person/522f7557-1c06-451b-9c81-78080fc5c21c",
     "name": "Poppy Arford",
     "chamber": "house",
@@ -1249,15 +1267,6 @@
     "district": "101",
     "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1421",
     "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/e67bda1d-1bd9-46a4-8dca-4c3616a20dfa_ArfordNEW.jpg"
-  },
-  {
-    "id": "ocd-person/d2a31aea-936e-459b-85e8-a031ba2756e9",
-    "name": "Quentin Chapman",
-    "chamber": "house",
-    "party": "R",
-    "district": "88",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3129",
-    "imageUrl": "https://assets.civicengine.com/uploads/candidate/headshot/813522/813522.jpg"
   },
   {
     "id": "ocd-person/b61923e6-c463-4df4-95b2-117d74c030bd",
@@ -1296,15 +1305,6 @@
     "imageUrl": null
   },
   {
-    "id": "ocd-person/8a7d14ca-669e-4984-8a28-0086e2b9b2ae",
-    "name": "Randy Hall",
-    "chamber": "house",
-    "party": "R",
-    "district": "74",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1375",
-    "imageUrl": null
-  },
-  {
     "id": "ocd-person/76ab2f9a-14e8-4eb5-ae0e-1a26e4a3a04c",
     "name": "Reagan Paul",
     "chamber": "house",
@@ -1314,21 +1314,30 @@
     "imageUrl": null
   },
   {
-    "id": "ocd-person/4276be86-7dfa-4817-9792-52622b93ff40",
-    "name": "Rick Bennett",
-    "chamber": "senate",
+    "id": "ocd-person/a2dda840-8bf6-40cb-8948-6e5b8208c835",
+    "name": "Rena Newell",
+    "chamber": "house",
     "party": "I",
-    "district": "18",
-    "bioUrl": "https://legislature.maine.gov/District18",
-    "imageUrl": "https://legislature.maine.gov/uploads/visual_edit/bennett-5x7.jpg"
+    "district": "Passamaquoddy Tribe",
+    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1193",
+    "imageUrl": "https://img.legistorm.com/people/532/76532.jpg?rand=15853"
+  },
+  {
+    "id": "ocd-person/6d6d116f-6cfe-46e0-83f2-061c60f99983",
+    "name": "Rhiannon Hampson",
+    "chamber": "house",
+    "party": "D",
+    "district": "43",
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/3151",
+    "imageUrl": "https://img.legistorm.com/people/621/79621.jpg?rand=18677"
   },
   {
     "id": "ocd-person/6c313875-2dc9-4ef5-b869-c3cc0b7d5c97",
     "name": "Rick Mason",
-    "chamber": "house",
+    "chamber": "senate",
     "party": "R",
-    "district": "97",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/158",
+    "district": "17",
+    "bioUrl": "https://legislature.maine.gov/district17",
     "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/00d3edf9-afa9-42a9-894e-6f123441a00b_MasonNEW.jpg"
   },
   {
@@ -1339,15 +1348,6 @@
     "district": "2",
     "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1454",
     "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/ce15102a-72b1-4d16-adcc-ec90fdd077e0_ALBERT.jpg"
-  },
-  {
-    "id": "ocd-person/df555146-b927-4268-b8cf-d3d7b0848b14",
-    "name": "Rolf Olsen",
-    "chamber": "house",
-    "party": "R",
-    "district": "86",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3128",
-    "imageUrl": "https://legislature.maine.gov/house/Repository/MemberProfiles/00f934af-625c-437b-93c8-aa709cdce2e1_Olsen-2024.jpg"
   },
   {
     "id": "ocd-person/6e471a24-9252-4c4d-aff6-a00c0c84604d",
@@ -1361,9 +1361,9 @@
   {
     "id": "ocd-person/fa3e8ae3-757e-44fb-9451-6bf381d748ce",
     "name": "Russell Black",
-    "chamber": "senate",
+    "chamber": "house",
     "party": "R",
-    "district": "5",
+    "district": "74",
     "bioUrl": "https://legislature.maine.gov/District5",
     "imageUrl": "https://legislature.maine.gov/uploads/visual_edit/black-5x7.jpg"
   },
@@ -1395,15 +1395,6 @@
     "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/b6cd2a0d-2b96-4103-a43b-bea5aef4a435_Zager.jpg"
   },
   {
-    "id": "ocd-person/73dfc0b1-9ce4-4d8e-8119-1dc7396fbb2c",
-    "name": "Scott Cyrway",
-    "chamber": "senate",
-    "party": "R",
-    "district": "16",
-    "bioUrl": "https://legislature.maine.gov/District16",
-    "imageUrl": "https://legislature.maine.gov/uploads/visual_edit/cyrway-5x7-1.jpg"
-  },
-  {
     "id": "ocd-person/07984348-1057-4adf-9816-8407548bdb35",
     "name": "Scott Harriman",
     "chamber": "house",
@@ -1411,6 +1402,15 @@
     "district": "94",
     "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/3141",
     "imageUrl": "https://legislature.maine.gov/house/Repository/MemberProfiles/ddd48478-638e-42c1-93e2-0353f0175cad_Harriman-S-2026.jpg"
+  },
+  {
+    "id": "ocd-person/5e8c1129-4ab0-403d-9343-51b2529545df",
+    "name": "Scott Landry",
+    "chamber": "house",
+    "party": "D",
+    "district": "75",
+    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1374",
+    "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/ad2ddc98-f4b5-4f4f-9594-bb0a5c89fabc_landry.jpg"
   },
   {
     "id": "ocd-person/9db9a9ba-552e-446f-b5a3-58f74596a115",
@@ -1422,6 +1422,33 @@
     "imageUrl": "https://legislature.maine.gov/house/Repository/MemberProfiles/2c8093b5-54a4-4729-881d-dfa0a55451b2_Faircloth-S-2026.jpg"
   },
   {
+    "id": "ocd-person/6e8eefc0-ebbe-4424-9d54-8d065ca1fd00",
+    "name": "Sean Mahoney",
+    "chamber": "house",
+    "party": "D",
+    "district": "112",
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/3175",
+    "imageUrl": "https://img.legistorm.com/people/650/220650.jpg?rand=10061"
+  },
+  {
+    "id": "ocd-person/0a886460-0a7b-4540-94d5-7575af27c6b9",
+    "name": "Seven Siegel",
+    "chamber": "house",
+    "party": "D",
+    "district": "109",
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/3174",
+    "imageUrl": "https://img.legistorm.com/people/279/220279.jpg?rand=9387"
+  },
+  {
+    "id": "ocd-person/acbd0a66-aaf7-45f2-85a9-4859d5a44779",
+    "name": "Shanna Cox",
+    "chamber": "senate",
+    "party": "D",
+    "district": "21",
+    "bioUrl": "https://legislature.maine.gov/district21",
+    "imageUrl": "https://img.legistorm.com/people/666/220666.jpg?rand=110617"
+  },
+  {
     "id": "ocd-person/05a89099-12b0-46b5-9f6e-002e1e621583",
     "name": "Sharon Frost",
     "chamber": "house",
@@ -1429,6 +1456,33 @@
     "district": "58",
     "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3117",
     "imageUrl": null
+  },
+  {
+    "id": "ocd-person/d2d8ea2b-a1ac-4993-ba44-e53cc1ea9002",
+    "name": "Shawn Dixon",
+    "chamber": "house",
+    "party": "R",
+    "district": "67",
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/3158",
+    "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/images_20261016_144450_37143_1.jpg"
+  },
+  {
+    "id": "ocd-person/48fa7da3-39ab-4908-af2d-a5f6f553527e",
+    "name": "Shawn Lancaster",
+    "chamber": "house",
+    "party": "R",
+    "district": "32",
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/3148",
+    "imageUrl": null
+  },
+  {
+    "id": "ocd-person/979b04a7-19f6-403e-b7d7-56e7d42dec1e",
+    "name": "Shawn Saindon",
+    "chamber": "house",
+    "party": "I",
+    "district": "44",
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/3152",
+    "imageUrl": "https://img.legistorm.com/people/664/220664.jpg?rand=10378"
   },
   {
     "id": "ocd-person/7498179f-e3de-47b7-9aee-9abee716522a",
@@ -1440,40 +1494,22 @@
     "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/07bd7878-b32c-4a23-b44a-9f56e3353fdf_LymanNEW.jpg"
   },
   {
-    "id": "ocd-person/2c48b67e-10dd-4162-af2b-add94f3bc728",
-    "name": "Shelley Rudnicki",
-    "chamber": "house",
-    "party": "R",
-    "district": "67",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1371",
-    "imageUrl": null
-  },
-  {
     "id": "ocd-person/140459ab-ba63-410a-819c-aec28c2f2f66",
     "name": "Sophie Warren",
-    "chamber": "house",
+    "chamber": "senate",
     "party": "D",
-    "district": "124",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1413",
+    "district": "30",
+    "bioUrl": "https://legislature.maine.gov/district30",
     "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/cf752b53-787f-40ea-980b-165536a3a6c7_Warren.jpg"
   },
   {
     "id": "ocd-person/3439fe0c-fb43-4977-ac8c-1dd1f8f10e96",
     "name": "Stacey Guerin",
-    "chamber": "senate",
+    "chamber": "house",
     "party": "R",
-    "district": "4",
+    "district": "34",
     "bioUrl": "https://legislature.maine.gov/District4",
     "imageUrl": "https://legislature.maine.gov/uploads/visual_edit/guerin-headshot-outdoors-rgb.jpg"
-  },
-  {
-    "id": "ocd-person/b060c143-2734-491d-b28f-f6e4e2c77cb8",
-    "name": "Stacy Brenner",
-    "chamber": "senate",
-    "party": "D",
-    "district": "30",
-    "bioUrl": "https://legislature.maine.gov/District30",
-    "imageUrl": "https://legislature.maine.gov/uploads/visual_edit/brenner-1022x1024.jpg"
   },
   {
     "id": "ocd-person/4cd1a303-929b-43fe-b92c-1cca8a89d302",
@@ -1485,15 +1521,6 @@
     "imageUrl": "https://bishopforus.com/wp-content/uploads/2024/03/Steve-Bishop-e1711465002356.jpeg"
   },
   {
-    "id": "ocd-person/fb8f35c6-65a4-42d0-9009-3def6dcc62cb",
-    "name": "Steve Bunker",
-    "chamber": "house",
-    "party": "D",
-    "district": "75",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3124",
-    "imageUrl": "https://dailybulldog.com/wp-content/uploads/2024/01/SteveB2-300x300.jpg"
-  },
-  {
     "id": "ocd-person/94645c8f-f06c-485e-b5fa-797e3590ea30",
     "name": "Steve Wood",
     "chamber": "house",
@@ -1503,20 +1530,11 @@
     "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/1e90c36e-1b64-464a-8371-c4bb4bad5925_woodsj[1].jpg"
   },
   {
-    "id": "ocd-person/7d5a163c-a37a-48be-9a3f-2e4b54e3fdd6",
-    "name": "Steven Foster",
-    "chamber": "house",
-    "party": "R",
-    "district": "32",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1370",
-    "imageUrl": null
-  },
-  {
     "id": "ocd-person/2c0651f3-bbea-49c8-9da3-a713953ff4d8",
     "name": "Sue Bernard",
-    "chamber": "senate",
+    "chamber": "house",
     "party": "R",
-    "district": "1",
+    "district": "3",
     "bioUrl": "https://legislature.maine.gov/DIstrict1",
     "imageUrl": "https://legislature.maine.gov/uploads/visual_edit/bernard-susan.jpg"
   },
@@ -1557,24 +1575,6 @@
     "imageUrl": "https://legislature.maine.gov/uploads/visual_edit/pierce-web-748x1024.jpg"
   },
   {
-    "id": "ocd-person/be3df38c-150a-4e3c-8c16-6e97bdbeadc4",
-    "name": "Thomas Lavigne",
-    "chamber": "house",
-    "party": "R",
-    "district": "148",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1472",
-    "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/fc7494df-6e51-45a2-9716-43f8d0f0b162_LAVIGNE.jpg"
-  },
-  {
-    "id": "ocd-person/524f6cce-8333-442a-aff3-2e92bd9df894",
-    "name": "Tiffany Roberts",
-    "chamber": "house",
-    "party": "D",
-    "district": "149",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1385",
-    "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/524ac892-9d68-4268-8883-b94a2e993161_Roberts.jpg"
-  },
-  {
     "id": "ocd-person/2ffd13d7-b22a-4bea-8bc0-eaa6c0a53c17",
     "name": "Tiffany Strout",
     "chamber": "house",
@@ -1582,6 +1582,15 @@
     "district": "11",
     "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1459",
     "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/0cea9b69-973d-411d-bbd7-b5c6e1e6d559_TSTROUT.jpg"
+  },
+  {
+    "id": "ocd-person/e7216625-873d-4f15-bfbd-7296e63c2414",
+    "name": "Tim Becker",
+    "chamber": "house",
+    "party": "D",
+    "district": "83",
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/3162",
+    "imageUrl": "https://img.legistorm.com/people/539/220539.jpg?rand=10742"
   },
   {
     "id": "ocd-person/2715d740-16c6-49ec-9224-d3d9a24e47ee",
@@ -1602,6 +1611,24 @@
     "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/140ecd56-dda0-495a-8f55-a372f209dcea_TGUERRETTE.jpg"
   },
   {
+    "id": "ocd-person/4e4d6e55-6254-48d9-a550-c3acc8f871d7",
+    "name": "Tom Hart",
+    "chamber": "house",
+    "party": "R",
+    "district": "12",
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/3145",
+    "imageUrl": "https://www.sway.co/_next/image?url=https%3A%2F%2Fassets.civicengine.com%2Fuploads%2Fcandidate%2Fheadshot%2F946954%2F946954.jpg&w=256&q=75"
+  },
+  {
+    "id": "ocd-person/582e249a-b825-493c-bdfd-84e4862e43c5",
+    "name": "Tori Kornfield",
+    "chamber": "house",
+    "party": "D",
+    "district": "23",
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/97",
+    "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/75e6a066-af5c-45c4-b4bd-92f3f3e476e6_kornvp.jpg"
+  },
+  {
     "id": "ocd-person/10c768fb-c5ef-448e-9759-d76f6c313909",
     "name": "Traci Gere",
     "chamber": "house",
@@ -1620,6 +1647,15 @@
     "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/a2caf281-9523-418e-b5a2-1a0635438985_QuintNEW.jpg"
   },
   {
+    "id": "ocd-person/a4f3e8ff-f9c6-4a60-89a8-d80dde49a9d9",
+    "name": "Trent Vellella",
+    "chamber": "house",
+    "party": "D",
+    "district": "49",
+    "bioUrl": "https://legislature.maine.gov/house/MemberProfiles/Details/3155",
+    "imageUrl": "https://img.legistorm.com/people/460/220460.jpg?rand=9594"
+  },
+  {
     "id": "ocd-person/bd417e77-81d9-4e60-8b2a-b940da10bc37",
     "name": "Trey Stewart",
     "chamber": "senate",
@@ -1636,15 +1672,6 @@
     "district": "42",
     "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1430",
     "imageUrl": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/b7429307-4ee4-4919-b291-30007ac4f3d6_GeigerNEW.jpg"
-  },
-  {
-    "id": "ocd-person/6ec04f29-e02d-4c39-96e8-e9ed823437e7",
-    "name": "Vicki Doudera",
-    "chamber": "house",
-    "party": "D",
-    "district": "41",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1365",
-    "imageUrl": null
   },
   {
     "id": "ocd-person/674df0e4-1997-4d43-b377-274485c0cd42",
@@ -1672,15 +1699,6 @@
     "district": "10",
     "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/49",
     "imageUrl": "https://legislature.maine.gov/house/Repository/MemberProfiles/359c0f24-8550-4e4a-b28d-6d2d0384c3db_tuelwr%5B1%5D.jpg"
-  },
-  {
-    "id": "ocd-person/30414bf4-13ad-4bd5-a1d9-3cf11be6464d",
-    "name": "Woody Woodsome",
-    "chamber": "house",
-    "party": "R",
-    "district": "139",
-    "bioUrl": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1480",
-    "imageUrl": "https://legislature.maine.gov/uploads/visual_edit/woodsome-5x7-2.jpg"
   },
   {
     "id": "ocd-person/17a906a0-129a-46f8-b12e-22910db55dbf",

@@ -369,15 +369,6 @@
     "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Dale_Helwig_20241007_022311.jpg"
   },
   {
-    "id": "ocd-person/2d7cf122-fd6c-406c-a158-de6c61ff0afa",
-    "name": "Dan Goddard",
-    "chamber": "house",
-    "party": "R",
-    "district": "7",
-    "bioUrl": "https://www.kslegislature.org/li/api/v11/rev-1/members/rep_goddard_dan_1",
-    "imageUrl": "https://www.kslegislature.gov/static/li_pics/rep_goddard_dan_1.jpg"
-  },
-  {
     "id": "ocd-person/26eb8f32-d499-4b8b-82c6-8fef014633a3",
     "name": "Dan Hawkins",
     "chamber": "house",

@@ -101,9 +101,9 @@
   {
     "id": "ocd-person/5aa1870f-0eb7-4a82-9788-7b159d28a287",
     "name": "Barb Kniff McCulla",
-    "chamber": "house",
+    "chamber": "senate",
     "party": "R",
-    "district": "37",
+    "district": "19",
     "bioUrl": "https://www.legis.iowa.gov/legislators/legislator/newsletter?id=33977&ga=90",
     "imageUrl": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=33977"
   },
@@ -551,9 +551,9 @@
   {
     "id": "ocd-person/ba713234-dc5e-4646-9f74-c25d84f648cc",
     "name": "Heather Matson",
-    "chamber": "house",
+    "chamber": "senate",
     "party": "D",
-    "district": "42",
+    "district": "21",
     "bioUrl": "https://www.legis.iowa.gov/legislators/legislator?ga=90&personID=27023",
     "imageUrl": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=27023"
   },
@@ -1217,9 +1217,9 @@
   {
     "id": "ocd-person/7467e822-4c62-4cd2-b8e1-6f72a9204fce",
     "name": "Timi Brown-Powers",
-    "chamber": "house",
+    "chamber": "senate",
     "party": "D",
-    "district": "61",
+    "district": "31",
     "bioUrl": "https://www.legis.iowa.gov/legislators/legislator?ga=88&personID=14805",
     "imageUrl": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=14805"
   },

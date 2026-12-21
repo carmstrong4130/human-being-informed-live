@@ -9,15 +9,6 @@
     "imageUrl": "https://sd39.senate.ca.gov/sites/sd39.senate.ca.gov/files/website/sd39_bio_portrait.jpg"
   },
   {
-    "id": "ocd-person/78610d0e-c790-4fc9-ab8e-0887adbbe063",
-    "name": "Al Muratsuchi",
-    "chamber": "house",
-    "party": "D",
-    "district": "66",
-    "bioUrl": "https://assembly.ca.gov/assemblymembers",
-    "imageUrl": "https://webapi.assembly.ca.gov/district-media/assets/members/assembly_member_66.jpg"
-  },
-  {
     "id": "ocd-person/5d0057a2-e04d-44ca-b1d5-fc55e113351a",
     "name": "Alex Lee",
     "chamber": "house",
@@ -27,13 +18,22 @@
     "imageUrl": "https://webapi.assembly.ca.gov/district-media/assets/members/assembly_member_24.jpg"
   },
   {
-    "id": "ocd-person/eb9c8103-ac9d-4342-9d95-5086d867a9bd",
-    "name": "Ali Macedo",
-    "chamber": "house",
+    "id": "ocd-person/c9b834a1-968b-4fd4-8c94-9816edf48f08",
+    "name": "Alexandra Duarte",
+    "chamber": "senate",
     "party": "R",
-    "district": "33",
-    "bioUrl": "https://www.assembly.ca.gov/assemblymembers/33",
-    "imageUrl": "https://www.joincalifornia.com/candidate_pic.php?id=15000"
+    "district": "4",
+    "bioUrl": "https://ballotpedia.org/Alexandra_Duarte",
+    "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/ALEXANDRA-DUARTE-2026-9-copy_20260817_020933_32786_1.jpg"
+  },
+  {
+    "id": "ocd-person/c492cc0e-86f7-41d0-a203-9f10c9b6c25f",
+    "name": "Amy Slavensky",
+    "chamber": "house",
+    "party": "D",
+    "district": "7",
+    "bioUrl": "https://ballotpedia.org/Amy_Slavensky",
+    "imageUrl": "https://run.imgix.net/d6f278b3-8c97-4454-ad75-eaec2443074b/7cf4abe3-40b6-49ef-808f-fd9048b8a3f3/7cf4abe3-40b6-49ef-808f-fd9048b8a3f3.jpg?ixlib=js-3.8.0&bri=0&con=0&sat=0&high=0&shad=0&usm=0&rect=1810%2C0%2C4584%2C4263&auto=compress%2Cformat&fit=fillmax&w=2048&q=75&s=1c3158201bea3b0ddf4c6b755035b341"
   },
   {
     "id": "ocd-person/c3921173-9680-4387-a70e-ebba5c599846",
@@ -45,6 +45,15 @@
     "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Anamarie_Avila_Farias_20240905_034457.jpg"
   },
   {
+    "id": "ocd-person/d30daf73-19eb-4813-9e5d-fc891fba5995",
+    "name": "Andrae Gonzales",
+    "chamber": "house",
+    "party": "D",
+    "district": "35",
+    "bioUrl": "https://www.bakersfieldcity.us/484/Andrae-Gonzales",
+    "imageUrl": "https://img.legistorm.com/people/758/137758.jpg?rand=29760"
+  },
+  {
     "id": "ocd-person/564f2203-7cae-4a40-bc93-5c05a935b98f",
     "name": "Angelique Ashby",
     "chamber": "senate",
@@ -54,13 +63,13 @@
     "imageUrl": "https://www.senate.ca.gov/sites/senate.ca.gov/files/senator_photos/ashby_angelique_d-08.jpg"
   },
   {
-    "id": "ocd-person/fe462917-df55-4a43-9fd8-970541544ca6",
-    "name": "Anna Caballero",
-    "chamber": "senate",
+    "id": "ocd-person/4a0d472a-4495-4644-83c4-fb852555700b",
+    "name": "Annalisa Perea",
+    "chamber": "house",
     "party": "D",
-    "district": "14",
-    "bioUrl": "https://sd14.senate.ca.gov/",
-    "imageUrl": "https://www.senate.ca.gov/sites/senate.ca.gov/files/senator_photos/2016-ad30_annacaballero.jpg"
+    "district": "31",
+    "bioUrl": "https://www.fresno.gov/citycouncil/district-1/",
+    "imageUrl": "https://img.legistorm.com/people/225/137225.jpg?rand=28919"
   },
   {
     "id": "ocd-person/820619fd-d053-4915-b099-1d134a880228",
@@ -74,20 +83,20 @@
   {
     "id": "ocd-person/87062971-b583-4983-8ac5-4af98bef354d",
     "name": "Avelino Valencia",
-    "chamber": "house",
+    "chamber": "senate",
     "party": "D",
-    "district": "68",
+    "district": "34",
     "bioUrl": "https://www.assembly.ca.gov/assemblymembers",
     "imageUrl": "https://webapi.assembly.ca.gov/district-media/assets/members/assembly_member_68.jpg"
   },
   {
-    "id": "ocd-person/e725b91e-1f7f-4510-a9cc-0b9a39d283c3",
-    "name": "Ben Allen",
-    "chamber": "senate",
+    "id": "ocd-person/6ece3c8e-2ce0-47be-a4df-c7740fd71189",
+    "name": "Ayanna Davis",
+    "chamber": "house",
     "party": "D",
-    "district": "24",
-    "bioUrl": "https://sd24.senate.ca.gov/",
-    "imageUrl": "https://www.senate.ca.gov/sites/senate.ca.gov/files/senator_photos/allen_ben_d-26.jpg"
+    "district": "65",
+    "bioUrl": "https://ballotpedia.org/Ayanna_Davis",
+    "imageUrl": "https://resources.finalsite.net/images/f_auto,q_auto,t_image_size_1/v1686154709/comptonk12caus/iookrut2zjrours4rplc/Ayanna.jpg"
   },
   {
     "id": "ocd-person/f2ba8154-6bf3-4e5e-af05-9412e2a189f2",
@@ -117,13 +126,22 @@
     "imageUrl": "https://www.senate.ca.gov/sites/senate.ca.gov/files/senator_photos/archuleta_bob.jpg"
   },
   {
-    "id": "ocd-person/ea5c3b3d-bbad-41f6-a912-69f60f1553a4",
-    "name": "Brian Jones",
+    "id": "ocd-person/e7cd5e0f-eb2c-4a11-8112-2ae2235c4ac2",
+    "name": "Brian Goldsmith",
     "chamber": "senate",
-    "party": "R",
-    "district": "40",
-    "bioUrl": "https://senate.ca.gov/sd38",
-    "imageUrl": "https://www.senate.ca.gov/sites/senate.ca.gov/files/senator_photos/brian_jones_headshot_blue.jpg"
+    "party": "D",
+    "district": "24",
+    "bioUrl": "https://leginfo.legislature.ca.gov",
+    "imageUrl": null
+  },
+  {
+    "id": "ocd-person/d618d039-1f22-4bc7-8976-e10372a7916b",
+    "name": "Brian Pacheco",
+    "chamber": "house",
+    "party": "D",
+    "district": "27",
+    "bioUrl": "https://www.fresnocountyca.gov/Departments/Board-of-Supervisors/Supervisor-Brian-Pacheco",
+    "imageUrl": "https://img.legistorm.com/people/035/222035.jpg?rand=85933"
   },
   {
     "id": "ocd-person/8230907e-9ae3-4ae9-b52a-c8464a157f64",
@@ -189,6 +207,33 @@
     "imageUrl": null
   },
   {
+    "id": "ocd-person/c74ada8b-a526-4cd2-aeac-a303038d9832",
+    "name": "Charles Hughes",
+    "chamber": "house",
+    "party": "R",
+    "district": "34",
+    "bioUrl": "https://ballotpedia.org/Charles_Hughes_(California)",
+    "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Charles_Hughes_California.jpeg"
+  },
+  {
+    "id": "ocd-person/00154c51-b89d-484f-80c0-b0744571d99b",
+    "name": "Chris Duncan",
+    "chamber": "senate",
+    "party": "D",
+    "district": "36",
+    "bioUrl": "https://ballotpedia.org/Chris_Duncan_(California)",
+    "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/ChrisDuncan_20260928_233209_60049_1.jpg"
+  },
+  {
+    "id": "ocd-person/df7cb593-146c-4e5f-81c5-297b2e1589fb",
+    "name": "Chris Kluwe",
+    "chamber": "house",
+    "party": "D",
+    "district": "72",
+    "bioUrl": "https://ballotpedia.org/Chris_Kluwe",
+    "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Untitled-design-2026-05-19T001149_178_20260519_071456_34739.png"
+  },
+  {
     "id": "ocd-person/84a80bdb-37d5-4f52-8f55-e116fb97ca58",
     "name": "Chris Rogers",
     "chamber": "house",
@@ -216,6 +261,15 @@
     "imageUrl": "https://calearninglab.org/wp-content/uploads/2024/09/Emcee-Christopher-Cabaldon-488x559.png"
   },
   {
+    "id": "ocd-person/2647a4c5-8e4f-4453-9393-a9685787cca5",
+    "name": "Clarissa Cervantes",
+    "chamber": "house",
+    "party": "D",
+    "district": "58",
+    "bioUrl": "https://www.riversideca.gov/council/wards/ward-2",
+    "imageUrl": "https://img.legistorm.com/people/308/138308.jpg?rand=13311"
+  },
+  {
     "id": "ocd-person/e351eaa3-8aa1-4f26-a8ff-2a260a0ad383",
     "name": "Corey Jackson",
     "chamber": "house",
@@ -236,9 +290,9 @@
   {
     "id": "ocd-person/32e06e60-77ac-4c5e-af1e-2110b602dc97",
     "name": "Damon Connolly",
-    "chamber": "house",
+    "chamber": "senate",
     "party": "D",
-    "district": "12",
+    "district": "2",
     "bioUrl": "https://www.assembly.ca.gov/assemblymembers",
     "imageUrl": "https://webapi.assembly.ca.gov/district-media/assets/members/assembly_member_12.jpg"
   },
@@ -270,6 +324,15 @@
     "imageUrl": "https://webapi.assembly.ca.gov/district-media/assets/members/assembly_member_80.jpg"
   },
   {
+    "id": "ocd-person/bc8d52f0-bbef-4d3c-bf10-e260aeb84309",
+    "name": "David Couch",
+    "chamber": "house",
+    "party": "R",
+    "district": "32",
+    "bioUrl": "https://ballotpedia.org/David_Couch",
+    "imageUrl": "https://img.legistorm.com/people/743/138743.jpg?rand=13253"
+  },
+  {
     "id": "ocd-person/748ce69c-a2bc-41a7-95e2-b09fba6e5ecd",
     "name": "David Tangipa",
     "chamber": "house",
@@ -288,13 +351,13 @@
     "imageUrl": "https://webapi.assembly.ca.gov/district-media/assets/members/assembly_member_30.jpg"
   },
   {
-    "id": "ocd-person/0c4e1b43-c3d7-4a13-87c4-92e29903cb73",
-    "name": "Diane Dixon",
+    "id": "ocd-person/a4ab5bff-9dee-49c5-8221-7e9d3e9630c5",
+    "name": "Deborah Klein Lopez",
     "chamber": "house",
-    "party": "R",
-    "district": "72",
-    "bioUrl": "https://www.assembly.ca.gov/assemblymembers",
-    "imageUrl": "https://webapi.assembly.ca.gov/district-media/assets/members/assembly_member_72.jpg"
+    "party": "D",
+    "district": "42",
+    "bioUrl": "https://www.agourahillscity.gov/business_detail_T4_R512.php",
+    "imageUrl": "https://patch.com/img/cdn20/users/25354686/20221007/011702/styles/patch_image/public/untitled-design-11___07131604617.jpg"
   },
   {
     "id": "ocd-person/20c72bef-f518-4677-bbcb-83c502c36ede",
@@ -304,6 +367,15 @@
     "district": "21",
     "bioUrl": "https://www.assembly.ca.gov/assemblymembers/21",
     "imageUrl": "https://webapi.assembly.ca.gov/district-media/assets/members/assembly_member_21.jpg"
+  },
+  {
+    "id": "ocd-person/61dacf61-1d4e-4309-85cf-830795b8dd56",
+    "name": "Dominique Belza",
+    "chamber": "house",
+    "party": "R",
+    "district": "3",
+    "bioUrl": "https://ballotpedia.org/Dom_Belza",
+    "imageUrl": "https://static.wixstatic.com/media/dbead1_869a93b8aaea408da513a173fb605206~mv2.jpg/v1/fill/w_160,h_160,al_c,q_80,usm_0.66_1.00_0.01,enc_auto/Dominique%20-%20cropped.jpg"
   },
   {
     "id": "ocd-person/19f694d8-b409-40e5-9f87-d8e3e84afc7f",
@@ -317,11 +389,11 @@
   {
     "id": "ocd-person/d2a8e29a-5eac-4e2a-a686-d1bdb04927e7",
     "name": "Esmeralda Soria",
-    "chamber": "house",
+    "chamber": "senate",
     "party": "D",
-    "district": "27",
-    "bioUrl": "https://www.assembly.ca.gov/assemblymembers",
-    "imageUrl": "https://webapi.assembly.ca.gov/district-media/assets/members/assembly_member_27.jpg"
+    "district": "14",
+    "bioUrl": "https://sd14.senate.ca.gov/",
+    "imageUrl": "https://sd14.senate.ca.gov/sites/sd14.senate.ca.gov/files/website/home_about.webp"
   },
   {
     "id": "ocd-person/2944d19a-c288-4f32-b6a0-72e35f48e570",
@@ -331,15 +403,6 @@
     "district": "28",
     "bioUrl": "https://women.ca.gov/gail-pellerin",
     "imageUrl": "https://webapi.assembly.ca.gov/district-media/assets/members/assembly_member_28.jpg"
-  },
-  {
-    "id": "ocd-person/50e55c91-8b18-45ea-a074-bf500e7a299e",
-    "name": "Greg Wallis",
-    "chamber": "house",
-    "party": "R",
-    "district": "47",
-    "bioUrl": "https://www.assembly.ca.gov/assemblymembers",
-    "imageUrl": "https://webapi.assembly.ca.gov/district-media/assets/members/assembly_member_47.jpg"
   },
   {
     "id": "ocd-person/57f76b8e-63ba-4aa7-93c9-0b0853ce2279",
@@ -378,6 +441,24 @@
     "imageUrl": "https://www.senate.ca.gov/sites/senate.ca.gov/files/senator_photos/stern.jpg"
   },
   {
+    "id": "ocd-person/8087448a-a654-458b-9951-e9649020f95b",
+    "name": "Hipolito Cerros",
+    "chamber": "house",
+    "party": "D",
+    "district": "33",
+    "bioUrl": "https://ballotpedia.org/Hipolito_Cerros",
+    "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Hipolito_Cerros_20260325_085751.jpeg"
+  },
+  {
+    "id": "ocd-person/63622320-288f-43ef-bf55-8a5e3006371f",
+    "name": "Ida Obeso-Martinez",
+    "chamber": "house",
+    "party": "D",
+    "district": "36",
+    "bioUrl": "https://ballotpedia.org/Ida_Obeso-Martinez",
+    "imageUrl": "https://www.imperial.ca.gov/ImageRepository/Document?documentID=772"
+  },
+  {
     "id": "ocd-person/e9e56c3e-1c7d-4eab-a3ac-35cfc7c6a651",
     "name": "Isaac Bryan",
     "chamber": "house",
@@ -387,13 +468,13 @@
     "imageUrl": "https://webapi.assembly.ca.gov/district-media/assets/members/assembly_member_55.jpg"
   },
   {
-    "id": "ocd-person/e7ad99fd-fda5-4114-af3e-320f5be9be3c",
-    "name": "Jacqui Irwin",
+    "id": "ocd-person/b1a29eb8-4e76-48f6-94bb-b4ade902445f",
+    "name": "Jackie Elward",
     "chamber": "house",
     "party": "D",
-    "district": "42",
-    "bioUrl": "https://www.assembly.ca.gov/assemblymembers/42",
-    "imageUrl": "https://webapi.assembly.ca.gov/district-media/assets/members/assembly_member_42.jpg"
+    "district": "12",
+    "bioUrl": "https://a12.asmdc.org/",
+    "imageUrl": "https://a12.asmdc.org/sites/elward.asmdc.org/files/AD12_WebsiteHero_1000x800.jpg"
   },
   {
     "id": "ocd-person/156660b1-4c3f-45e3-8384-53cda60d7ea5",
@@ -403,24 +484,6 @@
     "district": "45",
     "bioUrl": "https://www.assembly.ca.gov/assemblymembers/45",
     "imageUrl": "https://webapi.assembly.ca.gov/district-media/assets/members/assembly_member_45.jpg"
-  },
-  {
-    "id": "ocd-person/b08199e4-63d9-4bd4-9be3-99e628fa7059",
-    "name": "Jasmeet Bains",
-    "chamber": "house",
-    "party": "D",
-    "district": "35",
-    "bioUrl": "https://www.assembly.ca.gov/assemblymembers/35",
-    "imageUrl": "https://webapi.assembly.ca.gov/district-media/assets/members/assembly_member_35.jpg"
-  },
-  {
-    "id": "ocd-person/552b5bf7-472d-48a4-bb9a-132c1f044737",
-    "name": "Jeff Gonzalez",
-    "chamber": "house",
-    "party": "R",
-    "district": "36",
-    "bioUrl": "https://www.assembly.ca.gov/assemblymembers/36",
-    "imageUrl": "https://californiaglobe.com/wp-content/uploads/2024/10/Screenshot-2024-10-03-at-7.03.49%E2%80%AFAM-708x642.png"
   },
   {
     "id": "ocd-person/e9733632-df5d-48b4-b4a3-4768e7dcb5f7",
@@ -459,13 +522,13 @@
     "imageUrl": "https://storage.googleapis.com/enview-dev-public-general/legislative-people-photos/158655.jpg"
   },
   {
-    "id": "ocd-person/e2da0f08-1bd8-4ac2-95f1-002870238527",
-    "name": "Joaquin Arambula",
+    "id": "ocd-person/c0579947-39e0-4a80-9eb1-e05d13b236f0",
+    "name": "Jessie Lopez",
     "chamber": "house",
     "party": "D",
-    "district": "31",
-    "bioUrl": "https://assembly.ca.gov/assemblymembers",
-    "imageUrl": "https://webapi.assembly.ca.gov/district-media/assets/members/assembly_member_31.jpg"
+    "district": "68",
+    "bioUrl": "https://www.santa-ana.org/jessie-lopez/",
+    "imageUrl": "https://img.legistorm.com/people/461/138461.jpg?rand=18356"
   },
   {
     "id": "ocd-person/c7a404d9-03f7-4e82-b730-1623da31d4cc",
@@ -522,15 +585,6 @@
     "imageUrl": "https://webapi.assembly.ca.gov/district-media/assets/members/assembly_member_69.jpg"
   },
   {
-    "id": "ocd-person/71aa54c0-3fad-499c-928e-ffbb692a970b",
-    "name": "Joshua Hoover",
-    "chamber": "house",
-    "party": "R",
-    "district": "7",
-    "bioUrl": "https://www.assembly.ca.gov/assemblymembers",
-    "imageUrl": "https://webapi.assembly.ca.gov/district-media/assets/members/assembly_member_07.jpg"
-  },
-  {
     "id": "ocd-person/dfb00d6c-1d0d-410f-8a06-d54841495a62",
     "name": "Juan Alanis",
     "chamber": "house",
@@ -585,13 +639,13 @@
     "imageUrl": "https://storage.googleapis.com/enview-dev-public-general/legislative-people-photos/6409.jpg"
   },
   {
-    "id": "ocd-person/1b3ac39e-7b50-4263-bd1d-add1e91d71b9",
-    "name": "Laurie Davies",
+    "id": "ocd-person/4a07e5e1-82c0-41fe-ad56-48f36ad9b51e",
+    "name": "Leila Namvar",
     "chamber": "house",
-    "party": "R",
-    "district": "74",
-    "bioUrl": "https://assembly.ca.gov/assemblymembers",
-    "imageUrl": "https://webapi.assembly.ca.gov/district-media/assets/members/assembly_member_74.jpg"
+    "party": "D",
+    "district": "47",
+    "bioUrl": "https://ballotpedia.org/Leila_Namvar",
+    "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Leila_Namvar_20260508_035047.jpeg"
   },
   {
     "id": "ocd-person/cb6cc457-59f8-4dd8-aeb5-691c3795ffb7",
@@ -601,15 +655,6 @@
     "district": "33",
     "bioUrl": "https://sd33.senate.ca.gov/",
     "imageUrl": "https://www.senate.ca.gov/sites/senate.ca.gov/files/senator_photos/senator-lena-gonzalez.jpg"
-  },
-  {
-    "id": "ocd-person/06d4d543-2374-436f-978d-b924c7ec7d53",
-    "name": "Leticia Castillo",
-    "chamber": "house",
-    "party": "R",
-    "district": "58",
-    "bioUrl": "https://www.assembly.ca.gov/assemblymembers/58",
-    "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/May162022532PM_104500298_0304E3268B78420096DFCD3FA3DB99B7-min.jpeg"
   },
   {
     "id": "ocd-person/ed58ae30-ffe5-4395-9353-141e4018cbe3",
@@ -657,13 +702,13 @@
     "imageUrl": "https://lettersandscience.ucdavis.edu/sites/g/files/dgvnsk15706/files/styles/sf_profile/public/images/person/Maggy%20Krell.jpeg?h=a7e6d17b&itok=kwhSUK6x"
   },
   {
-    "id": "ocd-person/b3f55460-f87b-4db4-b6a5-35a735f34076",
-    "name": "Mar\\xEDa Elena Durazo",
+    "id": "ocd-person/36022f4d-7a76-4709-b0b5-4b85b34fd9ad",
+    "name": "Mara Elliott",
     "chamber": "senate",
     "party": "D",
-    "district": "26",
-    "bioUrl": "https://sd26.senate.ca.gov/",
-    "imageUrl": "https://www.senate.ca.gov/sites/senate.ca.gov/files/senator_photos/senator_durazo.jpg"
+    "district": "40",
+    "bioUrl": "https://ballotpedia.org/Mara_Elliott",
+    "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Mara_elliott.jpg"
   },
   {
     "id": "ocd-person/24facf9e-7fb1-4475-9120-05cd0145c7c1",
@@ -675,15 +720,6 @@
     "imageUrl": "https://webapi.assembly.ca.gov/district-media/assets/members/assembly_member_23.jpg"
   },
   {
-    "id": "ocd-person/b6907bd6-05e1-44a4-bfc6-db4b672ff8b4",
-    "name": "Marie Alvarado-Gil",
-    "chamber": "senate",
-    "party": "R",
-    "district": "4",
-    "bioUrl": "https://sd04.senate.ca.gov/",
-    "imageUrl": "https://www.senate.ca.gov/sites/senate.ca.gov/files/senator_photos/alvarado-gill_marie_d-04.jpg"
-  },
-  {
     "id": "ocd-person/4a6f5a5d-275e-4fb2-a8bf-bb1272d4dfbb",
     "name": "Mark Gonz\\xE1lez",
     "chamber": "house",
@@ -691,6 +727,15 @@
     "district": "54",
     "bioUrl": "https://www.assembly.ca.gov/assemblymembers/54",
     "imageUrl": "https://www.sgvtribune.com/wp-content/uploads/2024/10/LDN-L-ELX-VG-ASSMD54-GONZALEZ.jpg?w=520"
+  },
+  {
+    "id": "ocd-person/31574933-bec3-49fe-b08d-0714c7d6af94",
+    "name": "Mark Pulido",
+    "chamber": "house",
+    "party": "D",
+    "district": "67",
+    "bioUrl": "https://www.linkedin.com/in/markpulido",
+    "imageUrl": "https://www.cerritos.gov/media/wfllq1oh/pulido-800x1000.jpg?width=1200&height=1600&v=1db9f434a8f6ba0&format=webp"
   },
   {
     "id": "ocd-person/cc6eb833-e16b-472a-83ec-31e7df1b1cd9",
@@ -747,24 +792,6 @@
     "imageUrl": "https://webapi.assembly.ca.gov/district-media/assets/members/assembly_member_49.jpg"
   },
   {
-    "id": "ocd-person/404dbee4-6b74-4249-ab26-9644cab7c7d5",
-    "name": "Mike Gipson",
-    "chamber": "house",
-    "party": "D",
-    "district": "65",
-    "bioUrl": "https://www.assembly.ca.gov/assemblymembers/65",
-    "imageUrl": "https://webapi.assembly.ca.gov/district-media/assets/members/assembly_member_65.jpg"
-  },
-  {
-    "id": "ocd-person/a1394aeb-094a-4fc0-b4d5-005104ceddc0",
-    "name": "Mike McGuire",
-    "chamber": "senate",
-    "party": "D",
-    "district": "2",
-    "bioUrl": "https://sd02.senate.ca.gov/",
-    "imageUrl": "https://www.senate.ca.gov/sites/senate.ca.gov/files/senator_photos/mcguire-mike.jpg"
-  },
-  {
     "id": "ocd-person/e924a3ec-c7c0-4094-8504-7611bcf8979f",
     "name": "Monique Lim\\xF3n",
     "chamber": "senate",
@@ -783,6 +810,15 @@
     "imageUrl": "https://webapi.assembly.ca.gov/district-media/assets/members/assembly_member_63.jpg"
   },
   {
+    "id": "ocd-person/4cd67fb6-cd02-46f4-b3f2-9944776f9376",
+    "name": "Nathan Magsig",
+    "chamber": "senate",
+    "party": "R",
+    "district": "12",
+    "bioUrl": "https://www.fresnocountyca.gov/Departments/Board-of-Supervisors/Supervisor-Nathan-Magsig",
+    "imageUrl": "https://img.legistorm.com/people/675/138675.jpg?rand=850823"
+  },
+  {
     "id": "ocd-person/06ae0707-255b-4af9-8e3e-c940e8f29600",
     "name": "Nick Schultz",
     "chamber": "house",
@@ -799,6 +835,24 @@
     "district": "26",
     "bioUrl": "https://www.assembly.ca.gov/assemblymembers/26",
     "imageUrl": "http://www.fhda.edu/_images/PatrickAhrens2018.jpg"
+  },
+  {
+    "id": "ocd-person/a61e96ca-91a6-48ca-95cb-6505b1864978",
+    "name": "Paul Seo",
+    "chamber": "house",
+    "party": "D",
+    "district": "66",
+    "bioUrl": "https://www.rpvca.gov/1582/Councilmember-Paul-Seo",
+    "imageUrl": "https://www.rpvca.gov/ImageRepository/Document?documentID=20164"
+  },
+  {
+    "id": "ocd-person/6c8e9b1d-10bc-48c5-8251-eb43a955ae1e",
+    "name": "Paula Swift",
+    "chamber": "house",
+    "party": "D",
+    "district": "70",
+    "bioUrl": "https://ballotpedia.org/Paula_Swift",
+    "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Paula_Swift_20250524_123758.jpeg"
   },
   {
     "id": "ocd-person/6ba768a4-2756-42b5-a5c5-f6b8b5db0491",
@@ -900,6 +954,15 @@
     "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/SadeElhawary2024.jpeg"
   },
   {
+    "id": "ocd-person/7d41c8a3-f2b2-492d-9707-e5d6ff8766c9",
+    "name": "Sara Hernandez",
+    "chamber": "senate",
+    "party": "D",
+    "district": "26",
+    "bioUrl": "https://ballotpedia.org/Sara_Hernandez",
+    "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/SaraHernandez2022.jpg"
+  },
+  {
     "id": "ocd-person/aa59bbc8-0f05-4974-a88a-2e805deb26b4",
     "name": "Sasha P\\xE9rez",
     "chamber": "senate",
@@ -907,6 +970,15 @@
     "district": "25",
     "bioUrl": "https://sd25.senate.ca.gov/",
     "imageUrl": "https://www.cityofalhambra.org/ImageRepository/Document?documentId=1262"
+  },
+  {
+    "id": "ocd-person/6cc3952c-cd81-46c8-ac77-925a799aaeea",
+    "name": "Scott Sakakihara",
+    "chamber": "senate",
+    "party": "D",
+    "district": "10",
+    "bioUrl": "https://ballotpedia.org/Scott_Sakakihara",
+    "imageUrl": "https://images.squarespace-cdn.com/content/v1/668aecff77312b4f3b9cd8bd/b94e3e66-4d4f-4c3c-860c-79951f314f3a/Scott+Sakakihara.jpg?format=2500w"
   },
   {
     "id": "ocd-person/de84277e-1c23-4036-bd64-b27c310a1c0e",
@@ -918,31 +990,13 @@
     "imageUrl": "https://www.senate.ca.gov/sites/senate.ca.gov/files/senator_photos/wiener.jpg"
   },
   {
-    "id": "ocd-person/b4b8e8fb-831b-4cae-9081-b8f75477fcd0",
-    "name": "Shannon Grove",
-    "chamber": "senate",
-    "party": "R",
-    "district": "12",
-    "bioUrl": "https://senate.ca.gov/sd12",
-    "imageUrl": "https://www.senate.ca.gov/sites/senate.ca.gov/files/senator_photos/grove_hs_0625_lls.jpg"
-  },
-  {
-    "id": "ocd-person/840aa009-3ae4-4484-b9f0-5c5f5060e7db",
-    "name": "Sharon Quirk-Silva",
+    "id": "ocd-person/8a63359b-204f-46a0-a521-f13b1addedd2",
+    "name": "Sergio Farias",
     "chamber": "house",
     "party": "D",
-    "district": "67",
-    "bioUrl": "https://assembly.ca.gov/assemblymembers",
-    "imageUrl": "https://webapi.assembly.ca.gov/district-media/assets/members/assembly_member_67.jpg"
-  },
-  {
-    "id": "ocd-person/01fddc24-a5ac-40b7-a9e1-80e918fee609",
-    "name": "Stan Ellis",
-    "chamber": "house",
-    "party": "R",
-    "district": "32",
-    "bioUrl": "https://www.assembly.ca.gov/assemblymembers/32",
-    "imageUrl": "https://webapi.assembly.ca.gov/district-media/assets/members/assembly_member_32.jpg"
+    "district": "74",
+    "bioUrl": "https://ballotpedia.org/Sergio_Farias",
+    "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Sergio_Farias.jpg"
   },
   {
     "id": "ocd-person/62102f53-b531-4290-9699-05a0d7687cae",
@@ -1024,41 +1078,5 @@
     "district": "61",
     "bioUrl": "https://www.assembly.ca.gov/assemblymembers",
     "imageUrl": "https://webapi.assembly.ca.gov/district-media/assets/members/assembly_member_61.jpg"
-  },
-  {
-    "id": "ocd-person/a8879d70-713c-4d0c-b723-77d0e96c18df",
-    "name": "Tom Lackey",
-    "chamber": "house",
-    "party": "R",
-    "district": "34",
-    "bioUrl": "https://assembly.ca.gov/assemblymembers",
-    "imageUrl": "https://webapi.assembly.ca.gov/district-media/assets/members/assembly_member_34.jpg"
-  },
-  {
-    "id": "ocd-person/cecabb81-51ab-46f5-9815-cc3486da0632",
-    "name": "Tom Umberg",
-    "chamber": "senate",
-    "party": "D",
-    "district": "34",
-    "bioUrl": "https://sd34.senate.ca.gov/",
-    "imageUrl": "https://www.senate.ca.gov/sites/senate.ca.gov/files/senator_photos/senator_umberg.jpg"
-  },
-  {
-    "id": "ocd-person/3dae8bef-7fb2-40a0-afee-78d79212521b",
-    "name": "Tony Strickland",
-    "chamber": "senate",
-    "party": "R",
-    "district": "36",
-    "bioUrl": "https://sr36.senate.ca.gov/",
-    "imageUrl": "http://votesmart.org/canphoto/16765.jpg"
-  },
-  {
-    "id": "ocd-person/75229920-399d-4216-9b76-c27ea398665a",
-    "name": "Tri Ta",
-    "chamber": "house",
-    "party": "R",
-    "district": "70",
-    "bioUrl": "https://www.assembly.ca.gov/assemblymembers",
-    "imageUrl": "https://webapi.assembly.ca.gov/district-media/assets/members/assembly_member_70.jpg"
   }
 ]

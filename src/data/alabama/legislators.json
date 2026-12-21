@@ -27,6 +27,15 @@
     "imageUrl": "https://www.legislature.state.al.us/pdf/house/members/Baker_66.png"
   },
   {
+    "id": "ocd-person/daa5180c-f2cf-4d46-b9b3-3c415f871e24",
+    "name": "Alicia Escott Lumpkin",
+    "chamber": "house",
+    "party": "D",
+    "district": "60",
+    "bioUrl": "https://alaleg.gov/house/leaders-and-members/alicia-escott-lumpkin",
+    "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Alicia_Escott_Lumpkin_20260416_124751.jpg"
+  },
+  {
     "id": "ocd-person/3f96a690-e9a3-4774-8484-49a5a079b18c",
     "name": "Allen Treadaway",
     "chamber": "house",
@@ -36,13 +45,13 @@
     "imageUrl": "https://www.legislature.state.al.us/pdf/house/members/Treadaway_51.png"
   },
   {
-    "id": "ocd-person/84d43460-8578-4b85-b2ee-7f6849e270d8",
-    "name": "Andrew Jones",
-    "chamber": "senate",
-    "party": "R",
-    "district": "10",
-    "bioUrl": "https://alison.legislature.state.al.us/senate-leaders-members",
-    "imageUrl": "https://www.legislature.state.al.us/pdf/senate/members/Jones_10.png"
+    "id": "ocd-person/1e9ae951-d8ff-40ec-9e3a-11cc3004ca5b",
+    "name": "Ally Montgomery",
+    "chamber": "house",
+    "party": "D",
+    "district": "25",
+    "bioUrl": "https://alaleg.gov/house/leaders-and-members/allison-montgomery",
+    "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/AllisonMontgomery26.jpg"
   },
   {
     "id": "ocd-person/c128ed12-dd1b-4b5f-8c64-9d86bf9d6580",
@@ -90,15 +99,6 @@
     "imageUrl": "https://www.legislature.state.al.us/pdf/senate/members/Orr_3.png"
   },
   {
-    "id": "ocd-person/a1033b9f-f53e-46b8-ab4e-508d87e0d8e8",
-    "name": "Barbara Boyd",
-    "chamber": "house",
-    "party": "D",
-    "district": "32",
-    "bioUrl": "https://alison.legislature.state.al.us/house-leaders-members",
-    "imageUrl": "https://www.legislature.state.al.us/pdf/house/members/Boyd_32.png"
-  },
-  {
     "id": "ocd-person/375419e1-4626-4a9a-92ed-15962de5be09",
     "name": "Barbara Drummond",
     "chamber": "house",
@@ -144,6 +144,15 @@
     "imageUrl": "https://www.legislature.state.al.us/pdf/house/members/Lamb_62.png"
   },
   {
+    "id": "ocd-person/9f2282d0-f037-4297-9263-d40bf56483c1",
+    "name": "Bill Morris",
+    "chamber": "house",
+    "party": "R",
+    "district": "50",
+    "bioUrl": "https://alaleg.gov/house/leaders-and-members/bill-morris",
+    "imageUrl": "https://images.ivoterguide.com/candidates/090152.jpg"
+  },
+  {
     "id": "ocd-person/38c5b433-f53c-4073-a2da-a969e4c31696",
     "name": "Billy Beasley",
     "chamber": "senate",
@@ -153,15 +162,6 @@
     "imageUrl": "https://www.legislature.state.al.us/pdf/senate/members/Beasley_28.png"
   },
   {
-    "id": "ocd-person/03d6bca3-9630-4173-a3c0-4ab4b5aaaedb",
-    "name": "Bob Fincher",
-    "chamber": "house",
-    "party": "R",
-    "district": "37",
-    "bioUrl": "https://alison.legislature.state.al.us/house-leaders-members",
-    "imageUrl": "https://www.legislature.state.al.us/pdf/house/members/Fincher_37.png"
-  },
-  {
     "id": "ocd-person/6e6d5e12-363b-42dc-b0d1-191c82aa6493",
     "name": "Bobby Singleton",
     "chamber": "senate",
@@ -169,15 +169,6 @@
     "district": "24",
     "bioUrl": "https://alison.legislature.state.al.us/senate-leaders-members",
     "imageUrl": "https://www.legislature.state.al.us/pdf/senate/members/Singleton_24.png"
-  },
-  {
-    "id": "ocd-person/def57a9e-a907-4e62-b990-41dc19661c06",
-    "name": "Brett Easterbrook",
-    "chamber": "house",
-    "party": "R",
-    "district": "65",
-    "bioUrl": "https://alison.legislature.state.al.us/house-leaders-members",
-    "imageUrl": "https://www.legislature.state.al.us/pdf/house/members/Easterbrook_65.png"
   },
   {
     "id": "ocd-person/aaffbe89-25dd-4454-85f7-81e4ed89c749",
@@ -315,13 +306,13 @@
     "imageUrl": "https://www.legislature.state.al.us/pdf/house/members/Travis_72.png"
   },
   {
-    "id": "ocd-person/c58c02cd-0f5c-4454-b5d9-6eb0e604ea25",
-    "name": "Dan Roberts",
-    "chamber": "senate",
+    "id": "ocd-person/e64c9673-34d6-408d-b7fb-1479220552b2",
+    "name": "Danielle Duggar",
+    "chamber": "house",
     "party": "R",
-    "district": "15",
-    "bioUrl": "https://alison.legislature.state.al.us/senate-leaders-members",
-    "imageUrl": "https://www.legislature.state.al.us/pdf/senate/members/Roberts_15.png"
+    "district": "96",
+    "bioUrl": "https://alaleg.gov/house/leaders-and-members/danielle-duggar",
+    "imageUrl": "https://static.wixstatic.com/media/01ef68_adbfb714eb7e4de383400ba5e0cb14b8~mv2.png/v1/crop/x_31,y_95,w_453,h_405/fill/w_542,h_486,al_c,lg_1,q_85,enc_avif,quality_auto/Untitled%20design%20(6).png"
   },
   {
     "id": "ocd-person/749e2cb2-e087-4920-aea3-b40d28f56db5",
@@ -367,6 +358,15 @@
     "district": "34",
     "bioUrl": "https://alison.legislature.state.al.us/house-leaders-members",
     "imageUrl": "https://www.legislature.state.al.us/pdf/house/members/Standridge_34.png"
+  },
+  {
+    "id": "ocd-person/a769ea06-5810-4ee0-b4c1-b342ceca178f",
+    "name": "Debra Foster",
+    "chamber": "house",
+    "party": "D",
+    "district": "32",
+    "bioUrl": "https://alaleg.gov/house/leaders-and-members/debra-foster",
+    "imageUrl": "https://images.cloud.realogyprod.com/agent/P00200000FNctNX6fYh20qtt9k99nLYPocIUztrJ/60b7bb8652044695ae45eb18fcfb5a00.jpg?format=webp&quality=70&width=840"
   },
   {
     "id": "ocd-person/ef19bb65-dc3c-4815-ac71-b1ffd9abf28b",
@@ -432,6 +432,15 @@
     "imageUrl": "https://www.legislature.state.al.us/pdf/senate/members/Allen_21.png"
   },
   {
+    "id": "ocd-person/37155101-e989-471e-9f52-08c5054efb42",
+    "name": "GiGi Hayes",
+    "chamber": "house",
+    "party": "D",
+    "district": "52",
+    "bioUrl": "https://alaleg.gov/house/leaders-and-members/gigi-hayes",
+    "imageUrl": "https://irp.cdn-website.com/d1ee5a73/dms3rep/multi/opt/IMG_21632-1920w.JPG"
+  },
+  {
     "id": "ocd-person/08fce57e-b511-4572-bcb8-7c712d8e7d05",
     "name": "Ginny Shaver",
     "chamber": "house",
@@ -439,24 +448,6 @@
     "district": "39",
     "bioUrl": "https://alison.legislature.state.al.us/house-leaders-members",
     "imageUrl": "https://www.legislature.state.al.us/pdf/house/members/Shaver_39.png"
-  },
-  {
-    "id": "ocd-person/7b9adc85-fd70-470a-b1bf-44ed412f3ba0",
-    "name": "Greg Albritton",
-    "chamber": "senate",
-    "party": "R",
-    "district": "22",
-    "bioUrl": "https://alison.legislature.state.al.us/senate-leaders-members",
-    "imageUrl": "https://www.legislature.state.al.us/pdf/senate/members/Albritton_22.png"
-  },
-  {
-    "id": "ocd-person/319cc74b-3113-4053-8bda-0e1903227207",
-    "name": "Greg Barnes",
-    "chamber": "house",
-    "party": "R",
-    "district": "13",
-    "bioUrl": "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=barnes",
-    "imageUrl": "https://alison.legislature.state.al.us/files/pdf/house/members/Barnes_13.png"
   },
   {
     "id": "ocd-person/de4c986e-ec06-437e-8d3d-b7ca591606bc",
@@ -477,15 +468,6 @@
     "imageUrl": "https://www.legislature.state.al.us/pdf/senate/members/Waggoner_16.png"
   },
   {
-    "id": "ocd-person/a7e333c5-03f2-4343-9981-956bcc1ea38e",
-    "name": "Jack Williams",
-    "chamber": "senate",
-    "party": "R",
-    "district": "34",
-    "bioUrl": "https://alison.legislature.state.al.us/senate-leaders-members",
-    "imageUrl": "https://www.legislature.state.al.us/pdf/senate/members/Williams_34.png"
-  },
-  {
     "id": "ocd-person/d54b8dfc-7921-4f35-ad22-ad2efdaad100",
     "name": "James Lomax",
     "chamber": "house",
@@ -504,6 +486,24 @@
     "imageUrl": "https://www.legislature.state.al.us/pdf/house/members/Kiel_18.png"
   },
   {
+    "id": "ocd-person/8d69e07f-c30f-4675-8486-da7d714089d9",
+    "name": "Jared Sluss",
+    "chamber": "senate",
+    "party": "D",
+    "district": "7",
+    "bioUrl": "https://alaleg.gov/senate/leaders-and-members/jared-sluss",
+    "imageUrl": "https://assets.civicengine.com/uploads/candidate/headshot/930874/930874.jpg"
+  },
+  {
+    "id": "ocd-person/33474491-0b6a-4e3a-afdf-c99b5d23e561",
+    "name": "Jasmyne Crimiel",
+    "chamber": "house",
+    "party": "D",
+    "district": "74",
+    "bioUrl": "https://alaleg.gov/house/leaders-and-members/jasmyne-crimiel",
+    "imageUrl": "https://www.singletonschreiber.com/assets/images-t1793977176/3875.webp"
+  },
+  {
     "id": "ocd-person/d581a562-c33c-44c0-a707-c21dddf140aa",
     "name": "Jay Hovey",
     "chamber": "senate",
@@ -520,6 +520,15 @@
     "district": "27",
     "bioUrl": "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Ross",
     "imageUrl": "https://education.ua.edu/wp-content/uploads/2023/02/Jeana-Ross.jpg"
+  },
+  {
+    "id": "ocd-person/21bc8577-752c-49db-9c59-bf8799112695",
+    "name": "Jeff Monroe",
+    "chamber": "house",
+    "party": "R",
+    "district": "37",
+    "bioUrl": "https://alaleg.gov/house/leaders-and-members/jeff-monroe",
+    "imageUrl": "https://static.wixstatic.com/media/ee5a5f_aad06afa6c814c1aa3ac21ff8168e627~mv2.jpg/v1/crop/x_0,y_545,w_3600,h_4034/fill/w_433,h_486,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/ee5a5f_aad06afa6c814c1aa3ac21ff8168e627~mv2.jpg"
   },
   {
     "id": "ocd-person/18af5645-53f2-4571-b24d-3173abf2b567",
@@ -558,22 +567,22 @@
     "imageUrl": "https://www.legislature.state.al.us/pdf/house/members/Starnes_88.png"
   },
   {
-    "id": "ocd-person/0d7f5989-df17-4c90-8267-4914f5598712",
-    "name": "Jim Carns",
-    "chamber": "house",
-    "party": "R",
-    "district": "48",
-    "bioUrl": "https://alison.legislature.state.al.us/house-leaders-members",
-    "imageUrl": "https://www.legislature.state.al.us/pdf/house/members/Carns_48.png"
+    "id": "ocd-person/0873ddcb-0c1e-4263-a307-900e5bd57bad",
+    "name": "Jesse Battles",
+    "chamber": "senate",
+    "party": "I",
+    "district": "10",
+    "bioUrl": "https://alaleg.gov/senate/leaders-and-members/jesse-battles",
+    "imageUrl": "https://img.legistorm.com/people/387/220387.jpg?rand=456673"
   },
   {
-    "id": "ocd-person/1fda4118-bfb1-4ffa-b71a-a9d131feec6b",
-    "name": "Jim Hill",
+    "id": "ocd-person/22261963-81bc-433d-96e4-06dd6b30fb25",
+    "name": "Jody Linton",
     "chamber": "house",
     "party": "R",
-    "district": "50",
-    "bioUrl": "https://alison.legislature.state.al.us/house-leaders-members",
-    "imageUrl": "https://www.legislature.state.al.us/pdf/house/members/Hill_50.png"
+    "district": "91",
+    "bioUrl": "https://alaleg.gov/house/leaders-and-members/jody-linton",
+    "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/pic2_20260427_162436_16469.jpg"
   },
   {
     "id": "ocd-person/972dcfd0-f2a2-438b-b5de-276ceb398a91",
@@ -585,6 +594,15 @@
     "imageUrl": "https://www.legislature.state.al.us/pdf/house/members/Lovvorn_79.png"
   },
   {
+    "id": "ocd-person/8aceedf8-2dc8-4a66-a7fe-ee42dd1d5abe",
+    "name": "John Knapp",
+    "chamber": "house",
+    "party": "R",
+    "district": "65",
+    "bioUrl": "https://alaleg.gov/house/leaders-and-members/john-knapp",
+    "imageUrl": "https://al-news.transforms.svdcdn.com/production/images/alabama-political-news-john-knapp.jpg?w=2142&h=1428&auto=compress%2Cformat&fit=crop&crop=focalpoint&fp-x=0.4763&fp-y=0.2701&dm=1790188721&s=cb4da735114774c28b29add7b445d228"
+  },
+  {
     "id": "ocd-person/51b33504-a943-4091-a3bd-f0b8feb124be",
     "name": "Josh Carnley",
     "chamber": "senate",
@@ -594,15 +612,6 @@
     "imageUrl": "https://www.legislature.state.al.us/pdf/senate/members/Carnley_31.png"
   },
   {
-    "id": "ocd-person/73cebf90-bf5a-444a-857e-b5bbddc374bf",
-    "name": "Juandalynn Givan",
-    "chamber": "house",
-    "party": "D",
-    "district": "60",
-    "bioUrl": "https://alison.legislature.state.al.us/house-leaders-members",
-    "imageUrl": "https://www.legislature.state.al.us/pdf/house/members/Givan_60.png"
-  },
-  {
     "id": "ocd-person/e259674a-2a78-4423-b8d0-3d759ee90912",
     "name": "Keith Kelley",
     "chamber": "senate",
@@ -610,15 +619,6 @@
     "district": "12",
     "bioUrl": "https://alison.legislature.state.al.us/senate-leaders-members",
     "imageUrl": "https://www.legislature.state.al.us/pdf/senate/members/Kelley_12.png"
-  },
-  {
-    "id": "ocd-person/441922a8-63c1-498b-9de5-f5ee85d9dcf3",
-    "name": "Kelvin Datcher",
-    "chamber": "house",
-    "party": "D",
-    "district": "52",
-    "bioUrl": "https://ballotpedia.org/Kelvin_Datcher",
-    "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Kelvin_Datcher_20240808_092142.jpeg"
   },
   {
     "id": "ocd-person/0e1643ee-370a-499d-80df-96116d63c216",
@@ -693,15 +693,6 @@
     "imageUrl": "https://www.legislature.state.al.us/pdf/house/members/Hall_19.png"
   },
   {
-    "id": "ocd-person/f2489dbf-ac57-427f-8200-4cf6e6610980",
-    "name": "Leigh Hulsey",
-    "chamber": "house",
-    "party": "R",
-    "district": "15",
-    "bioUrl": "https://alison.legislature.state.al.us/house-leaders-members",
-    "imageUrl": "https://www.legislature.state.al.us/pdf/house/members/Hulsey_15.png"
-  },
-  {
     "id": "ocd-person/8ffbb88c-c323-436f-aab0-91a41bf6c8dd",
     "name": "Linda Coleman-Madison",
     "chamber": "senate",
@@ -709,6 +700,15 @@
     "district": "20",
     "bioUrl": "https://alison.legislature.state.al.us/senate-leaders-members",
     "imageUrl": "https://www.legislature.state.al.us/pdf/senate/members/Coleman-Madison_20.png"
+  },
+  {
+    "id": "ocd-person/d6600e87-17cc-48b7-8426-4187ec386a08",
+    "name": "Lloyd Peeples",
+    "chamber": "house",
+    "party": "R",
+    "district": "48",
+    "bioUrl": "https://alaleg.gov/house/leaders-and-members/lloyd-peeples",
+    "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Lloyd_Peeples_20251116_051718.jpeg"
   },
   {
     "id": "ocd-person/5071243c-3e2d-4acb-ac8d-0d3a8af3eb8a",
@@ -774,15 +774,6 @@
     "imageUrl": "https://www.legislature.state.al.us/pdf/house/members/Moore_59.png"
   },
   {
-    "id": "ocd-person/52046189-0464-4140-9cdf-b6c66312d49d",
-    "name": "Matt Simpson",
-    "chamber": "house",
-    "party": "R",
-    "district": "96",
-    "bioUrl": "https://alison.legislature.state.al.us/house-leaders-members",
-    "imageUrl": "https://www.legislature.state.al.us/pdf/house/members/Simpson_96.png"
-  },
-  {
     "id": "ocd-person/e6c4edb0-48af-4db8-aa0a-57570f0aef1e",
     "name": "Matt Woods",
     "chamber": "senate",
@@ -801,6 +792,15 @@
     "imageUrl": "https://www.legislature.state.al.us/pdf/house/members/Hammett_92.png"
   },
   {
+    "id": "ocd-person/c513be59-f918-49b8-9705-37928af603c4",
+    "name": "Maurice McCaney",
+    "chamber": "house",
+    "party": "R",
+    "district": "1",
+    "bioUrl": "https://alaleg.gov/house/leaders-and-members/maurice-mccaney",
+    "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/mmccaney.png"
+  },
+  {
     "id": "ocd-person/764f926b-598f-458e-84c4-5cc13c2302e5",
     "name": "Merika Coleman",
     "chamber": "senate",
@@ -808,6 +808,15 @@
     "district": "19",
     "bioUrl": "https://alison.legislature.state.al.us/senate-leaders-members",
     "imageUrl": "https://www.legislature.state.al.us/pdf/senate/members/Coleman_19.png"
+  },
+  {
+    "id": "ocd-person/624cef3e-d98e-4354-8e79-c3089508e3e8",
+    "name": "Mike Elliott",
+    "chamber": "house",
+    "party": "R",
+    "district": "13",
+    "bioUrl": "https://alaleg.gov/house/leaders-and-members/mike-elliott",
+    "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Mike_Elliott_Alabama_2_2026-10-14_184640.jpeg"
   },
   {
     "id": "ocd-person/c2e0fa74-36df-4d34-8203-962c546442fa",
@@ -855,6 +864,15 @@
     "imageUrl": "https://www.legislature.state.al.us/pdf/house/members/Rafferty_54.png"
   },
   {
+    "id": "ocd-person/53f86ea7-5838-465e-afae-03406e3ab67e",
+    "name": "Nell Brown",
+    "chamber": "house",
+    "party": "D",
+    "district": "15",
+    "bioUrl": "https://alaleg.gov/house/leaders-and-members/nell-brown",
+    "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Nell_Brown.jpeg"
+  },
+  {
     "id": "ocd-person/3a86c192-f9b1-4b58-9f5b-2119d1fe4e0d",
     "name": "Norman Crow",
     "chamber": "house",
@@ -880,6 +898,15 @@
     "district": "4",
     "bioUrl": "https://alison.legislature.state.al.us/house-leaders-members",
     "imageUrl": "https://www.legislature.state.al.us/pdf/house/members/Moore_4.png"
+  },
+  {
+    "id": "ocd-person/aa719c3f-ebb7-4338-85e7-79bc6c0ad38c",
+    "name": "Patrick Johnson",
+    "chamber": "house",
+    "party": "R",
+    "district": "8",
+    "bioUrl": "https://alaleg.gov/house/leaders-and-members/patrick-johnson",
+    "imageUrl": "https://assets.civicengine.com/uploads/candidate/headshot/652923/652923.jpg"
   },
   {
     "id": "ocd-person/19244bfa-5953-4304-8955-cc58d0c5d16d",
@@ -918,31 +945,13 @@
     "imageUrl": "https://www.legislature.state.al.us/pdf/house/members/mcclammy.png"
   },
   {
-    "id": "ocd-person/397cb6b4-54fe-42e2-9135-7b440d925649",
-    "name": "Phillip Ensler",
-    "chamber": "house",
-    "party": "D",
-    "district": "74",
-    "bioUrl": "https://alison.legislature.state.al.us/house-leaders-members",
-    "imageUrl": "https://www.legislature.state.al.us/pdf/house/members/Ensler_74.png"
-  },
-  {
-    "id": "ocd-person/a84a3fe8-5444-4db3-9f64-06ea0cba0e90",
-    "name": "Phillip Pettus",
+    "id": "ocd-person/4cfd5176-1729-4b47-95c9-0426d505942e",
+    "name": "Phil Segraves",
     "chamber": "house",
     "party": "R",
-    "district": "1",
-    "bioUrl": "https://alison.legislature.state.al.us/house-leaders-members",
-    "imageUrl": "https://www.legislature.state.al.us/pdf/house/members/Pettus_1.png"
-  },
-  {
-    "id": "ocd-person/78f07b0c-9939-4e03-81f8-f851511a46cb",
-    "name": "Phillip Rigsby",
-    "chamber": "house",
-    "party": "R",
-    "district": "25",
-    "bioUrl": "https://alison.legislature.state.al.us/house-leaders-members",
-    "imageUrl": "https://www.legislature.state.al.us/pdf/house/members/Rigsby_25.png"
+    "district": "17",
+    "bioUrl": "https://ballotpedia.org/Phil_Segraves",
+    "imageUrl": "https://alabamareflector.com/wp-content/uploads/2026/09/Phil-Segraves-768x512.jpg"
   },
   {
     "id": "ocd-person/b1e60061-fb98-4c20-8532-b734d08cdbc3",
@@ -988,15 +997,6 @@
     "district": "21",
     "bioUrl": "https://alison.legislature.state.al.us/house-leaders-members",
     "imageUrl": "https://www.legislature.state.al.us/pdf/house/members/Reynolds_21.png"
-  },
-  {
-    "id": "ocd-person/d9d5a3a8-71f6-4c2e-8805-3fa715b315f4",
-    "name": "Rhett Marques",
-    "chamber": "house",
-    "party": "R",
-    "district": "91",
-    "bioUrl": "https://alison.legislature.state.al.us/house-leaders-members",
-    "imageUrl": "https://www.legislature.state.al.us/pdf/house/members/Marques_91.png"
   },
   {
     "id": "ocd-person/31629cc7-81e6-4422-9aa3-89e6b9073259",
@@ -1053,6 +1053,15 @@
     "imageUrl": "https://www.legislature.state.al.us/pdf/house/members/Bolton_61.png"
   },
   {
+    "id": "ocd-person/2e5eb825-3e01-4838-add6-507eaf95c307",
+    "name": "Rudolph Drake",
+    "chamber": "senate",
+    "party": "D",
+    "district": "2",
+    "bioUrl": "https://alaleg.gov/senate/leaders-and-members/rudolph-drake",
+    "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Rudolph_Drake_20260213_024048.jpeg"
+  },
+  {
     "id": "ocd-person/af4e689f-d9f8-4a90-a883-1ed68e476aa9",
     "name": "Russell Bedsole",
     "chamber": "house",
@@ -1062,13 +1071,13 @@
     "imageUrl": "https://www.legislature.state.al.us/pdf/house/members/Bedsole_49.png"
   },
   {
-    "id": "ocd-person/21753744-c2a0-45d4-90f8-3d4082c794d4",
-    "name": "Sam Givhan",
+    "id": "ocd-person/221718d2-092a-425b-9e0a-b7573f39d548",
+    "name": "Rusty Glover",
     "chamber": "senate",
     "party": "R",
-    "district": "7",
-    "bioUrl": "https://alison.legislature.state.al.us/senate-leaders-members",
-    "imageUrl": "https://www.legislature.state.al.us/pdf/senate/members/Givhan_7.png"
+    "district": "34",
+    "bioUrl": "https://www.legislature.state.al.us/aliswww/ISD/ALSenator.aspx?OID_SPONSOR=85910&OID_PERSON=4475",
+    "imageUrl": "http://www.legislature.state.al.us/ALISWWW/Senate/Senator%20Pictures/Glover_34.jpeg"
   },
   {
     "id": "ocd-person/1c825e04-ad1e-4009-a8d8-157abc001f3e",
@@ -1078,6 +1087,15 @@
     "district": "99",
     "bioUrl": "https://alison.legislature.state.al.us/house-leaders-members",
     "imageUrl": "https://www.legislature.state.al.us/pdf/house/members/Jones_99.png"
+  },
+  {
+    "id": "ocd-person/a330d695-4a39-4860-aae3-f727de34744f",
+    "name": "Scott Ortis",
+    "chamber": "senate",
+    "party": "R",
+    "district": "15",
+    "bioUrl": "https://alaleg.gov/senate/leaders-and-members/scott-ortis",
+    "imageUrl": "https://static.wixstatic.com/media/70755c_d85deeeaa52c45468691efca7529f00d~mv2.jpg/v1/crop/x_546,y_419,w_769,h_1192/fill/w_327,h_534,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/70755c_d85deeeaa52c45468691efca7529f00d~mv2.jpg"
   },
   {
     "id": "ocd-person/9877dd5b-c3ee-459f-bb8d-d9d954ae343c",
@@ -1152,13 +1170,13 @@
     "imageUrl": "https://www.legislature.state.al.us/pdf/house/members/Morris_77.png"
   },
   {
-    "id": "ocd-person/902f0f81-a34c-4714-a3eb-bf563abbea96",
-    "name": "Terri Collins",
-    "chamber": "house",
+    "id": "ocd-person/102997c5-4fb6-4df0-b0c7-e31f2cba9dcf",
+    "name": "Terry Waters",
+    "chamber": "senate",
     "party": "R",
-    "district": "8",
-    "bioUrl": "https://alison.legislature.state.al.us/house-leaders-members",
-    "imageUrl": "https://www.legislature.state.al.us/pdf/house/members/Collins_8.png"
+    "district": "22",
+    "bioUrl": "https://alaleg.gov/senate/leaders-and-members/terry-waters",
+    "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Terry_Waters_20260312_042717.png"
   },
   {
     "id": "ocd-person/3d737a2a-6fdf-4939-838d-4f035a647e23",
@@ -1186,24 +1204,6 @@
     "district": "14",
     "bioUrl": "https://alison.legislature.state.al.us/house-leaders-members",
     "imageUrl": "https://www.legislature.state.al.us/pdf/house/members/Wadsworth_14.png"
-  },
-  {
-    "id": "ocd-person/32e10f9c-d38c-472f-8fb0-03450c4b538a",
-    "name": "Tom Butler",
-    "chamber": "senate",
-    "party": "R",
-    "district": "2",
-    "bioUrl": "https://alison.legislature.state.al.us/senate-leaders-members",
-    "imageUrl": "https://www.legislature.state.al.us/pdf/senate/members/Butler_2.png"
-  },
-  {
-    "id": "ocd-person/25308613-cda5-4e1c-aef7-821ada580575",
-    "name": "Tracy Estes",
-    "chamber": "house",
-    "party": "R",
-    "district": "17",
-    "bioUrl": "https://alison.legislature.state.al.us/house-leaders-members",
-    "imageUrl": "https://www.legislature.state.al.us/pdf/house/members/Estes_17.png"
   },
   {
     "id": "ocd-person/03ab8e26-365c-4dab-8e49-df2a8b7613f8",
